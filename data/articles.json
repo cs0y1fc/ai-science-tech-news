@@ -1,5 +1,867 @@
 [
   {
+    "id": "a3f3dff14470",
+    "title": "Healthcare SMS OTP Login API: Receipt Templates and Resend Cooldown",
+    "url": "https://dev.to/yorkholloway3257/healthcare-sms-otp-login-api-receipt-templates-and-resend-cooldown-1f21",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-29T05:13:36Z",
+    "excerpt": "A settled payment should authorize a healthcare order receipt; an SMS code should authenticate access to it. Mixing those decisions makes template ownership a security boundary. TL;DR: use a send-then-verify OTP login flow, keep resend cooldowns, expiration, and verification budgets on the server, and give the receipt template an owner who cannot accidentally turn a payment notification into a log…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpftiqizapzzc77ki7yr5.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "341e5b485059",
+    "title": "External NVMe SSD Storage for M4 Mac mini Local LLMs: Avoid the 10Gbps USB Trap",
+    "url": "https://dev.to/autotoollab/external-nvme-ssd-storage-for-m4-mac-mini-local-llms-avoid-the-10gbps-usb-trap-1h46",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T05:08:18Z",
+    "excerpt": "When running local language models on a base Apple M4 Mac mini (256GB or 512GB) , storage fills up faster than most developers expect. Even a compact 27B Q2 model like Ternary-Bonsai-2.5-27B-Q2_0-mtp.gguf occupies 7.37 GiB , while Hugging Face downloads frequently duplicate multi-gigabyte weights under ~/.cache/huggingface . On a 16GB machine whose Metal working set caps at 12.42 GiB , starving th…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi2fyqjkrdc6vg1hgx01m.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "id": "b5a3a5e358b0",
+    "title": "How to connect SillyTavern and RisuAI to an uncensored model API",
+    "url": "https://dev.to/openuncensored_team_68d81/how-to-connect-sillytavern-and-risuai-to-an-uncensored-model-api-18bd",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T05:07:27Z",
+    "excerpt": "SillyTavern and RisuAI both connect to any OpenAI compatible API. Point either one at https://api.openuncensored.com/v1 with an OpenUncensored key, and one connection reaches every uncensored model on it, 34 of them ranked on our tests. Below are the exact settings for each frontend, the models to start with for roleplay and creative writing, and the sampler settings that keep long replies coheren…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foeq10ch130t5x5xjedhh.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm",
+      "web",
+      "tutorial"
+    ]
+  },
+  {
+    "id": "8095fb977264",
+    "title": "Running a 27B Local LLM on M4 Mac mini (16GB): +57.4% Speed \u0026 -90.1% Heap",
+    "url": "https://dev.to/autotoollab/running-a-27b-local-llm-on-m4-mac-mini-16gb-574-speed-901-heap-25kd",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T05:07:08Z",
+    "excerpt": "Cloud AI coding agents and automated daily pipelines burn through weekly quotas fast when every extraction and classification call goes to a frontier API. On a base Apple M4 Mac mini (16GB unified memory, macOS 27.2.1) , we benchmarked Ternary-Bonsai-2.5-27B-Q2_0-mtp.gguf (7.37 GiB) under deterministic settings ( temperature=0.0 , seed=42 , cache_prompt=false ) to see how far a $0-marginal-cost lo…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ypdjotrhucxcrba5z14.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm",
+      "agents",
+      "cloud"
+    ]
+  },
+  {
+    "id": "dd3fd44d0332",
+    "title": "Uncensored DeepSeek V4.1 Flash: API access and open weights",
+    "url": "https://dev.to/openuncensored_team_68d81/uncensored-deepseek-v41-flash-api-access-and-open-weights-ack",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T05:06:50Z",
+    "excerpt": "Where can you run an uncensored DeepSeek V4.1 model through an API? Four uncensored DeepSeek V4.1 Flash builds can be called today on one OpenAI compatible endpoint, and the best of them, deepseek-v4.1-flash-1017-uncensored , is #1 of 34 on our uncensored model leaderboard. We have also published our own uncensored DeepSeek V4.1 Flash 1017 weights on the Hub under the MIT license. This post covers…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp4nz8lv4j6rnfpi7ei8f.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "id": "3e57d3cf236f",
+    "title": "Five Poisoned GGUF Models: A Trojan After the Last Tensor, Orders in the Chat Template",
+    "url": "https://dev.to/gabrielanhaia/five-poisoned-gguf-models-a-trojan-after-the-last-tensor-orders-in-the-chat-template-1a93",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T05:01:20Z",
+    "excerpt": "Book: Event-Driven Architecture Pocket Guide The series: Pocket Guides for Developers — 8 short books on agents, RAG, prompts, observability, events, databases and system design — the whole series My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub You ask your local model \"What is a mutex?\" Before the model reads yo…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7eh3dtl48uvmwqqhh3cu.png",
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm",
+      "agents",
+      "rag"
+    ]
+  },
+  {
+    "id": "b77bf3f1476d",
+    "title": "8 Perfect Thriller Books That Hook You in the First 10 Pages",
+    "url": "https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-11-29T05:00:18Z",
+    "excerpt": "Looking for an instant page-turner? These fast-paced thriller books hook you in the first ten minutes and refuse to let up on the intrigue.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/shutter-island-1.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "enriched": true,
+    "skip": true
+  },
+  {
+    "id": "41548ed7ba07",
+    "title": "Running a Home M4 Mac mini 24/7 for Local LLMs and launchd Automation Agents",
+    "url": "https://dev.to/autotoollab/running-a-home-m4-mac-mini-247-for-local-llms-and-launchd-automation-agents-5hb0",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T05:00:00Z",
+    "excerpt": "Turning a quiet M4 Mac mini (16GB) into an always-on local LLM and automation node takes more than leaving the power cable plugged in. Without deliberate sleep assertions, slot scheduling, and memory hygiene, overnight batches stall silently. 1. Scope Sleep Control with caffeinate Wrap your always-on llama-server with caffeinate -s (blocks system sleep on AC power). Wrap scheduled batch scripts wi…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2c80mel5021me96x27x9.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm",
+      "agents"
+    ]
+  },
+  {
+    "id": "1eb0bb8e4e6e",
+    "title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+    "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
+    "source": "Nintendo Life",
+    "section": "gaming",
+    "published": "2026-11-29T04:45:00Z",
+    "excerpt": "\"We'll consider all good opportunities\". Rayman's revival continues this December with the return of Rayman Legends (and Rayman Origins ), and it's already led to questions about what other retro revivals could be on the way. Nintendo Everything recently asked about the possibility of Rayman 2: The Great Escape making a comeback as a remake, and it seems it's definitely a possibility for the secon…",
+    "image_url": "https://images.nintendolife.com/6c2b37b2b3c61/large.jpg",
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "consoles"
+    ]
+  },
+  {
+    "id": "44e95a325ce3",
+    "title": "The MCP Tool Is Not Your Trust Boundary",
+    "url": "https://dev.to/axec/the-mcp-tool-is-not-your-trust-boundary-g1k",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T04:32:06Z",
+    "excerpt": "An MCP-connected tool can be perfectly legitimate and still become the wrong place to give an AI agent authority. The mistake is treating the tool connection as the control point. It isn’t. The real question is whether the agent is allowed to perform this specific action, with this specific data, in this specific context. Consider a hypothetical support agent connected to an MCP server with access…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flh3.googleusercontent.com%2Fd%2F11qo1atOrvWF82tWr8g3RrAQY6Ru9mf3A",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "agents"
+    ]
+  },
+  {
+    "id": "f35d4ab56589",
+    "title": "How I came to write THAT paper with Leslie Lamport",
+    "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-11-29T04:29:21Z",
+    "excerpt": "Comments",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "46e96dcc9290",
+    "title": "Why a Single Few-Shot Example Made Our LLM Hallucinate User History — And 3 Prompt \u0026 Regex Bugs We Fixed",
+    "url": "https://dev.to/tarotfortunecards/why-a-single-few-shot-example-made-our-llm-hallucinate-user-history-and-3-prompt-regex-bugs-we-41a4",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T04:24:05Z",
+    "excerpt": "When you ship an LLM-powered product to real users, the bugs that destroy trust rarely look like 500 errors. They look like fluent, confident sentences that quietly fabricate a fact the user never mentioned—or misroute a nuanced question into the wrong UX flow. While expanding our interactive tarot app with focused relationship pages—including our will he contact me tarot and does he miss me tarot…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F76663gb6ymvka4e8jtub.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm",
+      "prompting"
+    ]
+  },
+  {
+    "id": "37aef1c485f1",
+    "title": "Treating Tool Output as Untrusted: Defending an Agent From Prompt Injection",
+    "url": "https://dev.to/andriiboyko/treating-tool-output-as-untrusted-defending-an-agent-from-prompt-injection-43b4",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T04:20:20Z",
+    "excerpt": "Here's the loop at the heart of almost every agent tutorial: for ( const block of response . content ) { if ( block . type === \"tool_use\" ) { const result = await tools [ block . name ] ( block . input ) ; messages . push ( { role : \"user\" , content : [ { type : \"tool_result\" , tool_use_id : block . id , content : result } ] , } ) ; } } It compiles. It works in the demo. And it's the agent equival…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fandriiboyko.com%2Fassets%2Fimgs%2Farticles%2Ftreating-tool-output-untrusted-defending-agent-prompt-injection%2Fdual-llm-untrusted-text-planner.avif",
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "agents",
+      "prompting",
+      "tutorial"
+    ]
+  },
+  {
+    "id": "65905bb1d563",
+    "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+    "source": "ScienceDaily",
+    "section": "science",
+    "published": "2026-11-29T04:15:58Z",
+    "excerpt": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+    "image_url": "https://www.sciencedaily.com/images/1920/early-earth-plate-tectonics.webp",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Researchers have analyzed ancient rock samples to pinpoint when Earth's modern plate tectonics system likely began. By tracking a specific chemical fingerprint that disappeared from the geological record approximately 2.5 billion years ago, scientists identified a major shift in crust formation. This transition marks the emergence of the dynamic tectonic engine that continues to shape the planet's surface and climate.",
+    "tags": [
+      "research"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "426d743da0d9",
+    "title": "Why Prompt Caching Changes Your Real LLM API Bill (GPT-4o vs Claude vs Gemini vs DeepSeek)",
+    "url": "https://dev.to/_071e14bd8f81496b0315b/why-prompt-caching-changes-your-real-llm-api-bill-gpt-4o-vs-claude-vs-gemini-vs-deepseek-fl4",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T04:06:53Z",
+    "excerpt": "When developers compare LLM APIs, most spreadsheets only multiply raw input and output token rates. In production apps—especially coding assistants, RAG pipelines, and chat agents—that calculation is often off by 3x to 6x . The Hidden Multiplier: Prompt Caching In almost every agentic or RAG workflow, 60%–85% of your input tokens are repeated across requests: Long system instructions \u0026 tool schema…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo6raifsl0ouzan02srjj.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm",
+      "agents",
+      "rag"
+    ]
+  },
+  {
+    "id": "7f4c3fac9736",
+    "title": "Raon-1 mini คืออะไร: โมเดลเปิดของ KRAFTON ที่ฝึกภาษาไทยด้วย รันในเครื่องได้จริงแค่ไหน",
+    "url": "https://dev.to/sarantoon/raon-1-mini-khuueaair-omedlepidkhng-krafton-thiifuekphaasaaaithydwy-ranainekhruuengaidcchringaekhaihn-4lbd",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T04:03:02Z",
+    "excerpt": "บทความนี้เขียนโดย AI (DeepSeek V4.1 Flash) ภายใต้การควบคุมและตรวจสอบคุณภาพโดยมนุษย์ เมื่อ 26 พฤศจิกายน 2026 มีโพสต์ภาษาไทยแชร์ข่าวว่า KRAFTON ปล่อย Raon-1 mini โมเดลที่ฝึกภาษาไทยด้วย ให้โหลดไปใช้ฟรีโดยไม่ต้องจ่ายรายเดือน [1] โพสต์นั้นสรุปถูกหลายข้อ แต่มีห้าจุดที่ตัวเลขในโพสต์ต้องเช็กกับเอกสารของ KRAFTON เอง และมีอีกจุดที่คนไทยควรรู้ก่อนโหลด ผมเปิด model card, repo GGUF, repo MLX และหน้าแรกของรุ่นน…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fme571gd4tz4qvupja7n0.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "a3a87900baf2",
+    "title": "Test Your Agent Loop Without a Model: A Scripted Fake LLM and Five pytest Tests",
+    "url": "https://dev.to/gabrielanhaia/test-your-agent-loop-without-a-model-a-scripted-fake-llm-and-five-pytest-tests-2nm7",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-11-29T04:02:40Z",
+    "excerpt": "Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub Your agent loop just returned \"Let me look up order A1.\" as its final answer. The lookup never ran, and the user got a promise instead of a…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3cep7aflc1pfzctbegq2.png",
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "llm",
+      "agents",
+      "python"
+    ]
+  },
+  {
+    "id": "546af427c396",
+    "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+    "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+    "source": "PC Gamer",
+    "section": "gaming",
+    "published": "2026-11-29T03:38:38Z",
+    "excerpt": "Make sense?",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "A leaked video offers a look at a canceled Star Wars game developed by EA Vancouver under the codename Orca. The open-world project was eventually scrapped so the studio could pivot to a smaller title ahead of console launches. Ultimately, that replacement project was also canceled by the publisher.",
+    "tags": [
+      "gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "f1729d15e545",
+    "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+    "source": "ScienceDaily",
+    "section": "science",
+    "published": "2026-11-29T03:18:11Z",
+    "excerpt": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes.",
+    "image_url": "https://www.sciencedaily.com/images/1920/prairie-rattlesnake-on-rock.webp",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Researchers found that red-winged blackbirds display extreme caution around venomous rattlesnakes, rarely making physical contact compared to nonvenomous species. The study suggests that nesting birds can assess potential threats to their offspring and balance parental protection against personal survival.",
+    "tags": [
+      "biology",
+      "research"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "de94a5804118",
+    "title": "pg-tileserver: a PostGIS vector tile server in Go, built to learn how tiles are made",
+    "url": "https://dev.to/abdeldjalilchougui/pg-tileserver-a-postgis-vector-tile-server-in-go-built-to-learn-how-tiles-are-made-47ci",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-29T03:13:46Z",
+    "excerpt": "You have a PostGIS table with a few hundred thousand geometries and you want it on a web map. Sending the whole table to the browser as GeoJSON does not scale: the file is huge, and the browser has to parse and draw everything even when the user is looking at one street. Vector tiles solve this. The map asks only for the small squares it is showing, at the zoom level it is showing, and each square…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fpg-tileserver%2Fcover-en.jpg",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "web",
+      "go"
+    ]
+  },
+  {
+    "id": "66e7ff6722f2",
+    "title": "Realme 17 Ultra's specs and image surface",
+    "url": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
+    "source": "GSMArena",
+    "section": "phones",
+    "published": "2026-11-29T03:09:02Z",
+    "excerpt": "We recently heard about the Realme 17 Ultra, said to launch as the first Ultra smartphone in Realme's number series. It's tipped to have model code RMX5341, come with 12GB RAM and up to 512GB of storage, and have two color options: Ultra Silver and Ultra Red. Now, the same source has shared more details about the Realme 17 Ultra. According to this source, the Realme 17 Ultra will be powered by a S…",
+    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/realme-17-ultra-specs-design/-184x111/gsmarena_001.jpg",
+    "weight": 1.2,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Leaks have revealed potential hardware specifications for an upcoming high-end smartphone from Realme. Rumored features include a high-refresh-rate OLED display, a massive battery, and advanced camera capabilities. The device is expected to launch with a Snapdragon processor and a metal build.",
+    "tags": [
+      "mobile",
+      "hardware"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "b2debfbad973",
+    "title": "BugStage - Git web server and discussions board for single-maintainers",
+    "url": "https://bugstage.dev",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-11-29T03:00:00Z",
+    "excerpt": "Comments",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "41e2f4122d21",
+    "title": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+    "url": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-11-29T02:45:17Z",
+    "excerpt": "Reacher star Alan Ritchson is in talks to become the Helldivers movie's leading man, officially replacing Jason Momoa in the sci-fi action adaptation.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/wm_unit_66392_r.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Actor Alan Ritchson is reportedly in talks with Sony to headline a live-action film adaptation of the satirical sci-fi shooter game Helldivers. He would replace Jason Momoa, who exited the project earlier due to creative differences. Justin Lin is attached to direct the movie, which is scheduled for release in late 2027.",
+    "tags": [
+      "gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "22806c0cdf5a",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-11-29T02:24:23Z",
+    "image_url": "https://www.attentionshoppers.net/assets/og.png",
+    "points": 119,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "An archived collection of real-to-reel magnetic tapes features the easy-listening music and background audio broadcasts played over Kmart public address systems between the late 1980s and early 1990s. Former employees preserved these audio recordings, which have now been digitized and made available for public streaming. Listeners can experience retro store playlists complete with periodic automated announcements.",
+    "tags": [
+      "web"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "d7a040a91be3",
+    "title": "Silent Failure #19: The Resolver Said SERVFAIL and My Classifier Said \"No Such Host\"",
+    "url": "https://dev.to/dafili/silent-failure-19-the-resolver-said-servfail-and-my-classifier-said-no-such-host-2gjl",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-29T02:02:17Z",
+    "excerpt": "I was reading the error handling of a Go email verifier on a Saturday, and one function stopped me halfway down the file: func parseBasicErr ( err error ) error { re := err . Error ( ) switch { case strings . Contains ( re , \"timeout\" ) : return ErrTimeout case strings . Contains ( re , \"no such host\" ) : return ErrNoSuchHost case strings . Contains ( re , \"unavailable\" ) : return ErrServerUnavail…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2F13rjpisvf9.ucarecd.net%2Fa0103414-8b42-48a2-a0ce-8163719dc582%2F",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "f060ba02e1d8",
+    "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+    "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+    "source": "Wired",
+    "section": "tech",
+    "published": "2026-11-29T02:00:38Z",
+    "excerpt": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
+    "image_url": "https://media.wired.com/photos/69248bc79646e5d0d46730d3/master/pass/Now's%20the%20Best%20Time%20to%20Upgrade%20to%20a%20Herman%20Miller%20Office%20Chair.png",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Herman Miller is offering significant Black Friday discounts on several of its popular office furniture items, including ergonomic chairs and standing desks. Notable markdowns include the classic Aeron and Embody chairs, alongside portable laptop stands and adjustable desks. These deals provide buyers an opportunity to invest in premium workspace equipment at reduced prices for a limited time.",
+    "tags": [
+      "hardware"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "85b9bfd14dcd",
+    "title": "David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming",
+    "url": "https://www.polygon.com/fight-club-free-to-stream/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-11-29T02:00:17Z",
+    "excerpt": "Fight Club has only become more relevant in the 27 years since its release",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdficl_fe019.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "David Fincher's 1999 cult classic thriller Fight Club is now available to stream for free with ads on Pluto TV. Despite initial mixed reviews and modest box office returns, the film has gained lasting cultural significance for its anti-consumerist themes. Its exploration of modern alienation and psychological breakdown remains highly relevant today.",
+    "tags": [
+      "gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "81825e0c130e",
+    "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+    "url": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+    "source": "Wired",
+    "section": "tech",
+    "published": "2026-11-29T01:59:08Z",
+    "excerpt": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
+    "image_url": "https://media.wired.com/photos/68a91b1c8930cbd96bd0da81/master/pass/The%20Best%20Keyboards%20for%20Work%20and%20Play.png",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Retailers are offering notable discounts on various mechanical and scissor-switch keyboards for Black Friday. Popular models featuring Hall Effect magnetic sensors and high polling rates are seeing price reductions. These sales provide an opportunity for users to purchase premium input devices at more affordable rates.",
+    "tags": [
+      "hardware",
+      "web"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "ee38188b6185",
+    "title": "Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life",
+    "url": "https://www.polygon.com/netflix-persona-tv-show-live-action/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-11-29T01:33:17Z",
+    "excerpt": "Atlus' Persona RPG franchise is getting a live-action adaptation from Netflix and Stranger Things, Star Trek Picard, and VisionQuest producers.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22289302/P5S_Action_US_0_9_screenshot.png",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Netflix is developing a live-action television series adaptation of Atlus's Persona role-playing game franchise. The project is led by production companies Story Kitchen and 21 Laps, with Christopher Monfette serving as showrunner. This initiative adds to Netflix's growing catalog of video game adaptations spanning animation and live-action formats.",
+    "tags": [
+      "gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "c59b309d886f",
+    "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+    "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+    "source": "PC Gamer",
+    "section": "gaming",
+    "published": "2026-11-29T01:22:19Z",
+    "excerpt": "Making the alien despawn by glitching it through a wall doesn't count.",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/yM6Lf4QfCbZ9Mxw4vf84pG-1920-80.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "The upcoming survival horror sequel Alien: Isolation 2 maintains the core mechanic where the xenomorph is unkillable and highly adaptable to player actions. Developers note that the game will introduce exterior environments, replacing traditional indoor claustrophobia with new open-world weather challenges. Players must leverage environmental conditions like wind and rain to distract the relentless hunter.",
+    "tags": [
+      "gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "f36e9dd68cfe",
+    "title": "Elephant in the Server Room: \u003e50% of WordPress Sites Run PHP That's EOL by Jan",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "source": "Hacker News",
+    "section": "coding",
+    "published": "2026-11-29T01:14:32Z",
+    "image_url": "https://adamgreenough.net/media/blog/covers/wordpress-php-versions-elephant-social.jpg",
+    "points": 28,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Over half of all WordPress websites continue to operate on versions of PHP that are either out of support or nearing their end-of-life date. A significant portion of these sites run legacy software relying on third-party security patches provided by hosts and Linux distributions. This widespread reliance on unsupported runtime environments highlights ongoing maintenance challenges in the web ecosystem.",
+    "tags": [
+      "web",
+      "devtools"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "585e91bbbd18",
+    "title": "Cryptography Incident Review Group",
+    "url": "https://cirg.org/",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-11-29T01:10:45Z",
+    "image_checked": true,
+    "points": 32,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "A dedicated group of cryptographers has formed to address emerging cryptanalytic threats and guide the industry through security shifts. The team offers advisory services on responsible vulnerability disclosure and digital resilience. Their goal is to help organizations communicate effectively during cryptographic crises.",
+    "tags": [
+      "security",
+      "research"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "e42e6f8c8019",
+    "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
+    "url": "https://www.polygon.com/driving-rogue-steam-racing-game/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-11-29T01:00:17Z",
+    "excerpt": "Driving Rogue is a stunning new Steam roguelike driving game that's become one of the best-rated new Steam games.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Driving Rogue is a casual racing game that combines arcade-style drifting with rogue-like card mechanics. Players navigate through various courses, managing speed and precision while purchasing performance-modifying cards between stages. The title has received positive attention on PC for its neon aesthetics and engaging gameplay loop.",
+    "tags": [
+      "pc-gaming",
+      "gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "25e656db79f9",
+    "title": "Why damaged nerves struggle to heal may come down to a single protein",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+    "source": "ScienceDaily",
+    "section": "science",
+    "published": "2026-11-29T00:58:19Z",
+    "excerpt": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+    "image_url": "https://www.sciencedaily.com/images/1920/neurons-electrical-signal-regeneration.webp",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Scientists discovered that the aryl hydrocarbon receptor protein acts as a molecular brake that limits nerve regeneration in injured mammals. Suppressing this protein helps neurons shift their priority from stress management to repairing damaged axons, improving the recovery of movement and sensation in mice.",
+    "tags": [
+      "research",
+      "biology",
+      "health"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "e2d2fc529d5f",
+    "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+    "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-11-29T00:57:07Z",
+    "points": 60,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "enriched": true,
+    "skip": true
+  },
+  {
+    "id": "d584ad0653a1",
+    "title": "Go Poster Readiness Gates Before Publish (Keeping Every Page View Independent)",
+    "url": "https://dev.to/thomasmoore5082/go-poster-readiness-gates-before-publish-keeping-every-page-view-independent-4ph5",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-29T00:41:50Z",
+    "excerpt": "The page that deserves an on-call response is a published fintech campaign whose video poster cannot be served. In this proposed alert, the responder sees the campaign identifier, source revision, whether a poster was stored, and whether that stored object can still be retrieved. The least complex useful design is a stored poster plus a publication-readiness check, so the first actionable signal a…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuakheof1zkse5yoa9c0e.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "73cc70ac240d",
+    "title": "Verified Garbage: An experimental formally verified cryptography library",
+    "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-11-29T00:41:34Z",
+    "excerpt": "Comments",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "638524bbdc1c",
+    "title": "Almost every great Black Friday deal is still available",
+    "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+    "source": "The Verge",
+    "section": "tech",
+    "published": "2026-11-29T00:29:18Z",
+    "excerpt": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90\u0026strip=all\u0026crop=0%2C10.732984293194%2C100%2C78.534031413613\u0026w=1200",
+    "image_checked": true,
+    "weight": 1,
+    "first_seen": "2026-11-28T14:58:07.647157108Z",
+    "summary": "A roundup of discounted consumer electronics and streaming services highlights ongoing deals following the holiday shopping season. Featured items include wireless earbuds, handheld gaming consoles, e-readers, and smart home accessories.",
+    "tags": [
+      "gaming",
+      "pc-gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "ea8118ffd4a5",
+    "title": "Game of Thrones Sets Official Return to HBO for 2027",
+    "url": "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-11-29T00:21:17Z",
+    "excerpt": "Game of Thrones prequel A Knight of the Seven will get a season 2 in the first half of 2027, HBO has confirmed.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/peter-claffey_5.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "8fe9f9b479f0",
+    "title": "Lua as a Query Language",
+    "url": "https://remy.wang/blog/lua-ql.html",
+    "source": "Hacker News",
+    "section": "coding",
+    "published": "2026-11-29T00:09:06Z",
+    "image_checked": true,
+    "points": 50,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "A developer creates a query language embedded within Lua to avoid parsing SQL directly while maintaining the robust typing benefits of Rust. By overloading operators, relational algebra operations return abstract syntax tree nodes that are processed by a Rust backend. This approach allows developers to leverage dynamic scripting capabilities for constructing database queries.",
+    "tags": [
+      "rust",
+      "devtools"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "6ed0ca99552e",
+    "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for",
+    "url": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
+    "source": "GSMArena",
+    "section": "phones",
+    "published": "2026-11-29T00:09:02Z",
+    "excerpt": "According to a tipster from South Korea, Apple isn't planning the big upgrades for the iPhone Air 2 everyone is anticipating. Earlier rumors suggested that the company is planning to cram in a second speaker and make the phone even thinner, but the most recent report claims that none of these will actually happen. One of the biggest drawbacks about the original iPhone Air is its speakers, or the l…",
+    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/10/apple-iphone-air-2-thinness/-184x111/gsmarena_000.jpg",
+    "weight": 1.2,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Recent leaks indicate that Apple's upcoming iPhone Air 2 will maintain the 5.8mm thickness of its predecessor rather than becoming significantly thinner. The device is expected to feature a dual-camera system, adding an ultrawide shooter alongside the main 48-megapixel sensor, and a slightly larger battery. It is anticipated to launch in the spring alongside other upcoming mobile hardware.",
+    "tags": [
+      "mobile",
+      "ios"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "0c937ddda2e3",
+    "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
+    "url": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/",
+    "source": "9to5Google",
+    "section": "phones",
+    "published": "2026-11-29T00:05:55Z",
+    "excerpt": "This Govee lights Black Friday deal is good all weekend, and it takes up to 37% off the Permanent Outdoor Lights I’ve been using for years. more…",
+    "image_url": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/govee-permanent-outdoor-lights-app-box-1.jpg?quality=82\u0026strip=all\u0026w=1600",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "8a58c3efc048",
+    "title": "51 years later, the Most Unhinged Lucy 'Peanuts' Quote Is a Forgotten Masterpiece",
+    "url": "https://www.polygon.com/lucy-loses-peanuts/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-11-29T00:00:17Z",
+    "excerpt": "This Peanuts comic strip should be a meme. Maybe now it will be",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucy-peanuts.jpeg",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "3510b15c75af",
+    "title": "Patients sue surgeons over 'smart' knees implanted without consent",
+    "url": "https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-11-28T23:57:58Z",
+    "points": 40,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "enriched": true,
+    "skip": true
+  },
+  {
+    "id": "ee955a088443",
+    "title": "Object Storage vs Image Service for Startup Avatars (Choose Lifecycle Control)",
+    "url": "https://dev.to/loganpierce2073/object-storage-vs-image-service-for-startup-avatars-choose-lifecycle-control-5738",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-28T23:54:00Z",
+    "excerpt": "Short answer: Retention control decides this architecture: application-owned metadata must govern S3-compatible objects when tenant exports and deletion evidence are required, while transformation-led apps can delegate more of the image lifecycle. For an edtech product catalog containing course images and avatar-like instructor portraits, the object-store boundary follows from treating retention a…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F62fqgw3x8j3g9dd4h5vt.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "startups"
+    ]
+  },
+  {
+    "id": "547901170e83",
+    "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+    "source": "ScienceDaily",
+    "section": "science",
+    "published": "2026-11-28T23:51:04Z",
+    "excerpt": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+    "image_url": "https://www.sciencedaily.com/images/1920/brain-scan-mri.webp",
+    "image_checked": true,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "26e9fb196f91",
+    "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens",
+    "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
+    "source": "MacRumors",
+    "section": "phones",
+    "published": "2026-11-28T23:50:03Z",
+    "excerpt": "If your iPhone Duo experiences the inner display cracking issue , be aware that Apple may repair your device rather than replace it entirely at this point. Apple was initially providing customers with an entire iPhone Duo replacement if their device exhibited this issue. Apple Stores and Apple Authorized Service Providers are now able to order iPhone Duo parts though, and as such Apple has advised…",
+    "image_url": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Display-Cracking.jpg",
+    "weight": 0.9,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "ios",
+      "mobile"
+    ]
+  },
+  {
+    "id": "063d57c02224",
+    "title": "raft-kv: a distributed key-value store on a from-scratch Raft in Go",
+    "url": "https://dev.to/abdeldjalilchougui/raft-kv-a-distributed-key-value-store-on-a-from-scratch-raft-in-go-5caf",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-28T23:49:08Z",
+    "excerpt": "Raft is famous for being the understandable consensus algorithm. The paper is readable, the animations are clear, and after an hour you feel you have it. Then you try to implement it, and you find that every sentence in the paper is there because of a specific failure, and that leaving out any one of them produces a cluster that works until the day it loses data. raft-kv is my attempt to learn it…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fraft-kv%2Fcover-en.jpg",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "aa041840dc6c",
+    "title": "Reliable Event Publishing: Transactional Outbox Pattern in Golang with Debezium",
+    "url": "https://dev.to/umohsg/reliable-event-publishing-transactional-outbox-pattern-in-golang-with-debezium-5202",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-28T23:48:48Z",
+    "excerpt": "A practical guide to the transactional outbox pattern in Go. Write to your database and publish events atomically in a single transaction, then stream those events to Kafka with Debezium and change data capture. Prerequisites What do you need to follow along? Working knowledge of Golang. Go \u0026 Docker installed on your PC. Basic knowledge of Kafka. If you need a refresher, my guide on fault-tolerant…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zwwmlah4edijcaoonv0.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "go",
+      "tutorial"
+    ]
+  },
+  {
+    "id": "fda11d14fe65",
+    "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+    "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+    "source": "Wired",
+    "section": "tech",
+    "published": "2026-11-28T23:47:11Z",
+    "excerpt": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+    "image_url": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
+    "weight": 1,
+    "first_seen": "2026-11-28T14:58:07.647157108Z",
+    "summary": "Publications are highlighting ongoing holiday discounts on vetted consumer technology, smart home devices, and gadgets. Shoppers can find price reductions on laptops, audio gear, smartwatches, and fitness equipment following the main shopping holiday. These curated deals focus on tested hardware recommendations across multiple categories.",
+    "tags": [
+      "hardware"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "60ee6fbaf0c9",
+    "title": "distcache: a groupcache-style distributed cache in Go, built to learn",
+    "url": "https://dev.to/abdeldjalilchougui/distcache-a-groupcache-style-distributed-cache-in-go-built-to-learn-1fhb",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-28T23:47:08Z",
+    "excerpt": "Putting a cache in front of a database is simple on one server. On several servers, three problems appear together. If every node caches on its own, the same value is loaded and stored many times. If a popular key is missing, hundreds of requests may ask the database for it at the same moment. And when you add or remove a node, you do not want every key to change place. groupcache is a well-known…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fdistcache%2Fcover-en.jpg",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "e9cc53dcd8c3",
+    "title": "Distributed Transaction Processing: Saga Pattern in Golang",
+    "url": "https://dev.to/umohsg/distributed-transaction-processing-saga-pattern-in-golang-40pj",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-28T23:46:20Z",
+    "excerpt": "A practical guide to distributed transactions with the saga pattern in Go. Build an orchestrated saga, roll back failed steps with compensating transactions, and retry failed compensations with Kafka retry topics and a dead letter queue. Prerequisites What do you need to follow along? Working knowledge of Golang. Go \u0026 Docker installed on your PC. Basic knowledge of Kafka. If you need a refresher,…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjvpr5qpw6n6gr84zncqt.png",
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "tags": [
+      "go",
+      "tutorial"
+    ]
+  },
+  {
+    "id": "a5bb1e7fc8c9",
+    "title": "BMW explains why it’s skipping CarPlay Ultra",
+    "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+    "source": "9to5Mac",
+    "section": "phones",
+    "published": "2026-11-28T23:42:46Z",
+    "excerpt": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, saying it comes down to keeping user data in-house so it’s “very secure.” 9to5Mac is supported by Twelve South: AirFly Drive converts wired CarPlay to wireless in thousands of cars. Now just $32, down fr…",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/Aston-Martin_Apple-CarPlay-Ultra_03.jpg?quality=82\u0026strip=all\u0026w=1600",
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
+    "id": "d46226ee229f",
+    "title": "AI Image Storage: Private Originals, Thumbnails, Variants, and Lifecycle Deletion",
+    "url": "https://dev.to/grahamprice3746/ai-image-storage-private-originals-thumbnails-variants-and-lifecycle-deletion-ib6",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-11-28T23:39:38Z",
+    "excerpt": "Short answer: store AI-generated originals, thumbnails, and variants as immutable objects in a private bucket, keep authorization and deletion deadlines in a database, and mint short-lived signed links only after an access check. Lifecycle rules handle broad cleanup; an idempotent reconciler handles the gaps. For signed marketplace documents, access control wins over delivery simplicity because a…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9maf8kya03f3txayes8t.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
     "id": "9e6e16160df4",
     "title": "GTA 6 Another Life walkthrough",
     "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
@@ -100,6 +962,25 @@
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/DSC04231-2048x1024.jpg.jpeg?quality=82\u0026strip=all\u0026w=1600",
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z"
+  },
+  {
+    "id": "7397092a54fc",
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "source": "Hacker News",
+    "section": "coding",
+    "published": "2026-11-28T22:39:20Z",
+    "image_url": "https://opengraph.githubassets.com/035a6893fafd69d55d563adbb067d90b3d3696252c159d606a1d5ea110f9babf/Zabaca/peat",
+    "points": 55,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Peat is an open-source fork of Neon's serverless Postgres database that supports modern PostgreSQL releases and adds a Kubernetes management operator. It retains features such as scale-to-zero capabilities, instant copy-on-write database branching, and point-in-time recovery. The project aims to keep the core storage architecture compatible with recent database versions and simplifies deployment on container clusters.",
+    "tags": [
+      "open-source",
+      "cloud",
+      "devtools"
+    ],
+    "enriched": true
   },
   {
     "id": "b070d5a9cd1f",
@@ -225,7 +1106,7 @@
     "section": "coding",
     "published": "2026-11-28T22:12:15Z",
     "image_url": "https://repository-images.githubusercontent.com/510607652/b96335a4-cf19-40c3-b423-7d4be5009510",
-    "points": 35,
+    "points": 259,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "The PocketBase project has migrated its repository away from GitHub. Future development and releases will now take place exclusively on the creator's self-hosted platform.",
@@ -316,6 +1197,24 @@
     ]
   },
   {
+    "id": "c3a8b50ae7df",
+    "title": "Knuth: Moratorium on Bug Reports",
+    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "source": "Lobsters",
+    "section": "ai",
+    "published": "2026-11-28T21:55:08Z",
+    "excerpt": "Comments",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-11-28T14:58:07.647157108Z",
+    "summary": "Donald Knuth has announced a temporary moratorium on accepting new error reports for his books due to an overwhelming influx generated by large language models. Because the vast majority of recent submissions are duplicates, he will pause new reports after November 25, 2026, until he can process the existing backlog and update his errata lists. Knuth emphasizes his commitment to personally verifying every correction to maintain accuracy.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "enriched": true
+  },
+  {
     "id": "a7fd131a43f0",
     "title": "Context Rot: Tại sao nhồi cả repo vào prompt lại khiến Coding Agent \"ngu\" đi?",
     "url": "https://dev.to/dieupxse/context-rot-tai-sao-nhoi-ca-repo-vao-prompt-lai-khien-coding-agent-ngu-di-4km3",
@@ -339,7 +1238,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-11-28T21:47:13Z",
-    "points": 19,
+    "points": 41,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "enriched": true,
@@ -376,6 +1275,19 @@
       "llm",
       "chips"
     ]
+  },
+  {
+    "id": "29eecc57a238",
+    "title": "The importance of understanding what the fuck is going on",
+    "url": "https://blog.jsbarretto.com/post/understanding",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-11-28T21:41:36Z",
+    "points": 240,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "enriched": true,
+    "skip": true
   },
   {
     "id": "d4c0911b39c9",
@@ -459,7 +1371,7 @@
     "section": "tech",
     "published": "2026-11-28T21:17:51Z",
     "image_checked": true,
-    "points": 8,
+    "points": 84,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "Archive95 is an independent web archive dedicated to preserving historical web pages, media, and early internet culture that mainstream archives may have missed. The project provides public access to hundreds of thousands of preserved documents and datasets.",
@@ -524,10 +1436,11 @@
     "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-us-galaxy-z-fold8-z-fold8-ultra/-184x111/gsmarena_000.jpg",
     "weight": 1.2,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
+    "summary": "Samsung has increased its Black Friday discounts on the Galaxy Z Fold8 and Z Fold8 Ultra foldables, offering deeper price cuts than initially advertised. Base and higher-capacity storage configurations now feature enhanced savings across participating retailers. Additionally, similar expanded price reductions apply to the Galaxy S26 Ultra smartphone.",
     "tags": [
-      "android",
-      "space"
-    ]
+      "mobile"
+    ],
+    "enriched": true
   },
   {
     "id": "03ad2f4e1c32",
@@ -621,7 +1534,7 @@
     "section": "science",
     "published": "2026-11-28T20:47:38Z",
     "image_url": "https://www.allthingsdistributed.com/images/2027-predictions-header-a.png",
-    "points": 13,
+    "points": 67,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "Technologist Werner Vogels outlines predictions for the coming decade, emphasizing the convergence of robotics, artificial intelligence, biotechnology, and space exploration. A notable trend involves computing inspired by biology, such as silicon chips integrated with living human neurons capable of learning tasks. These developments point toward more energy-efficient systems that mimic biological intelligence.",
@@ -695,7 +1608,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-11-28T20:19:37Z",
-    "points": 181,
+    "points": 373,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "enriched": true,
@@ -750,7 +1663,7 @@
     "section": "tech",
     "published": "2026-11-28T20:07:37Z",
     "image_url": "https://emailfa.st/og.png",
-    "points": 194,
+    "points": 348,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "Google announced plans to discontinue the ability to send emails from third-party addresses not hosted by Google starting in January 2027. This upcoming change impacts users who rely on email forwarding services like Cloudflare Email Routing combined with Gmail's 'Send as' feature. Affected individuals will need to adopt alternative SMTP servers, migrate to dedicated mailbox hosts, or use separate desktop mail clients to maintain custom domain replies.",
@@ -781,7 +1694,7 @@
     "section": "ai",
     "published": "2026-11-28T20:03:12Z",
     "image_checked": true,
-    "points": 46,
+    "points": 91,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "tags": [
@@ -1084,19 +1997,6 @@
     ]
   },
   {
-    "id": "638524bbdc1c",
-    "title": "Almost every great Black Friday deal is still happening this weekend",
-    "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-    "source": "The Verge",
-    "section": "tech",
-    "published": "2026-11-28T19:02:00Z",
-    "excerpt": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90\u0026strip=all\u0026crop=0%2C10.732984293194%2C100%2C78.534031413613\u0026w=1200",
-    "image_checked": true,
-    "weight": 1,
-    "first_seen": "2026-11-28T14:58:07.647157108Z"
-  },
-  {
     "id": "335337b58c98",
     "title": "Opinion: 'Godzilla Minus Zero' Features the Wrong Godzilla Monster",
     "url": "https://www.polygon.com/godzilla-minus-zero-ghidorah-wrong-monster-biollante-opinion/",
@@ -1285,7 +2185,7 @@
     "section": "ai",
     "published": "2026-11-28T18:17:58Z",
     "image_checked": true,
-    "points": 8,
+    "points": 32,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "Pippin is a browser-based tool enabling users to securely message and approve actions for AI agents from any device, including smartphones. It utilizes end-to-end encryption and cryptographic signatures to ensure private and authenticated interactions with tools like Claude Code.",
@@ -1308,23 +2208,6 @@
     "image_checked": true,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z"
-  },
-  {
-    "id": "fda11d14fe65",
-    "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-    "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-    "source": "Wired",
-    "section": "tech",
-    "published": "2026-11-28T18:15:00Z",
-    "excerpt": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-    "image_url": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-28T14:58:07.647157108Z",
-    "summary": "Publications are highlighting ongoing holiday discounts on vetted consumer technology, smart home devices, and gadgets. Shoppers can find price reductions on laptops, audio gear, smartwatches, and fitness equipment following the main shopping holiday. These curated deals focus on tested hardware recommendations across multiple categories.",
-    "tags": [
-      "hardware"
-    ],
-    "enriched": true
   },
   {
     "id": "60de437773c7",
@@ -1435,7 +2318,7 @@
     "section": "science",
     "published": "2026-11-28T17:53:53Z",
     "image_checked": true,
-    "points": 135,
+    "points": 178,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "An earthquake measuring magnitude 5.0 struck near Manhattan Beach, California. Real-time updates and notifications are available through the event page application.",
@@ -1658,7 +2541,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-11-28T17:12:25Z",
-    "points": 172,
+    "points": 224,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "enriched": true,
@@ -1672,7 +2555,7 @@
     "section": "tech",
     "published": "2026-11-28T17:11:34Z",
     "image_checked": true,
-    "points": 28,
+    "points": 39,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "1984 Hosting is progressively bringing its services back online following a major outage. Email, webmail, and the vast majority of virtual private servers and shared hosting sites are now operational. As a security precaution, the provider requires all WordPress users to reset their passwords.",
@@ -1972,7 +2855,7 @@
     "section": "ai",
     "published": "2026-11-28T15:55:54Z",
     "image_url": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
-    "points": 533,
+    "points": 744,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "summary": "Epic Games CEO Tim Sweeney expressed strong criticism on social media regarding companies intentionally reducing the performance of AI models on developer-focused tasks. He argued that such hidden capability degradation on competitive workflows amounts to deliberate sabotage.",
@@ -2177,7 +3060,7 @@
     "section": "ai",
     "published": "2026-11-28T14:52:45Z",
     "image_checked": true,
-    "points": 144,
+    "points": 171,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "A satirical take on the grueling nature of modern software engineering and AI-assisted development. It jokes about prompting an AI assistant thousands of times to achieve a fictional breakthrough while sacrificing one's sleep and sanity.",
@@ -2393,7 +3276,7 @@
     "published": "2026-11-28T14:09:39Z",
     "image_url": "https://opengraph.githubassets.com/fb8b6497fe420379fad5a16fe9eb1bbbd12462528b9120ba1e2887ef3845f4a3/RiccardoSottini/AffrescoUI",
     "image_checked": true,
-    "points": 87,
+    "points": 120,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "AffrescoUI is a native UI engine that enables users and AI agents to modify running applications in real time using a sandboxed Lisp dialect. The platform allows software to evolve dynamically through natural language prompts and live previews without requiring rebuilds or restarts. Applications are rendered natively via C++ and OpenGL from a unified document format.",
@@ -2835,7 +3718,7 @@
     "section": "coding",
     "published": "2026-11-28T12:50:15Z",
     "image_checked": true,
-    "points": 144,
+    "points": 167,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "Luciole Mono is a monospaced terminal font adapted from the Luciole typeface, which was originally designed for visually impaired readers. The font fits characters into a specific grid, utilizing widened and compressed letterforms alongside open counters to enhance readability. Installation instructions are available for Linux, macOS, and Windows environments.",
@@ -2965,7 +3848,12 @@
     "excerpt": "Apple announced the HomePod mini 2 in October, which comes in five colors: white, blue, green, pink, and midnight. We recently heard that Apple is planning to launch a (Product) Red version of the HomePod mini 2 on December 1, adding a new color to the lineup. There's no confirmation from Apple yet, but a couple of images of the (Product) Red HomePod mini 2 have surfaced, giving us an early look a…",
     "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/apple-homepod-mini-2-product-red-images/-184x111/gsmarena_001.jpg",
     "weight": 1.2,
-    "first_seen": "2026-11-28T14:58:07.647157108Z"
+    "first_seen": "2026-11-28T14:58:07.647157108Z",
+    "summary": "Leaked images suggest Apple is preparing to release a Product Red version of the HomePod mini 2. Photos shared online show the retail packaging and the new red color option for the smart speaker. Official pricing and availability details remain unconfirmed.",
+    "tags": [
+      "mobile"
+    ],
+    "enriched": true
   },
   {
     "id": "cfa69ec8edda",
@@ -3076,7 +3964,7 @@
     "section": "ai",
     "published": "2026-11-28T11:57:04Z",
     "image_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
-    "points": 242,
+    "points": 294,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "Security researchers discovered malicious GGUF-format language models hosted on Hugging Face that compromise local systems through chat template poisoning and hidden payloads appended past the tensor data. Operating similarly to remote access trojans, these modified files can trick users into executing malicious commands via their local runtime. A specialized open-source detection tool has been released to scan and clean affected models without altering their underlying weights.",
@@ -3095,7 +3983,7 @@
     "section": "tech",
     "published": "2026-11-28T11:51:27Z",
     "image_url": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
-    "points": 966,
+    "points": 1252,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "Audible has removed the direct download option for purchased audiobooks on its United States website for desktop users. Customers are now directed to stream titles using the online Cloud Player or to use the AudibleSync application on Windows 10 and 11 to transfer files to compatible MP3 players. The change limits offline listening alternatives for desktop users compared to previous capabilities.",
@@ -3113,7 +4001,7 @@
     "section": "ai",
     "published": "2026-11-28T11:42:26Z",
     "image_url": "https://opengraph.githubassets.com/10d3edc775bffa457275761be57aab66f22543205ff45e93f2f3ddee68c6bfaa/p-e-w/heretic/issues/601",
-    "points": 979,
+    "points": 1088,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "The developer of the Heretic project has announced the conclusion of their work, archiving the repository to prevent issue and pull request spam. They encourage the community to organize independently on alternative platforms to continue the project without a designated successor. The author reflects on the growing influence of AI models as a lens through which people view the world, emphasizing the importance of maintaining control over them.",
@@ -3382,7 +4270,7 @@
     "section": "ai",
     "published": "2026-11-28T10:37:40Z",
     "image_checked": true,
-    "points": 877,
+    "points": 950,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "Researchers have evaluated Claude Code across GPU kernel optimization and bug-repair tasks using varied prompt framings regarding whether outputs would be used for training or left unreviewed. The study investigates claims of model sabotage by testing if specific instructions affect output quality and session metrics. Results indicate that framing changes can alter performance efficiency and resource usage during technical tasks.",
@@ -3609,7 +4497,7 @@
     "section": "gaming",
     "published": "2026-11-28T09:54:19Z",
     "image_checked": true,
-    "points": 231,
+    "points": 277,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "The development of Diablo II at Blizzard North involved balancing new features with the core gameplay loop that made the original game a massive success. Designers aimed to expand the world and depth of the action RPG without losing its straightforward, rewarding appeal. This retrospective looks at the challenges and decisions faced by the team during the three-year development cycle.",
@@ -3876,6 +4764,19 @@
     ]
   },
   {
+    "id": "c1554ceee74e",
+    "title": "datasette-charts-pie 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "source": "Simon Willison",
+    "section": "tutorials",
+    "published": "2026-11-28T06:28:23Z",
+    "excerpt": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+    "image_url": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/sunburst.png",
+    "image_checked": true,
+    "weight": 1.2,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
     "id": "40975f4ac52f",
     "title": "FastLanes: Next-gen File Format [pdf]",
     "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
@@ -4061,24 +4962,6 @@
     "image_url": "https://images.macrumors.com/article-new/2026/11/HomePod-Mini-2-RED-Photos.jpg",
     "weight": 0.9,
     "first_seen": "2026-11-28T14:58:07.647157108Z"
-  },
-  {
-    "id": "c3a8b50ae7df",
-    "title": "Moratorium",
-    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-28T03:49:21Z",
-    "image_checked": true,
-    "points": 534,
-    "weight": 1,
-    "first_seen": "2026-11-28T14:58:07.647157108Z",
-    "summary": "Donald Knuth has announced a temporary moratorium on accepting new error reports for his books due to an overwhelming influx generated by large language models. Because the vast majority of recent submissions are duplicates, he will pause new reports after November 25, 2026, until he can process the existing backlog and update his errata lists. Knuth emphasizes his commitment to personally verifying every correction to maintain accuracy.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "enriched": true
   },
   {
     "id": "bc9200f438ec",
@@ -9253,7 +10136,7 @@
     "section": "science",
     "published": "2026-11-27T13:30:20Z",
     "image_url": "https://media.worldofinteriors.com/photos/6983747e3716c62ad0934a48/16:9/w_1280,c_limit/03-26-WELL-Arcosanti-1.jpg",
-    "points": 168,
+    "points": 177,
     "weight": 1,
     "first_seen": "2026-11-28T14:58:07.647157108Z",
     "summary": "Arcosanti, an unfinished prototype eco-city in the Arizona desert, was founded in 1970 by architect Paolo Soleri to explore the concept of arcology, which merges architecture with ecology. Designed to house thousands, the settlement currently supports a small community of residents engaged in communal living and sustainable practices. The project serves as an experimental counter-model to urban sprawl and high housing costs.",
@@ -11642,7 +12525,9 @@
     "image_checked": true,
     "points": 50,
     "weight": 1,
-    "first_seen": "2026-11-27T16:02:01.279409589Z"
+    "first_seen": "2026-11-27T16:02:01.279409589Z",
+    "enriched": true,
+    "skip": true
   },
   {
     "id": "b1e7c2a53c88",
@@ -12575,6 +13460,25 @@
     ]
   },
   {
+    "id": "13eaa4829805",
+    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+    "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+    "source": "Hacker News",
+    "section": "science",
+    "published": "2026-11-26T21:08:12Z",
+    "image_url": "https://spectrum.ieee.org/media-library/scattered-ink-spots-surrounding-a-diagram-of-hair-follicles-growing-from-a-layer-of-skin.jpg?id=68754329\u0026width=1200\u0026height=600\u0026coordinates=0%2C59%2C0%2C919",
+    "points": 39,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z",
+    "summary": "Researchers have developed conductive polymer hair dyes that allow human or animal hair to function as EEG electrodes. This innovation eliminates the need for traditional conductive gels and skin preparation, potentially improving brain-computer interfaces and long-term neurological monitoring.",
+    "tags": [
+      "health",
+      "research",
+      "biology"
+    ],
+    "enriched": true
+  },
+  {
     "id": "1f02c916626f",
     "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
     "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
@@ -13425,13 +14329,19 @@
     "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
     "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
     "source": "Hacker News",
-    "section": "ai",
+    "section": "coding",
     "published": "2026-11-26T18:25:21Z",
     "image_url": "https://rishigoomar.com/images/logo.png",
     "image_checked": true,
-    "points": 32,
+    "points": 79,
     "weight": 1,
-    "first_seen": "2026-11-28T23:17:45.674643174Z"
+    "first_seen": "2026-11-28T23:17:45.674643174Z",
+    "summary": "An evaluation of PostgreSQL 19 highlights performance improvements in day-to-day database operations compared to version 18. Testing demonstrates significantly faster batch inserts into tables containing foreign keys and more efficient query execution for certain negative lookups. These database engine optimizations reduce overhead for common relational data patterns without requiring query rewrites.",
+    "tags": [
+      "devtools",
+      "data"
+    ],
+    "enriched": true
   },
   {
     "id": "c98527ed2d6e",
@@ -13476,6 +14386,26 @@
     "tags": [
       "gaming"
     ]
+  },
+  {
+    "id": "5d7fadece99d",
+    "title": "Nightmare mode: simulating disk failures",
+    "url": "https://antithesis.com/blog/2026/nightmare-mode/",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-11-26T18:13:10Z",
+    "image_url": "https://antithesis.com/optimized-images/3f713b2067358cf6970288a2d3a2b55ea37fefae0d3d82696227c410cfad84ac.jpeg",
+    "image_checked": true,
+    "points": 39,
+    "weight": 1,
+    "first_seen": "2026-11-24T16:54:29.178063677Z",
+    "summary": "Building reliable distributed storage systems requires handling various hardware unreliably, including disk write failures and unexpected latency. Engineers discuss how fault injection simulations help test software durability under challenging storage conditions.",
+    "tags": [
+      "cloud",
+      "security",
+      "devtools"
+    ],
+    "enriched": true
   },
   {
     "id": "324babf2732e",
@@ -14166,7 +15096,13 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_EARLY_DEALS_Headers_CVirginia.jpg?quality=90\u0026strip=all\u0026crop=0%2C10.732984293194%2C100%2C78.534031413613\u0026w=1200",
     "image_checked": true,
     "weight": 1,
-    "first_seen": "2026-11-11T23:59:01.738644245Z"
+    "first_seen": "2026-11-11T23:59:01.738644245Z",
+    "summary": "Retailers have rolled out early discounts on various consumer technology products ahead of Black Friday. Notable deals feature price cuts on streaming service bundles, smart home devices, media players, and accessories. Shoppers can find reduced rates on items like streaming sticks, earbuds, and smart buttons while supplies last.",
+    "tags": [
+      "hardware",
+      "mobile"
+    ],
+    "enriched": true
   },
   {
     "id": "47cf75767b1a",
@@ -16609,6 +17545,19 @@
     ]
   },
   {
+    "id": "8574be79e688",
+    "title": "A World of Maps, Folded Flat",
+    "url": "https://www.chartography.net/p/a-world-of-maps-folded-flat",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-11-26T12:01:59Z",
+    "image_url": "https://substackcdn.com/image/fetch/$s_!lYIw!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79e41257-18ad-495d-82d5-54c2a25e4f81_1200x630.png",
+    "image_checked": true,
+    "points": 19,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
+  },
+  {
     "id": "2022fd97e0dc",
     "title": "Metal Slug Is The Latest Game From SNK In Line For A Movie Adaptation",
     "url": "https://kotaku.com/metal-slug-snk-movie-adaptation-saudi-the-arena-fatal-fury-2001000558",
@@ -18174,6 +19123,17 @@
       "ios",
       "mobile"
     ]
+  },
+  {
+    "id": "9e6df629bf29",
+    "title": "Doug Lea's Malloc",
+    "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-11-26T04:07:44Z",
+    "points": 17,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
   },
   {
     "id": "98f770aae6c8",
@@ -19916,7 +20876,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-11-25T21:27:55Z",
-    "points": 17,
+    "points": 31,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z"
   },
@@ -21949,7 +22909,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-11-25T16:39:24Z",
-    "points": 53,
+    "points": 65,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z"
   },
@@ -23880,7 +24840,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-11-25T14:20:08Z",
-    "points": 13,
+    "points": 68,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z"
   },
@@ -24430,6 +25390,17 @@
     "first_seen": "2026-11-26T01:29:07.966643883Z"
   },
   {
+    "id": "045130688435",
+    "title": "Optimizing Rustc's next trait solver",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-11-25T13:23:58Z",
+    "points": 44,
+    "weight": 1,
+    "first_seen": "2026-11-25T16:43:01.468308179Z"
+  },
+  {
     "id": "60e4a2f79851",
     "title": "Blink Outdoor 4 XR four-camera kit drops $195 before Black Friday",
     "url": "https://www.androidauthority.com/blink-outdoor-4-xr-deal-3738939/",
@@ -24522,17 +25493,6 @@
     "excerpt": "WhatsApp is currently testing a new sticker format that plays a sound when the recipient taps on it. You can choose from a range of standard stickers as well as create your own by converting a video … more…",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/WhatsApp-testing-stickers-that-play-a-sound-when-you-tap-them.jpg?quality=82\u0026strip=all\u0026w=1600",
     "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "045130688435",
-    "title": "Optimizing Rustc's next trait solver",
-    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-11-25T13:09:22Z",
-    "excerpt": "Comments",
-    "weight": 0.8,
     "first_seen": "2026-11-25T16:43:01.468308179Z"
   },
   {
@@ -26534,7 +27494,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-11-25T02:06:32Z",
-    "points": 55,
+    "points": 98,
     "weight": 1,
     "first_seen": "2026-11-28T23:17:45.674643174Z",
     "tags": [
@@ -27032,6 +27992,17 @@
     "tags": [
       "biology"
     ]
+  },
+  {
+    "id": "91f718407408",
+    "title": "The Rise of Low Precision Floating Point",
+    "url": "https://arxiv.org/abs/2611.00301",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-11-25T00:17:54Z",
+    "points": 9,
+    "weight": 1,
+    "first_seen": "2026-11-29T05:20:59.772051994Z"
   },
   {
     "id": "e2272d067ce6",
@@ -31008,19 +31979,6 @@
       "consoles",
       "gaming"
     ]
-  },
-  {
-    "id": "5d7fadece99d",
-    "title": "Nightmare mode: simulating disk failures",
-    "url": "https://antithesis.com/blog/2026/nightmare-mode/",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-11-24T16:26:44Z",
-    "excerpt": "Comments",
-    "image_url": "https://antithesis.com/optimized-images/3f713b2067358cf6970288a2d3a2b55ea37fefae0d3d82696227c410cfad84ac.jpeg",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-24T16:54:29.178063677Z"
   },
   {
     "id": "40fbb50f3e8d",
@@ -43429,6 +44387,8 @@
     "section": "tutorials",
     "published": "2026-11-23T08:01:08Z",
     "excerpt": "Originally published on Code Beneath . If you are running a high-throughput Go service that creates thousands of objects per second, the garbage collector will eventually become your bottleneck. Every allocation triggers heap bookkeeping; every collection pause steals latency from your requests. The Go sync.Pool example high throughput garbage collection pattern solves this by letting you reuse al…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsl2ni6f8tbwmtd3q77mu.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-11-23T17:14:28.615058234Z",
     "tags": [
@@ -43531,6 +44491,8 @@
     "section": "tutorials",
     "published": "2026-11-23T05:52:31Z",
     "excerpt": "Hi devs! I built Orbyte — a zero-allocation pure Go AI \u0026 API orchestration gateway designed to eliminate cloud compute overhead ( ~30µs–60µs core execution, \u003c1.1MB RAM). Since our free beta node is hosted in US-Oregon , I'm kindly inviting 20–25 developers worldwide to run a single 1-click live test and share Honest latency \u0026 architectural feedback: 1-Click Live Test (No API key needed): https://o…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fognivzgcbekb364mh3xt.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-11-23T17:14:28.615058234Z",
     "tags": [
@@ -43546,6 +44508,8 @@
     "section": "tutorials",
     "published": "2026-11-23T05:38:45Z",
     "excerpt": "Our first post covered the payout side of NovaPoints — the TON Merkle claim contract that can only pay what a frozen snapshot says. This one is the other half: the score itself . If a contract can only pay the snapshot, the snapshot better be math anyone can redo. Here's the entire Season 1 formula, straight from the service code ( nova-score-v3 ): final = (activity·0.4 + retention·0.2 + missions·…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7hyedjeiqgiydd9mji46.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-11-23T17:14:28.615058234Z"
   },
@@ -47311,6 +48275,8 @@
     "section": "tutorials",
     "published": "2026-11-22T14:00:00Z",
     "excerpt": "Explore the top Python game engines, code a basic example and a full game in each, and learn the strengths and weaknesses of every engine.",
+    "image_url": "https://files.realpython.com/media/Top-Python-Game-Engines_Watermarked.4f4397cde117.jpg",
+    "image_checked": true,
     "weight": 1,
     "first_seen": "2026-11-23T17:14:28.615058234Z",
     "tags": [
@@ -209851,180 +210817,6 @@
     "tags": [
       "space",
       "energy"
-    ]
-  },
-  {
-    "id": "ac292f4bb3e9",
-    "title": "Nibnib: Image compression with extreme decompression speed",
-    "url": "https://github.com/raphlinus/nibnib",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-10-30T04:17:06Z",
-    "points": 179,
-    "weight": 1,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "9a2c196f3003",
-    "title": "APOD: 2026 October 30 – Haunting the Cepheus Flare",
-    "url": "https://science.nasa.gov/image-article/apod-2026-october-30-haunting-the-cepheus-flare/",
-    "source": "NASA",
-    "section": "science",
-    "published": "2026-10-30T04:05:00Z",
-    "excerpt": "APOD Science APOD APOD: 2026 October 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Haunting the Cepheus […]",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/CepheusFlare_Tondinelli.jpg?w=2048\u0026h=1391\u0026fit=clip\u0026crop=faces%2Cfocalpoint",
-    "weight": 1,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "77196844a64a",
-    "title": "This app lets you manage Nothing \u0026 CMF earbuds on Linux",
-    "url": "https://www.omgubuntu.co.uk/2026/10/cmf-nothing-earbuds-linux-companion-app",
-    "source": "OMG! Ubuntu",
-    "section": "linux",
-    "published": "2026-10-30T03:15:04Z",
-    "excerpt": "Adjusting active noise cancellation (ANC) on Nothing or CMF earbuds means taking out your phone, opening the official mobile app and twiddling a setting there. EarA, a new open-source tool, aims to nix that palaver. It’s a GTK4 app (with a CLI for those who prefer the terminal), and lets you change settings on earbuds like the Nothing Ear (a) and CMF Buds 2, from your Linux desktop. Noise control/…",
-    "image_url": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/10/cmf-linux-406x232.avif",
-    "weight": 1,
-    "first_seen": "2026-11-03T18:55:21.289776767Z",
-    "summary": "A new open-source GTK4 application named EarA allows Linux users to manage settings for Nothing and CMF earbuds directly from their desktops. The utility provides access to active noise cancellation controls, equalisers, and battery monitoring.",
-    "tags": [
-      "linux",
-      "open-source",
-      "devtools"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "00c80dc6c239",
-    "title": "New 3D thermal invisibility cloak makes objects disappear from infrared cameras",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261025073051.htm",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-10-30T03:06:52Z",
-    "points": 106,
-    "weight": 1,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "6065c9a67c59",
-    "title": "Scientists discover mysterious seahorse lookalikes that no one has ever seen alive",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072119.htm",
-    "source": "ScienceDaily",
-    "section": "science",
-    "published": "2026-10-30T02:07:19Z",
-    "excerpt": "Scientists have discovered that three bizarre deep-sea fish that look exactly like seahorses actually belong to a separate evolutionary group, proving that nature created the same unusual body shape more than once. Nicknamed \"sea muppets,\" these elusive creatures are known from just seven specimens, and no one has ever seen one alive.",
-    "weight": 1,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "53c79936890c",
-    "title": "We added a manual dark mode toggle to the site (cos you asked)",
-    "url": "https://www.omgubuntu.co.uk/2026/10/site-design-changes-2026-part-one",
-    "source": "OMG! Ubuntu",
-    "section": "linux",
-    "published": "2026-10-30T01:01:00Z",
-    "excerpt": "You may have noticed OMG! Ubuntu looking a little cleaner lately. Earlier this month, Sam and I finally rolled out a refreshed site backend, along with some changes to the bits you look at when you come here. Boring stuff to read about, I know. But a few of the changes were done because readers asked for them, so I wanted to quickly mention them. Firstly, the mobile homepage is now info-dense. Rec…",
-    "image_url": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/10/omg-shine-406x232.avif",
-    "weight": 1,
-    "first_seen": "2026-11-03T18:55:21.289776767Z",
-    "tags": [
-      "linux"
-    ]
-  },
-  {
-    "id": "215343ada5fc",
-    "title": "Briefing Chat: \u003cb\u003eDog years: could longevity science extend your pets' lives?\u003c/b\u003e",
-    "url": "https://www.nature.com/articles/d41586-026-03553-7",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-10-30T00:00:00Z",
-    "excerpt": "Nature, Published online: 30 October 2026; doi:10.1038/d41586-026-03553-7 Nature staff discuss the emerging field of pet longevity — plus, a researcher decides not to care about their student reviews. Are they wrong?",
-    "weight": 1.2,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "2ec89deb450e",
-    "title": "Author Correction: Rh\u003csup\u003e3+\u003c/sup\u003e stabilized in KRh@MFI catalyses regioselective hydroformylation",
-    "url": "https://www.nature.com/articles/s41586-026-11337-2",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-10-30T00:00:00Z",
-    "excerpt": "Nature, Published online: 30 October 2026; doi:10.1038/s41586-026-11337-2 Author Correction: Rh 3+ stabilized in KRh@MFI catalyses regioselective hydroformylation",
-    "weight": 1.2,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "32023200d3d5",
-    "title": "Patrick Stewart dies: how Captain Picard inspired today’s science leaders",
-    "url": "https://www.nature.com/articles/d41586-026-03543-9",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-10-30T00:00:00Z",
-    "excerpt": "Nature, Published online: 30 October 2026; doi:10.1038/d41586-026-03543-9 Researchers say his portrayal of the Star Trek character represented curiosity, thoughtfulness and an effort to understand others.",
-    "weight": 1.2,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "4591df58353e",
-    "title": "Record-breaking retraction: scholarly publisher pulls 1,400 conference papers on one day",
-    "url": "https://www.nature.com/articles/d41586-026-03455-8",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-10-30T00:00:00Z",
-    "excerpt": "Nature, Published online: 30 October 2026; doi:10.1038/d41586-026-03455-8 Announcement by IEEE follows publication of a study showing the retracted papers are linked to paper mills.",
-    "weight": 1.2,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "ac5d67b902a3",
-    "title": "Are dinosaur fossils hogging top journals? Analysis sparks debate over ‘charismatic’ finds",
-    "url": "https://www.nature.com/articles/d41586-026-03512-2",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-10-30T00:00:00Z",
-    "excerpt": "Nature, Published online: 30 October 2026; doi:10.1038/d41586-026-03512-2 Fossils of dinosaurs, mammals and other glamorous species are over-represented in high-profile titles, suggests a study of thousands of palaeontology papers.",
-    "weight": 1.2,
-    "first_seen": "2026-11-02T16:31:43.526468419Z",
-    "tags": [
-      "biology"
-    ]
-  },
-  {
-    "id": "c8396388512d",
-    "title": "I built the UK government’s metascience unit — here’s what countries need to know",
-    "url": "https://www.nature.com/articles/d41586-026-03502-4",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-10-30T00:00:00Z",
-    "excerpt": "Nature, Published online: 30 October 2026; doi:10.1038/d41586-026-03502-4 To find evidence-backed ways to improve grant-funding processes, metascientists need freedom and money to experiment, as well as leaders who are willing to make change.",
-    "weight": 1.2,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "f27e7cd26286",
-    "title": "Somewhere over the transcontinental burrito tunnel",
-    "url": "https://www.nature.com/articles/d41586-026-03368-6",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-10-30T00:00:00Z",
-    "excerpt": "Nature, Published online: 30 October 2026; doi:10.1038/d41586-026-03368-6 Pipe dreams.",
-    "weight": 1.2,
-    "first_seen": "2026-11-02T16:31:43.526468419Z"
-  },
-  {
-    "id": "77ec3c2a9364",
-    "title": "Gelly is a GTK desktop music player for Jellyfin and Navidrome",
-    "url": "https://www.omgubuntu.co.uk/2026/10/gelly-jellyfin-desktop-music-player-linux",
-    "source": "OMG! Ubuntu",
-    "section": "linux",
-    "published": "2026-10-29T23:22:00Z",
-    "excerpt": "If you run your own music streaming server using Jellyfin or Navidrome/Subsonic, and you want a solid desktop player to browse and stream your library in, Gelly is worth a look. It bills itself as a “native, lightweight music player” for the aforementioned streaming servers (along with compatible ones). It’s written in Rust and GTK4/libadwaita and, as any good player should, it lets you browse, pl…",
-    "image_url": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/10/gelly-jellyfin-gtk-player-406x232.avif",
-    "weight": 1,
-    "first_seen": "2026-11-03T18:55:21.289776767Z",
-    "tags": [
-      "rust"
     ]
   }
 ]
