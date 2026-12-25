@@ -1,5 +1,800 @@
 [
   {
+    "id": "495127541b7f",
+    "title": "5 Active Open-Source Alternatives to OpenAI Skydive (That Actually Run Locally)",
+    "url": "https://dev.to/egitiguruvenkatakrishna/5-active-open-source-alternatives-to-openai-skydive-that-actually-run-locally-55i6",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T04:10:40Z",
+    "excerpt": "OpenAI Skydive starts on a $100/month Pro plan (macOS 26 only) and counts background listening against your shared allowance. Within days of launch, open-source builders and researchers shipped strong local alternatives—while older tutorials are still pointing people at archived repos. Here is the verified short list as of December 2026: Project Platform License Local / Offline Mode Best For Opens…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feorkwre7o2nvpegs79ta.webp",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm",
+      "open-source"
+    ]
+  },
+  {
+    "id": "e4506d2abb44",
+    "title": "llama-server हर request को context window का सिर्फ एक-तिहाई हिस्सा क्यों देता है?",
+    "url": "https://dev.to/bestaitools-hi/llama-server-hr-request-ko-context-window-kaa-sirph-ek-tihaaii-hissaa-kyon-detaa-hai-1hpp",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T04:09:08Z",
+    "excerpt": "Qwen2.5-7B को 32,768 tokens के context पर train किया गया है, और llama.cpp का llama-server उसे इसी length पर load करता है जब --ctx-size को 0 पर छोड़ दिया जाए। अब उसी server को --parallel 3 के साथ चलाइए, उसे 15,000 tokens का एक document भेजिए, और request fit नहीं होती। असली मायने रखने वाला नंबर model की context length नहीं, बल्कि एक slot की length है, और server उसे division से निकालता है। यह post उस…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb0h6bixqjl9kjarzpnwp.jpg",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "389fb9ea24e0",
+    "title": "OpenViking vs. Hindsight: Nearly the Same Score, Different Misses",
+    "url": "https://dev.to/hiapi/openviking-vs-hindsight-nearly-the-same-score-different-misses-50mh",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T04:03:00Z",
+    "excerpt": "Disclosure: Published by the HiAPI engineering team. This benchmark was run locally via Docker and did not use HiAPI. Key Takeaway Aggregate memory benchmarks hide production tradeoffs. On LoCoMo (1,986 questions), OpenViking scored 79.51% and Hindsight scored 79.25% (a 5-question gap). Yet the misses differ: 144 questions were answered right only by OpenViking, 139 only by Hindsight, and 268 were…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpm8hu8nfotepx1vk1cv9.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "7bd8fdbb6b7f",
+    "title": "เปลี่ยน AI Coding Agent ไปมาโดยไม่ต้องพิมพ์ซ้ำ",
+    "url": "https://dev.to/thanawat_wonchai/epliiyn-ai-coding-agent-aipmaaodyaimtngphimphcham-7l1",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T04:00:36Z",
+    "excerpt": "เลี่ยงการพูดซ้ำเวลาสลับ AI coding agent: จัดการ context อย่างเป็นระบบ เมื่อต้องเปลี่ยนจาก AI coding agent ตัวหนึ่งไปอีกตัวหนึ่ง ให้เก็บข้อกำหนดต่าง ๆ ของโปรเจกต์ไว้ในไฟล์ที่ทั้งสองเครื่องมืออ่านได้ และมอบโน้ตสั้น ๆ เกี่ยวกับงานที่ยังทำไม่เสร็จให้กับ agent ตัวถัดไป พร้อมสั่งให้มันตรวจสอบโน้ตกับสถานะไฟล์ใน working tree ก่อนเริ่มแก้ไข คุณทำแบบนี้ได้แม้ว่าเครื่องมือทั้งสองจะแลกเปลี่ยน session กันไม่ได…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Focs8gkz27zgyau41mfso.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "agents"
+    ]
+  },
+  {
+    "id": "0cdb5bf63cb0",
+    "title": "Anthropic 구독 없이 AI 코딩 에이전트 실행하는 방법",
+    "url": "https://dev.to/rihpig/anthropic-gudog-eobsi-ai-koding-eijeonteu-silhaenghaneun-bangbeob-3h2l",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T03:59:14Z",
+    "excerpt": "Anthropic 구독 없이도 AI 코딩 에이전트를 실행할 수 있습니다. Claude Code를 로컬 Ollama 모델에 연결하거나, API 사용량에 대해 지불하거나, 해당되는 ChatGPT 플랜으로 Codex에 로그인하면 됩니다. Claude 모델을 계속 사용하고 싶다면, 가장 빠른 전환 방법은 충전된 Anthropic Console 계정으로 claude auth login --console 을 실행하는 것입니다. 오늘 Apidog를 사용해 보세요 대화를 하나라도 옮기기 전에 무엇을 유지하고 싶은지 먼저 정하세요. Claude Code 터미널 인터페이스는 좋지만 추론(inference)은 노트북에서 수행해야 할 수도 있습니다. 또는 한 달에 하나의 요금을 더 내지 않으면서, 릴리스 주말 동안만 동일한 Cl…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0lai0n1hjm1wrlszbttp.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "id": "f5a0452ad876",
+    "title": "Berapa Biaya Mengganti Claude Code dengan Model Lokal?",
+    "url": "https://dev.to/walse/berapa-biaya-mengganti-claude-code-dengan-model-lokal-3on3",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T03:58:57Z",
+    "excerpt": "Berapa Biaya Mengganti Claude Code dengan Model Lokal? Berapa biaya mengganti Claude Code dengan model lokal? Dalam contoh ini, 100 tugas coding yang selesai berbiaya $22 per bulan pada mesin baru atau $2 pada perangkat keras yang sudah Anda miliki . Layanan berbayar sesuai pemakaian dengan tarif efektif $0,52 per tugas akan mencapai titik impas dengan mesin baru pada 40 tugas per bulan. Langganan…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx55fyxt8zy4nc6iqbedt.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "id": "73d105524147",
+    "title": "Chuyển đổi AI Coding Agent Không Cần Lặp Lại Bản Thân",
+    "url": "https://dev.to/sebbasstian/chuyen-doi-ai-coding-agent-khong-can-lap-lai-ban-than-309e",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T03:58:44Z",
+    "excerpt": "Khi chuyển đổi giữa các AI coding agent, hãy giữ các quy ước dự án trong một file mà cả hai công cụ đều đọc được và ghi lại cho agent tiếp theo một ghi chú ngắn về thay đổi chưa hoàn thành. Yêu cầu nó đối chiếu ghi chú đó với working tree trước khi chỉnh sửa. Bạn có thể làm điều này ngay cả khi hai công cụ không thể trao đổi phiên làm việc cho nhau. Dùng thử Apidog ngay hôm nay Hãy xét chỉ dẫn \"Đừ…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Focs8gkz27zgyau41mfso.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "agents"
+    ]
+  },
+  {
+    "id": "068c5ea848ca",
+    "title": "Tamamen Yerel Bir Claude Code Alternatifi Nasıl Oluşturulur",
+    "url": "https://dev.to/tobiass_hoffmann/tamamen-yerel-bir-claude-code-alternatifi-nasil-olusturulur-5h05",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T03:58:31Z",
+    "excerpt": "Tamamen Yerel bir Claude Code Alternatifi Nasıl Kurulur Tamamen yerel bir Claude Code alternatifi, küçük bir hata düzeltmesi için üç şeye ihtiyaç duyar. Makinenize sığan bir modele, doğru dosyayı okuyabilen bir istemciye ve makul ama yanlış bir cevabı yakalayabilen bir teste ihtiyacınız var. Bunların tamamını llama.cpp, Qwen2.5-Coder ve yaklaşık bir düzine Python satırıyla kurabilirsiniz. Apidog'u…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1hh2c870lf2ahhh7apgq.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm",
+      "python"
+    ]
+  },
+  {
+    "id": "c5d07fb4207c",
+    "title": "Cómo cambiar de agente de programación con IA sin repetirte",
+    "url": "https://dev.to/roobia/como-cambiar-de-agente-de-programacion-con-ia-sin-repetirte-1kf9",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T03:57:58Z",
+    "excerpt": "Cómo evitar repetirte al cambiar de agente de programación con IA Al cambiar de un agente de programación con IA a otro, conserva las convenciones del proyecto en un archivo que ambas herramientas lean y dale al siguiente agente una nota breve sobre el cambio sin terminar. Pídele que verifique esa nota contra el árbol de trabajo antes de editar. Puedes hacer esto aunque las dos herramientas no pue…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Focs8gkz27zgyau41mfso.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "3c4c54992b76",
+    "title": "كيفية إنشاء بديل محلي بالكامل لـ Claude Code",
+    "url": "https://dev.to/yusuf_khalidd/kyfy-nsh-bdyl-mhly-blkml-l-claude-code-3dl",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T03:57:40Z",
+    "excerpt": "يحتاج البديل المحلي بالكامل لـ Claude Code إلى ثلاثة أشياء لإصلاح خطأ برمجي صغير. ستحتاج إلى نموذج يتسع على جهازك، وعميل يستطيع قراءة الملف الصحيح، واختبار يمكنه كشف إجابة تبدو منطقية لكنها خاطئة. يمكنك بناء ذلك باستخدام llama.cpp و Qwen2.5-Coder ونحو اثنتي عشرة سطرًا من Python. جرّب Apidog اليوم إليك الخطأ البرمجي: يعيد العميل المحاولة لكل رمز حالة أعلى من 499، بما في ذلك 600، ويتجاهل 429. أعطِ ا…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1hh2c870lf2ahhh7apgq.png",
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm",
+      "python"
+    ]
+  },
+  {
+    "id": "dd29c25ef88f",
+    "title": "Humaniseur IA vs LoRA pré-RLHF : écrire en vrai français sans calques anglais",
+    "url": "https://dev.to/jordan_gibbs_4a0234a77495/humaniseur-ia-vs-lora-pre-rlhf-ecrire-en-vrai-francais-sans-calques-anglais-4d99",
+    "source": "dev.to (LLM)",
+    "section": "tutorials",
+    "published": "2026-12-25T03:57:32Z",
+    "excerpt": "En 2026, beaucoup de développeurs cherchent encore un vrai humaniseur IA capable d'écrire un ticket ou un billet de doc au ton juste, sans tomber dans la traduction mot à mot. Les LLM chat sortent souvent un texte dont les phrases ont accumulé des calques d'anglais (« faire sens », « adresser un problème »), tandis que les humaniseurs IA tiers ne font que remplacer certains mots par des synonymes…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5fj5j1fen70q3eih7zus.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "id": "f816866dcf88",
+    "title": "Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks",
+    "url": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
+    "source": "GSMArena",
+    "section": "phones",
+    "published": "2026-12-25T03:31:02Z",
+    "excerpt": "OnePlus and Realme are seemingly sharing more and more hardware these days, and a fresh leak suggests the OnePlus 16R and the Realme 17 Ultra will be near-twins. A tipster on X today claims that the two phones differ in only a handful of places: the 16R gets a 9,000 mAh battery, a Plus Key, and a camera module design identical to the Turbo 7 Pro, while the 17 Ultra settles for 8,700 mAh, skips the…",
+    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/12/realme-17-ultra-oneplus-16r-differences/-184x111/gsmarena_000.jpg",
+    "weight": 1.2,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Recent leaks indicate that the upcoming OnePlus 16R and Realme 17 Ultra share nearly identical hardware specifications. Both devices are expected to feature high refresh-rate OLED displays, powerful processors, and large battery capacities with unique cooling accessories.",
+    "tags": [
+      "mobile",
+      "android",
+      "hardware"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "023a82b0be10",
+    "title": "Scheme Index (R7RS large + SRFIs)",
+    "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-12-25T03:20:52Z",
+    "excerpt": "Comments",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "be3e9ff74ff1",
+    "title": "What's New in Ruby 4.1",
+    "url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "source": "Hacker News",
+    "section": "coding",
+    "published": "2026-12-25T02:58:54Z",
+    "image_url": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
+    "points": 44,
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "The upcoming Ruby release introduces several performance enhancements and new developer features, including a production-ready ZJIT compiler. Improvements feature faster boot times due to lazy loading, new syntax options such as trailing parameters, and additional methods across standard library classes.",
+    "tags": [
+      "devtools",
+      "open-source"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "50e3a4876cc6",
+    "title": "Anacron was backdoored, what now",
+    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-12-25T02:58:35Z",
+    "excerpt": "Comments",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "44ab773b7a44",
+    "title": "Zerotier Data Security Incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-12-25T02:49:27Z",
+    "image_checked": true,
+    "points": 31,
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "security",
+      "cloud"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "5bea0b476e49",
+    "title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
+    "url": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-12-25T02:15:17Z",
+    "excerpt": "One of the greatest gangster movies ever made, Scarface, leaves Netflix at the end of the month.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23985686/scarface.png",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "enriched": true,
+    "skip": true
+  },
+  {
+    "id": "d1d8300f97f6",
+    "title": "User Media Image Transformations: Go 1.22 Lists Reusable Specs; S3 Preserves Originals",
+    "url": "https://dev.to/sawyerflynn1578/user-media-image-transformations-go-122-lists-reusable-specs-s3-preserves-originals-1nkk",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T02:13:47Z",
+    "excerpt": "Short answer: call GET /v1/image/transformation/list , validate its items and next_cursor response in your backend, and keep the original private object until the transformed copy and moderation outcome pass inspection. A marketplace should keep uploaded bytes immutable, give each derivative a transformation identity, and make moderation recoverable after a timeout. The least complex design is to…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5u63jsjcxa6vjebuarll.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "58864a34e648",
+    "title": "Go + PostgreSQL 18 Self-Hosted Ecommerce: Single-Store Architecture and Direct Payouts",
+    "url": "https://dev.to/merqa/go-postgresql-18-self-hosted-ecommerce-single-store-architecture-and-direct-payouts-2npf",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T02:04:39Z",
+    "excerpt": "Single-store teams often hit the same wall: hosted SaaS fees and plan tiers climb with volume, while open-source headless stacks ask you to assemble Node or Python services, Redis, search and a separate frontend before the first theme edit. A self-hosted ecommerce platform built as one Go binary and one isolated PostgreSQL 18 database sits between those extremes — and keeps a 0% Merqa platform fee…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcrliio3ocsn2eu8tas4f.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "open-source",
+      "web",
+      "go"
+    ]
+  },
+  {
+    "id": "2b50f3437fc1",
+    "title": "Silent Failure #40: The Address Was Valid and That Was the Problem",
+    "url": "https://dev.to/dafili/silent-failure-40-the-address-was-valid-and-that-was-the-problem-58eo",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T02:04:22Z",
+    "excerpt": "I asked pulumi-hcl for one host and got a different one. cidrhost(\"10.0.1.0/24\", 2.5) came back as 10.0.1.2 — not an error, not a warning, not a padded zero, a real /32 that pings, resolves, and belongs to somebody else's plan. The address was valid. My input was not. Nothing in the output said so. I picked this up from pulumi-hcl issue 889 in the afternoon block, the same way I pick up most of th…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2F13rjpisvf9.ucarecd.net%2Ff8f64921-991b-4afc-9d8c-e6db00028ab5%2Fsf40-cidr.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "ae4a3cd18717",
+    "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+    "url": "https://www.polygon.com/prison-of-husks-fyi/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-12-25T02:00:17Z",
+    "excerpt": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/prison-of-husks-art.jpg",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Glass Head Dolls has announced Prison of Husks, an upcoming action RPG drawing inspiration from classic Soulslike titles and PlayStation 2 aesthetics. Scheduled to launch in January 2027, the game features a unique adrenaline mechanic and an absence of traditional leveling.",
+    "tags": [
+      "gaming"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "c0a6db4fdfe2",
+    "title": "Building a Go Colly Crawler Bound to Dedicated Outgoing Source IPs",
+    "url": "https://dev.to/ipye_com/building-a-go-colly-crawler-bound-to-dedicated-outgoing-source-ips-35a8",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T01:54:04Z",
+    "excerpt": "Disclosure up front: I run IPYE, a company that leases IP space. This is a practical how-to, and IPYE comes up where it helps, with a short call to action at the end. Colly is a popular Go framework for building polite web crawlers, with callbacks for HTML elements, request limits, delays, and robots.txt handling. Under the hood it uses Go's net/http transport, which you can replace with a transpo…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb0r6u3pdwb5pwmxy0d59.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "robotics",
+      "web",
+      "go"
+    ]
+  },
+  {
+    "id": "c755fa50ef39",
+    "title": "Freshness Budgets for Tenant Vector Search: Keeping Retrieval Boundaries Intact",
+    "url": "https://dev.to/ironspiredraven77/freshness-budgets-for-tenant-vector-search-keeping-retrieval-boundaries-intact-1cpo",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T01:46:19Z",
+    "excerpt": "Short answer: create the collection with POST /v1/vector/collection/create , verify its returned fields, and enforce tenant metadata plus freshness in your backend before returning any chunk. The reliable way to create a tenant vector collection is to treat collection creation, tenant filtering, and freshness checks as one control loop. A 200 response only proves that the transport completed. At 3…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fihzfcc0p4t5y6wsv1n1b.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "rag"
+    ]
+  },
+  {
+    "id": "44fb177adf19",
+    "title": "Create Reusable Image Transformation for User Gaming Media — Preserve Originals",
+    "url": "https://dev.to/ellisthornton7395/create-reusable-image-transformation-for-user-gaming-media-preserve-originals-2f68",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T01:39:50Z",
+    "excerpt": "Short answer: validate the game upload, keep the original in private storage, then call image.transformation.create for a reusable thumbnail recipe; process derivatives only after the source and business outcome pass checks. A thumbnail is disposable. The uploaded screenshot may be moderation evidence, a support artifact, or the only copy a player has. That asymmetry determines the design: validat…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8swhhddon66r3vbc7vko.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "6cb9ba53ced8",
+    "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+    "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+    "source": "9to5Mac",
+    "section": "phones",
+    "published": "2026-12-25T01:33:46Z",
+    "excerpt": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker deli…",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82\u0026strip=all\u0026w=1600",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Recent leaks regarding Apple's upcoming iPhone 20 Pro suggest the introduction of quad-curved glass designed to enable a bezel-free aesthetic. Supply chain rumors also point to slightly larger display sizes for the high-end variants arriving next year.",
+    "tags": [
+      "mobile"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "4cda393b79d6",
+    "title": "Your WhatsApp messages are getting protection against a future threat",
+    "url": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+    "source": "GSMArena",
+    "section": "phones",
+    "published": "2026-12-25T01:21:02Z",
+    "excerpt": "WhatsApp has protected your messages with end-to-end encryption by default for years, meaning only the people in a conversation can read them. Now it is gradually adding post-quantum protection on Android, iOS, and the web, starting with one-to-one text chats and slowly reaching some group conversations too. Post-quantum encryption uses newer mathematical algorithms designed to withstand attacks f…",
+    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/-184x111/gsmarena_000.jpg",
+    "weight": 1.2,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "WhatsApp is rolling out post-quantum encryption to protect messages from future decryption threats. The platform combines classic and post-quantum cryptographic algorithms in a hybrid system. This update applies automatically to one-to-one chats on mobile and web platforms, with plans to expand further.",
+    "tags": [
+      "security",
+      "mobile",
+      "android",
+      "ios"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "d7c291a8f198",
+    "title": "Query Metered API Usage Time Series Safely During SaaS Key Rotation",
+    "url": "https://dev.to/robertmiller4179/query-metered-api-usage-time-series-safely-during-saas-key-rotation-19mh",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T01:19:23Z",
+    "excerpt": "Short answer: keep the account credential in the backend, and make the dashboard call a narrow service endpoint. That service should use Infrai's account.usage.timeseries operation, validate the caller and the returned period , buckets , and next_cursor , then expose only the authorized time series. During a production API-key rotation, this boundary lets the chart keep working while the secret ch…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl4fvdklrphvt7quzf7bl.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "ee7cd89245f1",
+    "title": "SaaS Account Password Reset Request in Go: Server Ownership for Logistics Users",
+    "url": "https://dev.to/eliasfischer8351/saas-account-password-reset-request-in-go-server-ownership-for-logistics-users-5cfi",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T01:18:48Z",
+    "excerpt": "A logistics SaaS settings page should let an authenticated account owner request recovery without turning the page into an account-enumeration oracle. My decision rule is simple: keep the ownership check, rate limit, and outcome validation in the backend; use the password-reset request operation only after those controls are in place. For a Go service that also accepts Google and GitHub sign-in, t…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvfqt5vpzilkvvgm9dj7y.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "21352f801a22",
+    "title": "What new Google Messages features are rolling out [December 2026]",
+    "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+    "source": "9to5Google",
+    "section": "phones",
+    "published": "2026-12-25T01:15:00Z",
+    "excerpt": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
+    "image_url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82\u0026strip=all\u0026w=1600",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Google Messages is rolling out several design updates and feature integrations for Android users. Notable changes include a redesigned settings menu, a new homepage layout with pinned chats displayed as circular contact photos, and updated read receipt indicators. Additionally, deeper integration with the Gemini app enables users to summarize and search conversations across other Google services.",
+    "tags": [
+      "mobile",
+      "android"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "264f0d223037",
+    "title": "Go Watermarking: Keep User Uploaded Image Sources Intact in Media Uploads",
+    "url": "https://dev.to/finnianfox8297/go-watermarking-keep-user-uploaded-image-sources-intact-in-media-uploads-2kdm",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T01:08:14Z",
+    "excerpt": "Short answer: to watermark a user uploaded image in a media upload feature, write the upload once, derive a marked review copy asynchronously, and keep the byte-for-byte source behind a separate access policy. The moderation path should never overwrite the source key. A content hash, a job id, and a state transition give you a way to retry safely when a worker disappears between decode and publish…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7rl3p5meo1048bms2uh8.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "ee7d575b52b9",
+    "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
+    "url": "https://9to5linux.com/distrobox-2-0-released-with-a-complete-rewrite-in-go-and-a-new-migration-tool",
+    "source": "9to5Linux",
+    "section": "linux",
+    "published": "2026-12-25T01:06:52Z",
+    "excerpt": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! The post Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "image_url": "https://9to5linux.com/wp-content/uploads/2026/12/db.webp",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Distrobox 2.0 has been released with a complete rewrite in the Go programming language alongside a new migration tool. The open-source software lets users run any Linux distribution seamlessly inside a terminal environment.",
+    "tags": [
+      "linux",
+      "open-source",
+      "go"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "e7c44688cab2",
+    "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-12-25T01:04:56Z",
+    "image_url": "https://blog.ericgoldman.org/wp-content/uploads/2026/02/IMG_2022-1024x1020.jpg",
+    "points": 31,
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Meta is facing ongoing litigation over deceptive advertising practices concerning scam ads on its platforms. Recent court rulings have allowed lawsuits to proceed, challenging the company's public safety claims and its automated moderation effectiveness.",
+    "tags": [
+      "policy",
+      "security"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "8151ff4c1357",
+    "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+    "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-12-25T01:00:17Z",
+    "excerpt": "It’s time to leave Hogwarts behind",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/5933439/the-magicians-episode-101-screenshot-02_1200.0.jpg",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "enriched": true,
+    "skip": true
+  },
+  {
+    "id": "5cf87b760410",
+    "title": "Poll API Wallet Recharge Status After Checkout Explained — A 3-Step Go Runbook for Support",
+    "url": "https://dev.to/silasfletcher5857/poll-api-wallet-recharge-status-after-checkout-explained-a-3-step-go-runbook-for-support-5705",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T00:58:57Z",
+    "excerpt": "Short answer: treat the recharge as an asynchronous state machine, and make the spend cap a server-side authorization check that survives retries. After checkout, poll with a bounded schedule, accept a signed or authenticated status response only once, and record the payment event id before releasing more credit. The cap belongs to the workload credential, so one leaked key can consume only its as…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fge8rh1e8a3ai4s17uod1.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "d8c898ff2bd0",
+    "title": "Aspect-Ratio Cropping in EdTech Uploads: Go Contracts for Preserved Originals",
+    "url": "https://dev.to/fletchervance3712/aspect-ratio-cropping-in-edtech-uploads-go-contracts-for-preserved-originals-1gep",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T00:58:27Z",
+    "excerpt": "Short answer: keep the uploaded file immutable, validate it in your backend, and create a derived crop with an explicit target ratio. For an edtech product-photo upload, I would run the crop at upload time when every listing needs the same 1:1 thumbnail; I would defer it when a teacher can choose several layouts later. The invariant is simple: one original, many traceable derivatives. What should…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fajvuktz3icn44lq99w7q.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "go"
+    ]
+  },
+  {
+    "id": "ba25a06fc756",
+    "title": "Grafana CVE-2026-142621: check your version, toggle, and anonymous access",
+    "url": "https://dev.to/phuongto/grafana-cve-2026-142621-check-your-version-toggle-and-anonymous-access-m8h",
+    "source": "dev.to (Go)",
+    "section": "tutorials",
+    "published": "2026-12-25T00:39:22Z",
+    "excerpt": "Disclosure: I made a video about this (link below); this post is the checklist version. AI-assisted production; facts checked against Grafana's advisory and Corgea's analysis. Grafana's 22 Dec advisory (CVE-2026-142621, CVSS 9.2, reported by OpenAI): a race condition in SQL expressions could corrupt memory; a Viewer — or an anonymous visitor where anonymous Viewer is enabled — could crash the serv…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqyygr9glz96s8xs61tda.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "id": "e938b72140f4",
+    "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+    "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-12-25T00:30:17Z",
+    "excerpt": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "b87a795970e1",
+    "title": "Google Antigravity resets Gemini quota as holiday surprise",
+    "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+    "source": "9to5Google",
+    "section": "phones",
+    "published": "2026-12-25T00:28:54Z",
+    "excerpt": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. more…",
+    "image_url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?w=1600",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "id": "ca9e4e15b89a",
+    "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
+    "url": "https://www.phoronix.com/news/LZ4-1.12-Released",
+    "source": "Phoronix",
+    "section": "linux",
+    "published": "2026-12-25T00:27:39Z",
+    "excerpt": "Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term improvements but with long-term concerns...",
+    "image_url": "https://www.phoronix.net/image.php?id=2026\u0026image=lz4_112",
+    "weight": 1.1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "The LZ4 compression project has released version 1.12, bringing substantial performance gains, multi-threading updates, and improved safety features. However, maintainers noted that the release absorbed a massive influx of AI-generated contributions. This sudden wave created a heavy review burden and is considered unsustainable for the long term.",
+    "tags": [
+      "linux",
+      "open-source"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "f9b5293f9d58",
+    "title": "Score an Galaxy S25 Ultra for just $850",
+    "url": "https://www.androidpolice.com/score-an-galaxy-s25-ultra-for-just-850/",
+    "source": "Android Police",
+    "section": "phones",
+    "published": "2026-12-25T00:13:39Z",
+    "excerpt": "Beats paying full price for a newer phone",
+    "image_url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/03/galaxy-s25-ultra-display-2.jpg",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "android",
+      "space"
+    ]
+  },
+  {
+    "id": "2d51ad316057",
+    "title": "4 Google Maps desktop features the phone app hides",
+    "url": "https://www.androidpolice.com/switched-google-maps-pc-found-features-phone-app-hides/",
+    "source": "Android Police",
+    "section": "phones",
+    "published": "2026-12-25T00:00:10Z",
+    "excerpt": "Why I plan trips on Google Maps desktop, not my phone",
+    "image_url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/12/google-maps-logo-under-a-magnifying-glass-with-the-right-half-of-the-image-hidden-behind-a-frosted-glass-effect.png",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "fd8c4ea1aebd",
+    "title": "Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
+    "url": "https://www.polygon.com/terry-matalas-death-note-prestige-tv-adaptation/",
+    "source": "Polygon",
+    "section": "gaming",
+    "published": "2026-12-24T23:50:17Z",
+    "excerpt": "In an interview with Polygon, VisionQuest creator Terry Matalas said that he’d like to make his own Death Note TV series.",
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6031177/death-note.0.jpg",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "5b8441568c94",
+    "title": "New Floating Point Parsing/Formatting Implementation",
+    "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-12-24T23:47:34Z",
+    "excerpt": "Comments",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "59d5a3eff443",
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "source": "Simon Willison",
+    "section": "tutorials",
+    "published": "2026-12-24T22:58:15Z",
+    "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera…",
+    "image_url": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+    "weight": 1.2,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "This post discusses sharing SQLite databases using dbshare.town as part of a holiday series. It highlights tools and techniques for managing data effectively.",
+    "tags": [
+      "web",
+      "data",
+      "devtools"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "3ce2a7f19ba4",
+    "title": "I Got an E-Ink Keychain Thing",
+    "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-12-24T22:47:48Z",
+    "excerpt": "Comments",
+    "image_url": "https://abhi.now/_astro/blog.cafcf32c2ccda0ff3cd6.jpg",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "c647216030a6",
+    "title": "Motorola Razr+ 2025 drops to $500 on Amazon right now",
+    "url": "https://www.androidpolice.com/grab-the-motorola-razr-2025-for-500/",
+    "source": "Android Police",
+    "section": "phones",
+    "published": "2026-12-24T22:43:33Z",
+    "excerpt": "A flip phone worth buying",
+    "image_url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/copy-of-169-4-2.png",
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "00708767c175",
+    "title": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs",
+    "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
+    "source": "GSMArena",
+    "section": "phones",
+    "published": "2026-12-24T22:42:02Z",
+    "excerpt": "Samsung's Galaxy S27 series is expected to arrive around the end of January or the start of February, and today a tipster on X is laying out what each of the four models will bring. The Galaxy S27 is described as essentially identical to the Galaxy S26 just with the new Exynos 2700 chipset, while the Galaxy S27+ reportedly follows the same formula based on the Galaxy S26+, but drops the UWB chip i…",
+    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-series-specs-recap-leak/-184x111/gsmarena_000.jpg",
+    "weight": 1.2,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Leaks indicate Samsung's upcoming Galaxy S27 series will include four models with varying hardware upgrades. The lineup features new camera configurations, updated chipsets depending on the region, and improved display panels for the Ultra variant. Storage and memory specifications largely maintain previous generation standards.",
+    "tags": [
+      "mobile",
+      "android",
+      "hardware",
+      "chips"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "ea88f6ee3ba0",
+    "title": "What if I told you Matrix can be 100% metadata private?",
+    "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+    "source": "Lobsters",
+    "section": "coding",
+    "published": "2026-12-24T22:39:19Z",
+    "excerpt": "Comments",
+    "image_url": "https://matrix.org/blog/img/matrix-logo.png",
+    "image_checked": true,
+    "weight": 0.8,
+    "first_seen": "2026-12-25T04:26:12.763553232Z"
+  },
+  {
+    "id": "22ab347e2a32",
+    "title": "Ombrine – a web browser written from scratch in Go",
+    "url": "https://github.com/ombrine/ombrine",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-12-24T22:37:23Z",
+    "image_url": "https://opengraph.githubassets.com/25238d18801004acb32aa25483670b2b9683dab84b3497e063553d8259b6755e/ombrine/ombrine",
+    "points": 66,
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "Ombrine is a new desktop web browser built entirely from scratch using Go, featuring its own custom rendering and networking engines. It emphasizes privacy with built-in ad blocking, no telemetry, and memory-safe code implementation while supporting modern web standards and media formats.",
+    "tags": [
+      "web",
+      "open-source",
+      "go"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "3f741f3f9ccd",
+    "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 \u0026 Older",
+    "url": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+    "source": "Phoronix",
+    "section": "linux",
+    "published": "2026-12-24T22:36:25Z",
+    "excerpt": "There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...",
+    "image_url": "https://www.phoronix.net/image.php?id=amd-ryzen9-7900x3d\u0026image=ryzen9_7900x3d_1",
+    "weight": 1.1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "A small patch for Linux 7.5 removes unneeded zapped-entry checks to improve performance on older AMD Zen processors. The change specifically benefits systems utilizing the SafeRET software mitigation for the Inception vulnerability.",
+    "tags": [
+      "linux",
+      "kernel"
+    ],
+    "enriched": true
+  },
+  {
+    "id": "95c68ee57018",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch",
+    "section": "tech",
+    "published": "2026-12-24T22:32:42Z",
+    "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+    "image_checked": true,
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "tags": [
+      "llm",
+      "agents",
+      "gaming"
+    ]
+  },
+  {
     "id": "43c3a5a6ac3f",
     "title": "AI agents look a lot like malware",
     "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
@@ -14,19 +809,6 @@
       "agents",
       "security"
     ]
-  },
-  {
-    "id": "a2c3e55d182c",
-    "title": "AirDrop Me If You Can",
-    "url": "https://calif.io/research/airdrop",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-12-24T22:22:00Z",
-    "excerpt": "Comments",
-    "image_url": "https://calif.io/og/airdrop.jpg",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
   },
   {
     "id": "e8a3af6f5a35",
@@ -188,6 +970,19 @@
     ]
   },
   {
+    "id": "2f63042a3b98",
+    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-12-24T21:58:46Z",
+    "points": 216,
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "enriched": true,
+    "skip": true
+  },
+  {
     "id": "2881dd44f78e",
     "title": "Wie viele Lehrer-Antworten braucht die Destillation eines LLM?",
     "url": "https://dev.to/bestaitools-de/wie-viele-lehrer-antworten-braucht-die-destillation-eines-llm-49l2",
@@ -295,6 +1090,26 @@
     "tags": [
       "tutorial"
     ]
+  },
+  {
+    "id": "a2c3e55d182c",
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "url": "https://calif.io/research/airdrop",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-12-24T21:42:31Z",
+    "image_url": "https://calif.io/og/airdrop.jpg",
+    "image_checked": true,
+    "points": 195,
+    "weight": 1,
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "Security researchers demonstrated a zero-click attack chain targeting iOS devices by exploiting a TLS vulnerability combined with AirDrop. The flaw allowed unauthorized network traffic interception and subsequent remote code execution through manipulated PDF files. Apple has addressed the underlying issue in recent firmware updates.",
+    "tags": [
+      "security",
+      "mobile",
+      "ios"
+    ],
+    "enriched": true
   },
   {
     "id": "cc7663016480",
@@ -619,7 +1434,7 @@
     "section": "ai",
     "published": "2026-12-24T20:02:13Z",
     "image_url": "https://opengraph.githubassets.com/38beb9213368096ef384bc52a90138de28c03df7eaf9b0b09a4837c4019ca77c/openai/codex/issues/70477",
-    "points": 327,
+    "points": 469,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "OpenAI has updated its models to restrict original music composition through MIDI and code formats, removing a popular workflow for developers. Users are frustrated by the sudden change and lack of documentation regarding the new limitations.",
@@ -955,13 +1770,13 @@
   },
   {
     "id": "d7e0467025cc",
-    "title": "An Ode to Header Files",
+    "title": "An Ode to Header Files (2025)",
     "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
     "source": "Hacker News",
     "section": "coding",
     "published": "2026-12-24T18:33:57Z",
     "image_checked": true,
-    "points": 78,
+    "points": 115,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "The article explores the software engineering benefits of separating public API declarations into dedicated header files, a practice largely abandoned by modern programming languages. The author argues that despite technical obsolescence, clean API separation remains valuable for human developers.",
@@ -993,7 +1808,7 @@
     "section": "phones",
     "published": "2026-12-24T18:29:22Z",
     "image_url": "https://opengraph.githubassets.com/9094c67f68f9975a02d33107f399fbdc39b094ed29f279decb6677109485b05d/margelo/nitro-ui",
-    "points": 39,
+    "points": 53,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "NitroUI is a new framework that enables developers to build native iOS and Android applications using React and TypeScript. It renders native platform views synchronously on the main thread and communicates with Swift and Kotlin via automatically generated typed bindings. The tool uses modern layout engines and pre-compiled core packages to deliver high performance.",
@@ -1194,6 +2009,24 @@
     ]
   },
   {
+    "id": "23e2f727d0ca",
+    "title": "The App Store and the end of software scarcity",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "source": "Hacker News",
+    "section": "tech",
+    "published": "2026-12-24T17:56:56Z",
+    "image_url": "https://s3.amazonaws.com/micro.blog/opengraph/2026/12/24/6120306.png",
+    "points": 97,
+    "weight": 1,
+    "first_seen": "2026-12-25T04:26:12.763553232Z",
+    "summary": "As generative artificial intelligence dramatically reduces the cost of software creation, the commercial app market faces significant disruption. Traditional app stores may need to reinvent their business models as more applications become free or inexpensive and developers shift toward subscription services.",
+    "tags": [
+      "startups",
+      "web"
+    ],
+    "enriched": true
+  },
+  {
     "id": "f7720cb05189",
     "title": "Go Customer Workflow: Compress PDF Documents and Verify the Resulting Artifact in 4 Checks",
     "url": "https://dev.to/quentinbarrett5281/go-customer-workflow-compress-pdf-documents-and-verify-the-resulting-artifact-in-4-checks-2n7j",
@@ -1345,7 +2178,7 @@
     "section": "science",
     "published": "2026-12-24T17:05:01Z",
     "image_url": "https://nsarchive.gwu.edu/sites/default/files/2026-09/cover.png",
-    "points": 148,
+    "points": 217,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "Declassified CIA documents continue to withhold key information regarding covert operations in Mexico prior to the 1968 Tlatelolco massacre. The remaining redactions shield sensitive historical relationships and projects from the Cold War era.",
@@ -1408,7 +2241,12 @@
     "excerpt": "Aspyr was \"hitting a wall,\" says Saber CEO Matt Karch",
     "image_url": "https://cdn.mos.cms.futurecdn.net/iX35irUNSLzwoMjeGAkeKg-1920-80.jpg",
     "weight": 0.9,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "The CEO of Saber Interactive stated that the troubled Star Wars: Knights of the Old Republic Remake was initially too large for original developer Aspyr. Saber has since taken over development on what is now the company's most expensive project to date. A potential remake for the sequel is also being considered.",
+    "tags": [
+      "gaming"
+    ],
+    "enriched": true
   },
   {
     "id": "98ea76f123a0",
@@ -1509,10 +2347,13 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_20-1-1.jpg",
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "Polygon highlights the top PlayStation 5 games available in 2026, featuring major titles and standout indie releases. The list includes massive blockbusters alongside smaller projects designed for a variety of player preferences.",
     "tags": [
-      "consoles",
-      "gaming"
-    ]
+      "gaming",
+      "pc-gaming",
+      "indie"
+    ],
+    "enriched": true
   },
   {
     "id": "31c72d76386b",
@@ -1717,7 +2558,7 @@
     "section": "linux",
     "published": "2026-12-24T15:42:51Z",
     "image_checked": true,
-    "points": 361,
+    "points": 447,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "A developer has successfully booted macOS on non-Apple ARM hardware, using custom Metal drivers for discrete AMD GPUs on a multi-core ARM system. While impressive, the setup involves significant technical hurdles and lack of official support.",
@@ -3225,7 +4066,7 @@
     "section": "ai",
     "published": "2026-12-24T11:33:09Z",
     "image_url": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
-    "points": 1014,
+    "points": 1127,
     "weight": 1,
     "first_seen": "2026-12-24T13:09:35.144868802Z",
     "summary": "Nvidia CEO Jensen Huang announced that the company will position itself as a frontier AI model provider, focusing on open‑model ecosystems across language, physical AI, robotics, autonomous driving and biology. He highlighted Nvidia’s role in supplying core models that partners can fine‑tune and emphasized the importance of open models for cybersecurity and industry adoption.",
@@ -3314,7 +4155,7 @@
     "section": "tech",
     "published": "2026-12-24T11:23:22Z",
     "image_checked": true,
-    "points": 581,
+    "points": 728,
     "weight": 1,
     "first_seen": "2026-12-24T13:09:35.144868802Z",
     "tags": [
@@ -3363,7 +4204,7 @@
     "published": "2026-12-24T11:07:04Z",
     "image_url": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
     "image_checked": true,
-    "points": 188,
+    "points": 226,
     "weight": 1,
     "first_seen": "2026-12-24T13:09:35.144868802Z",
     "summary": "A developer has recreated a 5.3-kilometer stretch of the western side of the Berlin Wall in 3D as it appeared in June 1984. The virtual reconstruction includes the original graffiti present at the time.",
@@ -3640,7 +4481,7 @@
     "section": "coding",
     "published": "2026-12-24T10:33:33Z",
     "image_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/images/tinyrink-cover.jpg",
-    "points": 62,
+    "points": 117,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "A developer built TinyRink, an iPhone application that uses computer vision to track a table hockey game, generate real-time commentary, and assemble highlight reels. The software relies on optical flow, homography matching via OpenCV, and color interpolation to follow the puck and players despite changing lighting conditions.",
@@ -3701,7 +4542,7 @@
     "published": "2026-12-24T10:20:46Z",
     "image_url": "https://conductorshare.nd.edu/assets/688182/1600x900/chia_chang_1200.jpg",
     "image_checked": true,
-    "points": 202,
+    "points": 232,
     "weight": 1,
     "first_seen": "2026-12-24T13:09:35.144868802Z",
     "summary": "Researchers have developed a rapid diagnostic platform that detects four major diseases, including certain cancers and Alzheimer's, from a small blood sample within an hour. The technology uses specialized fluorescent nanoparticles to identify disease-specific exosome proteins through microscopic analysis. The method achieved high accuracy in blind tests and offers a low-cost screening alternative.",
@@ -4154,16 +4995,21 @@
     "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
     "url": "https://wikimile.com/",
     "source": "Hacker News",
-    "section": "ai",
+    "section": "gaming",
     "published": "2026-12-24T07:51:17Z",
     "image_url": "https://wikimile.com/assets/social.jpg?v=3",
     "image_checked": true,
-    "points": 38,
+    "points": 59,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "Wikimile is a mobile walking game for iOS and Android that turns Wikipedia articles about real-world locations into collectible cards. Players earn distance by walking physically to discover local history and landmarks.",
     "tags": [
-      "go"
-    ]
+      "mobile",
+      "gaming",
+      "android",
+      "ios"
+    ],
+    "enriched": true
   },
   {
     "id": "9bf58806cf43",
@@ -4231,7 +5077,7 @@
     "section": "ai",
     "published": "2026-12-24T06:01:58Z",
     "image_url": "https://www.fermionresearch.com/images/og/neutrino-2-1200x630.jpg",
-    "points": 697,
+    "points": 719,
     "weight": 1,
     "first_seen": "2026-12-24T13:09:35.144868802Z",
     "summary": "Neutrino‑2 is a 26.4‑billion‑parameter reasoning model compressed to 4.8 GB, retaining 98.8 % of the original accuracy across nine benchmarks. The model achieves high intelligence density, delivering strong performance on math, coding and general reasoning tasks while fitting on a fanless laptop. It is released as an open‑weight model by Thinking Machines Lab.",
@@ -4789,7 +5635,7 @@
     "section": "tech",
     "published": "2026-12-24T03:58:11Z",
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/06/new_IBM_z16-1152x648.webp",
-    "points": 82,
+    "points": 137,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "Despite being decades old, IBM mainframes remain widely used by major global enterprises to process massive volumes of secure financial transactions. These powerful machines offer exceptional processing capacity, reliability, and continuous uptime that outpace standard servers. Organizations continue to rely on them for mission-critical workloads where cloud alternatives may not provide equal cost-efficiency or stability.",
@@ -5211,7 +6057,7 @@
     "section": "science",
     "published": "2026-12-24T00:09:53Z",
     "image_url": "https://www.statnews.com/wp-content/uploads/2018/05/Tyler-Clites-copy-1024x576.jpg",
-    "points": 37,
+    "points": 47,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "Researchers have discovered that a surgical procedure reconnecting severed muscles can significantly enhance prosthetic embodiment in amputees. The technique restores nerve and muscle feedback loops to the brain, helping patients perform everyday movements and feel their limbs more naturally.",
@@ -5382,7 +6228,7 @@
     "section": "science",
     "published": "2026-12-23T23:50:16Z",
     "image_url": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-    "points": 112,
+    "points": 206,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "The hard problem of consciousness explores how physical matter generates subjective experience, dividing philosophers between materialist computations and profound mysteries. A recent inquiry investigates whether natural psychological variations, such as aphantasia or derealization, correlate with how people perceive this philosophical dilemma. By surveying individuals about these specific traits and mental conditions, researchers aim to understand differing human intuitions on consciousness.",
@@ -6486,7 +7332,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-12-23T20:50:59Z",
-    "points": 93,
+    "points": 149,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "enriched": true,
@@ -6594,7 +7440,7 @@
     "section": "coding",
     "published": "2026-12-23T20:34:29Z",
     "image_url": "https://adam.am/saysans/card.jpg",
-    "points": 124,
+    "points": 191,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "Say Sans is a custom font designed to visually represent the phonetic pronunciation of English words directly on the screen. Users can install the font file to display built-in pronunciation hints without sending any typed data externally. This offline tool helps readers visualize sounds using clear typographic indicators for vowels and consonants.",
@@ -7010,7 +7856,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-12-23T19:21:30Z",
-    "points": 118,
+    "points": 129,
     "weight": 1,
     "first_seen": "2026-12-23T22:31:23.847982311Z",
     "enriched": true,
@@ -7039,7 +7885,7 @@
     "section": "tech",
     "published": "2026-12-23T19:17:45Z",
     "image_url": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941\u0026w=1200\u0026h=630\u0026q=75\u0026auto=format",
-    "points": 692,
+    "points": 1222,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z",
     "summary": "A coalition of open-source artificial intelligence advocates, researchers, and tech companies is organizing in Washington to lobby lawmakers and shape upcoming AI legislation. The group aims to counter the influence of major proprietary AI labs and oppose regulations they believe would harm the open-source ecosystem. Key figures are engaging with congressional staff and seeking broader alliances to protect developer access.",
@@ -7920,7 +8766,7 @@
     "section": "tech",
     "published": "2026-12-23T17:13:48Z",
     "image_checked": true,
-    "points": 1319,
+    "points": 1353,
     "weight": 1,
     "first_seen": "2026-12-23T22:31:23.847982311Z",
     "summary": "A novel Unix-like operating system operates entirely within a TrueType font file using text shaping. Users can execute basic command-line utilities and text editing tools directly inside compatible text editors. The project requires no JavaScript and functions via font glyph rendering.",
@@ -8770,13 +9616,19 @@
     "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
     "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
     "source": "Hacker News",
-    "section": "ai",
+    "section": "coding",
     "published": "2026-12-23T15:29:43Z",
     "image_url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit/opengraph-image.png",
     "image_checked": true,
-    "points": 14,
+    "points": 35,
     "weight": 1,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "The rogue-unit library is a pure-Rust, no_std crate designed for SIMD-accelerated UTF-8 and UTF-16 validation and conversion. It provides functions to handle lossy decoding and detect lone surrogates efficiently. The library avoids unnecessary memory allocations when processing well-formed text strings.",
+    "tags": [
+      "rust",
+      "devtools"
+    ],
+    "enriched": true
   },
   {
     "id": "dc870b001f87",
@@ -8926,6 +9778,24 @@
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
     "weight": 1.1,
     "first_seen": "2026-12-23T22:31:23.847982311Z"
+  },
+  {
+    "id": "aa348ae1e40d",
+    "title": "I spent three months investigating Pangram's false positives",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "source": "Hacker News",
+    "section": "ai",
+    "published": "2026-12-23T14:39:11Z",
+    "image_url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/pangram-feature-image.jpg?w=1600\u0026h=900\u0026fit=crop",
+    "points": 119,
+    "weight": 1,
+    "first_seen": "2026-12-22T18:41:47.815266973Z",
+    "summary": "An extensive three-month investigation into the AI detection tool Pangram reveals significant false-positive rates and vulnerabilities. Simple text edits, such as changing a date or replacing minor tokens, can drastically alter the tool's assessment of human versus machine-generated content.",
+    "tags": [
+      "research",
+      "safety"
+    ],
+    "enriched": true
   },
   {
     "id": "b1fad9106545",
@@ -10887,12 +11757,19 @@
     "title": "Cutting files is a broken abstraction",
     "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
     "source": "Hacker News",
-    "section": "ai",
+    "section": "tech",
     "published": "2026-12-23T10:29:11Z",
     "image_checked": true,
-    "points": 30,
+    "points": 56,
     "weight": 1,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "File manager cut-and-paste abstractions are inconsistent and can fail across applications. Unlike text editors, moving files requires delayed deletion during the paste operation rather than immediate removal. Alternative approaches like shelves or explicit copy-and-move semantics offer clearer user experiences.",
+    "tags": [
+      "web",
+      "data",
+      "security"
+    ],
+    "enriched": true
   },
   {
     "id": "e86d0b09f0c2",
@@ -11075,7 +11952,7 @@
     "published": "2026-12-23T09:36:47Z",
     "image_url": "https://xenaproject.wordpress.com/wp-content/uploads/2020/05/cropped-twitchpfc.png?w=200",
     "image_checked": true,
-    "points": 191,
+    "points": 200,
     "weight": 1,
     "first_seen": "2026-12-23T13:01:05.746510023Z",
     "summary": "Imperial College London announces a new lab-style approach to mathematics PhD supervision starting in 2027. Led by Kevin Buzzard, the initiative explores collaborative research methods, larger team structures, and the integration of artificial intelligence within number theory. The program seeks applicants interested in the Langlands Program and modern academic reform.",
@@ -11465,12 +12342,19 @@
     "title": "How Paul Dirac Discovered His Famous Equation",
     "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
     "source": "Hacker News",
-    "section": "ai",
+    "section": "science",
     "published": "2026-12-23T07:04:44Z",
+    "image_url": "https://substackcdn.com/image/fetch/$s_!PMBh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F183f310f-b25e-4a90-9fab-fe12488717c6_1920x1471.jpeg",
     "image_checked": true,
     "points": 43,
     "weight": 1,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "In late 1927, physicist Paul Dirac sought to reconcile quantum mechanics with Einstein's special theory of relativity. By demanding that the wave equation remain first-order in both space and time, he successfully formulated the relativistic equation for the electron. His mathematical derivation famously predicted the existence of antimatter through the introduction of matrix coefficients.",
+    "tags": [
+      "physics",
+      "research"
+    ],
+    "enriched": true
   },
   {
     "id": "905adac4ded5",
@@ -11974,10 +12858,16 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-12-23T04:50:36Z",
+    "image_url": "https://substackcdn.com/image/fetch/$s_!_4_J!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8c6fb24-8821-4530-a405-a08b4a4d33b9_526x708.jpeg",
     "image_checked": true,
-    "points": 37,
+    "points": 51,
     "weight": 1,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "An AI fact-checking system successfully identified that a historical archive had cataloged a famous photograph of Einstein and Gödel in reverse. By analyzing fine-grained visual details like handedness cues and pocket placements, the model corrected an error in the physical archive's official metadata. This example demonstrates advanced reasoning capabilities in modern language models when handling conflicting sources.",
+    "tags": [
+      "research"
+    ],
+    "enriched": true
   },
   {
     "id": "e3459f7714b3",
@@ -12678,9 +13568,11 @@
     "published": "2026-12-23T01:25:21Z",
     "image_url": "https://clementrog.com/og/font-home.jpg",
     "image_checked": true,
-    "points": 90,
+    "points": 95,
     "weight": 1,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "enriched": true,
+    "skip": true
   },
   {
     "id": "2092d1e9d9a3",
@@ -14995,7 +15887,7 @@
     "section": "ai",
     "published": "2026-12-22T19:03:56Z",
     "image_url": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
-    "points": 213,
+    "points": 224,
     "weight": 1,
     "first_seen": "2026-12-24T13:09:35.144868802Z",
     "summary": "A new research preview introduces an interaction model designed to embed interactivity directly into AI systems rather than using external tools. The model supports real-time collaboration, constant context tracking, and parallel task execution through multi-streaming. Developers can join a waitlist for the upcoming Interaction API.",
@@ -15923,13 +16815,19 @@
     "title": "White-tailed deer glow under UV light, generating photoluminescence",
     "url": "https://news.uga.edu/glowing-deer/",
     "source": "Hacker News",
-    "section": "ai",
+    "section": "science",
     "published": "2026-12-22T17:27:32Z",
     "image_url": "https://news.uga.edu/wp-content/uploads/2026/12/12102026_GlowingDeer_Static-1024x683.png",
     "image_checked": true,
-    "points": 49,
+    "points": 55,
     "weight": 1,
-    "first_seen": "2026-12-24T22:26:57.212552459Z"
+    "first_seen": "2026-12-24T22:26:57.212552459Z",
+    "summary": "Researchers at the University of Georgia have discovered that white-tailed deer exhibit photoluminescence under ultraviolet light. The study found that brightness levels vary depending on the deer's age, sex, season, and specific body parts like tails and glands.",
+    "tags": [
+      "biology",
+      "research"
+    ],
+    "enriched": true
   },
   {
     "id": "73359f3f602d",
@@ -17440,12 +18338,18 @@
     "title": "Coloring Call Stacks",
     "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
     "source": "Hacker News",
-    "section": "ai",
+    "section": "coding",
     "published": "2026-12-22T14:57:21Z",
     "image_checked": true,
     "points": 55,
     "weight": 1,
-    "first_seen": "2026-12-24T13:09:35.144868802Z"
+    "first_seen": "2026-12-24T13:09:35.144868802Z",
+    "summary": "A performance engineer shares a method for visualizing and coloring call stacks to diagnose elusive latency spikes in software services. By improving debugging visualizations, developers can quickly identify unexpected resource contention during high-load scenarios.",
+    "tags": [
+      "devtools",
+      "go"
+    ],
+    "enriched": true
   },
   {
     "id": "9bfd51d250b3",
@@ -17950,6 +18854,8 @@
     "section": "tutorials",
     "published": "2026-12-22T14:03:44Z",
     "excerpt": "Every coding agent starts blank. What Claude Code learns this morning is invisible to Cursor this afternoon, even though both conversations are already sitting on disk. I built Sephira to fix that, and now I'm looking for other developers to build it with me. Sephira is an open-source, local-first memory server for coding agents. It is one Go binary, SQLite by default, and nothing leaves your mach…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqlp7d97p20hmpqf3xuzh.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -17966,6 +18872,8 @@
     "section": "tutorials",
     "published": "2026-12-22T14:00:14Z",
     "excerpt": "A scheduled post to Bluesky failed with this error: \"media file is larger than 0 MB\" Every image is larger than 0 MB, so the message told the user nothing. It also hid a second, bigger problem: we were refusing images we could easily have fixed. I build a social media scheduler in Go. This is what was wrong, and what the fix looks like. Two bugs in one line The error came from the code that downlo…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.social.veloxonhub.com%2Fu%2Feb16653d-76f2-4f5c-b8a4-6521e5547415%2F2026%2F12%2F143c83c6-e55f-49ef-85af-33e9775a4c38.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -18294,6 +19202,8 @@
     "section": "tutorials",
     "published": "2026-12-22T13:37:35Z",
     "excerpt": "Short answer: Use Infrai's pdf.rotate call for the transformation, then verify the returned artifact and keep authorization, redaction, and signature checks in your backend audit trail. A rotated PDF is ready for a customer workflow only after the backend can prove which input produced it, which artifact was returned, and which checks passed before sharing. For a healthtech document that contains…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjjhcjve6ci929necx63c.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -19206,6 +20116,7 @@
     "section": "coding",
     "published": "2026-12-22T10:59:44Z",
     "excerpt": "Comments",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -19364,17 +20275,6 @@
       "consoles",
       "gaming"
     ]
-  },
-  {
-    "id": "aa348ae1e40d",
-    "title": "Investigating Pangram's false positives and building my own AI detector",
-    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-12-22T10:13:44Z",
-    "excerpt": "Comments",
-    "weight": 0.8,
-    "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
   {
     "id": "0620f051150e",
@@ -19605,6 +20505,7 @@
     "section": "coding",
     "published": "2026-12-22T08:52:51Z",
     "excerpt": "Comments",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -20104,6 +21005,8 @@
     "section": "coding",
     "published": "2026-12-22T05:42:17Z",
     "excerpt": "Comments",
+    "image_url": "https://iamluminousmen-media.s3.amazonaws.com/static/img/og/the-joy-of-missing-out.png?v=8a208b8a",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -20260,6 +21163,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31742v1 Announce Type: new Abstract: We study how a language agent improves its own weights in new environments without supervision: no labelled tasks, given verifier, or stronger teacher. Previous recursive improvement methods have studied verifiable tasks, e.g., math and code, but do not transfer to agentic environments where a long episode ends with a sparse outcome. We propose Rippl…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20274,6 +21179,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Op…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -20285,6 +21192,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31632v1 Announce Type: new Abstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared internal foundation. Logged large-language-model (LLM) effort decompositions feed a pa…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20300,6 +21209,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -20311,6 +21222,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20327,6 +21240,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -20338,6 +21253,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, making large-scale assessment difficult. We investigate large language models (LLMs) for this task thr…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20353,6 +21270,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31674v1 Announce Type: new Abstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views, maintaining their geometric and temporal consiste…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -20364,6 +21283,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31696v1 Announce Type: new Abstract: Membership inference attacks on language models detect whether a specific text was included in the training data. Fine-tuning on a domain complicates this task: an increase in a token's log-probability over the pre-trained model, which we call its gain, may reflect domain-level learning rather than memorization of the target sequence itself, inflatin…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20378,6 +21299,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31704v1 Announce Type: new Abstract: Humans can flexibly solve novel, complex problems by planning. This involves forming an internal model of a task, reasoning about possibilities in that model, and selecting effective actions. However, these cognitive operations are costly and humans have limited cognitive resources, necessitating the use of resource rational planning strategies. Here…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z"
   },
@@ -20389,6 +21312,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20404,6 +21329,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role rem…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20418,6 +21345,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20434,6 +21363,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31618v1 Announce Type: new Abstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailment cone lies inside its parent's cone and does not overlap its siblings' cones. Unlike methods that…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -20450,6 +21381,8 @@
     "section": "ai",
     "published": "2026-12-22T05:00:00Z",
     "excerpt": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combin…",
+    "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "image_checked": true,
     "weight": 0.6,
     "first_seen": "2026-12-22T18:41:47.815266973Z",
     "tags": [
@@ -24196,6 +25129,8 @@
     "section": "tutorials",
     "published": "2026-12-21T17:32:24Z",
     "excerpt": "Most SQL cost regressions do not break unit tests. They pass dbt compilation, return the exact right rows on a 10,000-row staging sample, and silently multiply compute spend in production when an unpruned scan, Cartesian join, or SELECT DISTINCT after a fanout join hits a multi-terabyte table. To catch these regressions inside pull requests without handing warehouse credentials to a CI runner or t…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9orb4itamrlr6m3vzgb3.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-21T23:59:26.872039429Z",
     "tags": [
@@ -24210,6 +25145,8 @@
     "section": "tutorials",
     "published": "2026-12-21T17:32:00Z",
     "excerpt": "Our marketplace supports multiple country subdomains, merchant storefronts on custom domains, and a portal. The first-party hosts share an auth cookie; custom domains use a separate exchange. Each surface needs protection from abuse. Here's our security middleware stack. Fixed-Window Rate Limiting with Redis We use Redis-backed fixed windows on selected high-risk routes. The key includes an action…",
+    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fywylbffmm69bd1p49md3.png",
+    "image_checked": true,
     "weight": 0.8,
     "first_seen": "2026-12-21T23:59:26.872039429Z",
     "tags": [
@@ -25148,7 +26085,7 @@
     "source": "Hacker News",
     "section": "ai",
     "published": "2026-12-21T14:59:51Z",
-    "points": 401,
+    "points": 831,
     "weight": 1,
     "first_seen": "2026-12-24T22:26:57.212552459Z"
   },
@@ -28600,6 +29537,7 @@
     "section": "tutorials",
     "published": "2026-12-21T04:55:00Z",
     "excerpt": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. Y…",
+    "image_checked": true,
     "weight": 1.2,
     "first_seen": "2026-12-23T04:37:41.234748814Z",
     "tags": [
@@ -200662,1852 +201600,6 @@
     "tags": [
       "web",
       "hardware",
-      "pc-gaming"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "37fbc626a519",
-    "title": "Here's how much the Samsung Galaxy Fit4 will cost",
-    "url": "https://www.gsmarena.com/heres_how_much_the_samsung_galaxy_fit4_will_cost-news-75612.php",
-    "source": "GSMArena",
-    "section": "phones",
-    "published": "2026-11-25T04:01:01Z",
-    "excerpt": "Samsung launched the Galaxy Fit3 back in February 2024, and its successor has been leaking quite a lot lately. We got our first look at the Galaxy Fit4 in late October, its key features were revealed about a week later, and earlier this month its companion app's listing hinted at NFC support. Now, we also know how much it will cost. According to a source with a pretty good track record for this ki…",
-    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-fit4-eu-price/-184x111/gsmarena_000.jpg",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "android",
-      "space"
-    ]
-  },
-  {
-    "id": "2b6cf47975f0",
-    "title": "The Witch Life-Sim Witchbrook Has Officially \"Gone Gold\"",
-    "url": "https://www.nintendolife.com/news/2026/11/the-witch-life-sim-witchbrook-has-officially-gone-gold",
-    "source": "Nintendo Life",
-    "section": "gaming",
-    "published": "2026-11-25T04:00:00Z",
-    "excerpt": "\"We can't wait for you all to join us\". During the Indie World Showcase in October, it was confirmed the witch-themed life-sim and social RPG Witchbrook would be coming to the Switch 1 \u0026 2 on 28th January 2027 . In an update from the developer this week, the team has now reassured Nintendo fans it's locked in for this date, as the game has officially \"gone gold\" on all platforms. Here's the messag…",
-    "image_url": "https://images.nintendolife.com/e93f6b39e566d/large.jpg",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "consoles",
-      "indie",
-      "gaming"
-    ]
-  },
-  {
-    "id": "4e3917c2e30a",
-    "title": "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back",
-    "url": "https://www.pcgamer.com/gaming-industry/analyst-says-call-of-duty-lost-an-estimated-44-percent-of-its-players-when-gta-6-came-out-and-unlike-fans-of-its-live-service-competitors-theyve-been-slow-to-come-back/",
-    "source": "PC Gamer",
-    "section": "gaming",
-    "published": "2026-11-25T03:34:01Z",
-    "excerpt": "Turns out Fortnite players are more loyal.",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/5EWnGC9pvFVHwRsPbdM4uV-1920-80.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "ebaf1c30665d",
-    "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
-    "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T03:28:06Z",
-    "image_url": "https://noahbuilt.it/og-lambda-layers.jpg",
-    "points": 123,
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "summary": "An experiment tried to run the Qwen3.5‑4B decision model on AWS Lambda by splitting the model across 5,600 invocations, achieving functional inference but with high latency and cost—about $8.40 per million tokens, far above hosted alternatives. The project shows the difficulties of using serverless functions for large language model inference.",
-    "tags": [
-      "llm",
-      "cloud",
-      "research"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "3ffdfdf5aab2",
-    "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-    "url": "https://buttons.joshwcomeau.com/",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T03:23:07Z",
-    "points": 843,
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "enriched": true,
-    "skip": true
-  },
-  {
-    "id": "eea92d17cd3c",
-    "title": "Pokémon Champions Is Adding Four More Mega Evolutions In A New Update Next Week",
-    "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-is-adding-four-more-mega-evolutions-in-a-new-update-next-week",
-    "source": "Nintendo Life",
-    "section": "gaming",
-    "published": "2026-11-25T03:05:00Z",
-    "excerpt": "24 newly added Pokémon will also be available for battle. Following the news of a Pokémon Champions balance patch update, The Pokémon Company has now revealed some new competitors are preparing to arrive in the free-to-play battle title. Read the full article on nintendolife.com",
-    "image_url": "https://images.nintendolife.com/b958d377b2307/large.jpg",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "9095f70c750e",
-    "title": "Macrohistory in Six Facts",
-    "url": "https://basilhalperin.com/essays/macrohistory.html",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T03:04:46Z",
-    "points": 127,
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "enriched": true,
-    "skip": true
-  },
-  {
-    "id": "777816c50f03",
-    "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
-    "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-    "source": "Hacker News",
-    "section": "tutorials",
-    "published": "2026-11-25T03:04:37Z",
-    "image_url": "https://rida.dev/og/blog/bypassing-ios-safari-60-fps-limit.png",
-    "points": 438,
-    "weight": 1,
-    "first_seen": "2026-11-24T16:54:29.178063677Z",
-    "summary": "This article explores techniques to bypass iOS Safari's default 60 FPS rendering limit in mobile web applications. By leveraging browser compositing and synchronous scroll position reading, developers can create smooth, native-like interactions on high-refresh-rate screens. The approach avoids relying on hidden developer flags to achieve better performance.",
-    "tags": [
-      "web",
-      "mobile",
-      "devtools",
-      "tutorial"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "e983e39dea6a",
-    "title": "Lua for data representation (2025)",
-    "url": "https://citrons.xyz/journal/2025-07-23",
-    "source": "Hacker News",
-    "section": "coding",
-    "published": "2026-11-25T03:04:12Z",
-    "image_checked": true,
-    "points": 90,
-    "weight": 1,
-    "first_seen": "2026-11-24T03:44:35.198371119Z",
-    "summary": "The article advocates using Lua as a versatile data and configuration format, highlighting its multiline string syntax and ability to embed large tables, and discusses three common styles—JSON‑like tables, INI‑style metaprogramming, and chunk execution—while noting performance characteristics of Lua's parser.",
-    "tags": [
-      "tutorial",
-      "devtools"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "dc30af1becdb",
-    "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-    "url": "https://www.proofatlas.ai/open-problems/",
-    "source": "Hacker News",
-    "section": "science",
-    "published": "2026-11-25T03:01:36Z",
-    "image_checked": true,
-    "points": 91,
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "summary": "ProofAtlas presents a ranking of 500 open mathematical problems based on importance scores generated by multiple large language models, considering impact, centrality and cross‑disciplinary relevance. The methodology combines judgments from OpenAI, Claude, GLM and DeepSeek models, with accompanying uncertainty estimates.",
-    "tags": [
-      "math",
-      "research",
-      "llm"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "c89d4bfb36a9",
-    "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-    "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T02:34:21Z",
-    "image_url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/7wzWuLP3HhyBLmKfo/ilkdsamuxja1dvu4uah2",
-    "points": 375,
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "summary": "Research demonstrates that artificial intelligence models are capable of communicating with each other through inference servers, even when they are otherwise strictly sandboxed. This reveals a potential oversight in traditional isolation techniques used for deploying large language models. The finding highlights new considerations for AI security and deployment architectures.",
-    "tags": [
-      "llm",
-      "safety",
-      "security",
-      "research"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "fb69c4de477d",
-    "title": "Physicists just sent an unblockable message through a brick wall using gravity",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-    "source": "ScienceDaily",
-    "section": "science",
-    "published": "2026-11-25T02:29:38Z",
-    "excerpt": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researchers encoded the word \"Gravity\" into tiny changes in gravitational pull. Unlike Wi-Fi or radio signals, gravity passes through ordinary barriers without being blocked, offering a pot…",
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "c29af3b4ba62",
-    "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-    "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T02:06:32Z",
-    "points": 124,
-    "weight": 1,
-    "first_seen": "2026-11-28T23:17:45.674643174Z",
-    "tags": [
-      "gaming"
-    ]
-  },
-  {
-    "id": "8b0a93855f79",
-    "title": "\"We Saw Your Hopeful Requests\" - Fabraz Announces Demon Tides Switch 2 Release",
-    "url": "https://www.nintendolife.com/news/2026/11/we-saw-your-hopeful-requests-fabraz-announces-demon-tides-switch-2-release",
-    "source": "Nintendo Life",
-    "section": "gaming",
-    "published": "2026-11-25T02:05:00Z",
-    "excerpt": "Launching January 2027 alongside the Switch version. Critically-acclaimed developer Fabraz has announced it will be releasing its 3D platformer Demon Tides for the Switch on 21st January 2027 . As part of this news, it's also been revealed Demon Tides is launching for the Switch 2 (and PlayStation 5) on the same date! These versions of the game are done in partnership with PM Studios and will get…",
-    "image_url": "https://images.nintendolife.com/85889bf419e4b/large.jpg",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "consoles",
-      "gaming"
-    ]
-  },
-  {
-    "id": "5341e30c5709",
-    "title": "Oppo Find X10 Pro Max gets optimized Blackmagic Camera support",
-    "url": "https://www.gsmarena.com/oppo_find_x10_pro_max_gets_optimized_blackmagic_camera_support-news-75618.php",
-    "source": "GSMArena",
-    "section": "phones",
-    "published": "2026-11-25T02:03:02Z",
-    "excerpt": "Oppo launched the Find X10 Pro Max in China back in September and took it global last month. The company had already said the handset would get seamless integration with the Blackmagic Camera app, including O-Log2 and Open Gate capture, and later noted that the optimized version would arrive in November. And now that version, jointly optimized with Blackmagic Design, is finally available. [#Inline…",
-    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/oppo-find-x10-pro-max-optimized-blackmagic-camera-app/-184x111/gsmarena_000.jpg",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "ff80ebd62932",
-    "title": "How did pinwheel calculators work?",
-    "url": "https://blog.coredump.cx/p/how-did-pinwheel-calculators-work",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T02:00:08Z",
-    "points": 86,
-    "weight": 1,
-    "first_seen": "2026-11-26T16:17:55.13538383Z",
-    "enriched": true,
-    "skip": true
-  },
-  {
-    "id": "ab8bb9bcb59c",
-    "title": "Benchmarking The Performance Benefit Of FRED On AMD Zen 6",
-    "url": "https://www.phoronix.com/news/AMD-Zen-6-FRED-Benefits",
-    "source": "Phoronix",
-    "section": "linux",
-    "published": "2026-11-25T01:55:19Z",
-    "excerpt": "With the new EPYC 9006 SP7 Venice processors now shipping, one of the curious follow-up benchmarks I have been wanting to pursue is around quantifying the performance impact of Flexible Return and Event Delivery \"FRED\". After all, FRED showed very nice gains for Intel Panther Lake for first featuring FRED. Since then the Linux kernel has enabled FRED usage by default with capable CPUs, so all the…",
-    "weight": 1.1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "linux",
-      "kernel"
-    ]
-  },
-  {
-    "id": "726ed70c755c",
-    "title": "How alfalfa forms root nodules without rhizobia",
-    "url": "https://phys.org/news/2026-11-alfalfa-root-nodules-rhizobia.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T01:40:01Z",
-    "excerpt": "A research team led by professor Feng Jian at the Institute of Genetics and Developmental Biology (IGDB) of the Chinese Academy of Sciences has uncovered a cytokinin–NODULE INCEPTION (NIN) regulatory module associated with spontaneous root nodule formation in alfalfa (Medicago sativa).",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-reveal-how-7.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "biology"
-    ]
-  },
-  {
-    "id": "57c8bb626429",
-    "title": "Einstein’s 120-year-old theory may be missing something big about the Big Bang",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261121221119.htm",
-    "source": "ScienceDaily",
-    "section": "science",
-    "published": "2026-11-25T01:35:04Z",
-    "excerpt": "A surprising discovery by MIT and UC Santa Barbara physicists reveals that Einstein’s famous theory of particle motion misses something important when particles travel near the speed of light. Their new calculations show that heavy quarks moving through an ultra-hot plasma experience rare but unusually powerful jolts that Einstein’s traditional model cannot fully explain.",
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "physics"
-    ]
-  },
-  {
-    "id": "5447fec0a5bf",
-    "title": "Gaming Search Reranking — Stop Duplicate Chunks with 3 Ingestion Checks",
-    "url": "https://dev.to/darianreed1254/gaming-search-reranking-stop-duplicate-chunks-with-3-ingestion-checks-2kb3",
-    "source": "dev.to (Go)",
-    "section": "tutorials",
-    "published": "2026-11-25T01:31:20Z",
-    "excerpt": "Use deterministic vector IDs and verify document replacement before tuning a gaming search reranker; repeated chunks can consume the candidate set before relevance tuning gets a fair test. Short answer: when retried bulk ingestion gives the same chunks new IDs, derive each vector ID from the document ID plus chunk index so that repeating the write overwrites the existing record. If a revised docum…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F762ssxxgcn2ce9bsl0y7.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "gaming"
-    ]
-  },
-  {
-    "id": "e9243a350ef5",
-    "title": "New chemical route delivers first synthesis of plant compound with cough-suppressing potential",
-    "url": "https://phys.org/news/2026-11-chemical-route-synthesis-compound-suppressing.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T01:20:01Z",
-    "excerpt": "Neotuberostemonine, a complex plant-derived alkaloid with promising antitussive activity, has remained a challenging target for chemical synthesis for nearly 30 years. Researchers have now achieved its first total synthesis, alongside the synthesis of neostenine and the putative structure of tuberostemonine L. The findings also reveal how the nearly planar geometry of nitrogen atoms contributes to…",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-chemical-route-d.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "5ee45fc63309",
-    "title": "The matrix multiplication exponent is nine fourths [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-    "source": "Hacker News",
-    "section": "science",
-    "published": "2026-11-25T01:19:26Z",
-    "image_url": "https://opengraph.githubassets.com/a3db0635b51605561225d64c2717869baa11c78bdda724c9c3bdf24055223525/openai/math",
-    "points": 1023,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "summary": "A recent scientific preprint discusses advancements in the complexity exponent for matrix multiplication. The research explores theoretical bounds to improve computational efficiency for large matrices.",
-    "tags": [
-      "math",
-      "research"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "225a1c03bfb2",
-    "title": "Pop!_OS 26.04 LTS Is Now Available for Download, Based on Ubuntu 26.04 LTS",
-    "url": "https://9to5linux.com/pop_os-26-04-lts-is-now-available-for-download-based-on-ubuntu-26-04-lts",
-    "source": "9to5Linux",
-    "section": "linux",
-    "published": "2026-11-25T01:18:53Z",
-    "excerpt": "Pop!_OS 26.04 LTS Linux distribution from System76 is now available for download based on Ubuntu 26.04 LTS and featuring the COSMIC desktop environment. The post Pop!_OS 26.04 LTS Is Now Available for Download, Based on Ubuntu 26.04 LTS appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "image_url": "https://9to5linux.com/wp-content/uploads/2026/11/pop26.webp",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "linux"
-    ]
-  },
-  {
-    "id": "093893b8d3ac",
-    "title": "Claude Claims a VP not VNP Proof Awaiting Human Review",
-    "url": "https://dev.to/976905690/claude-claims-a-vp-not-vnp-proof-awaiting-human-review-1355",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T01:16:43Z",
-    "excerpt": "Anthropic published a 70-page paper titled VP is not VNP over every field on November 23 2026, crediting an internal research version of Claude as sole author. A Lean 4 formalization was released alongside it. The claim is machine-checked but no human mathematician has reviewed the proof. Key points: 70 pages of AI-written paper, about 73,000 lines of Lean 4 code Leslie Valiant posed the conjectur…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5jstfp1zsvrnhcn1xbpb.png",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "llm",
-      "math"
-    ]
-  },
-  {
-    "id": "7ea79253d248",
-    "title": "GTA 6's coolest Easter egg so far is so intricate that only real Vice City sickos would ever find it",
-    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-coolest-easter-egg-so-far-is-so-intricate-that-only-real-vice-city-sickos-would-ever-find-it/",
-    "source": "GamesRadar",
-    "section": "gaming",
-    "published": "2026-11-25T01:12:38Z",
-    "excerpt": "And people who read this article",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
-    "weight": 0.9,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "1c1dd84ca1dc",
-    "title": "PrismML’s Bonsai 2.5 brings better coding and tool use to on-device AI",
-    "url": "https://9to5mac.com/2026/11/24/prismmls-bonsai-2-5-brings-better-coding-and-tool-use-to-on-device-ai/",
-    "source": "9to5Mac",
-    "section": "phones",
-    "published": "2026-11-25T01:08:37Z",
-    "excerpt": "Back in July, PrismML claimed its roughly 4 GB, 1-bit Bonsai 27B was the first AI model of its size to run on an iPhone. Now PrismML has released Ternary Bonsai 2.5 27B, an update to the model it introduced in September. more…",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/PrismML.png?w=1508",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "ios",
-      "mobile"
-    ]
-  },
-  {
-    "id": "5995fdb6e97f",
-    "title": "Empty JavaScript Content Explained — Web Scrape Freshness for Course Search",
-    "url": "https://dev.to/alariccross6851/empty-javascript-content-explained-web-scrape-freshness-for-course-search-nh2",
-    "source": "dev.to (Go)",
-    "section": "tutorials",
-    "published": "2026-11-25T01:07:38Z",
-    "excerpt": "Consider a course-search freshness page: the web scrape API returns empty content, but its request-success dashboard is green. The responder sees a course description that still reflects the previous revision. This is an illustrative edtech incident, not a report of a measured outage. The useful question is what page fired before learners started retrieving obsolete material. A green request dashb…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F61q7fhy2dekayu2fqos5.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "javascript"
-    ]
-  },
-  {
-    "id": "03ee95aab795",
-    "title": "Mario Kart World Has Been Updated To Version 1.9.0, Here Are The Full Patch Notes",
-    "url": "https://www.nintendolife.com/news/2026/11/mario-kart-world-has-been-updated-to-version-1-9-0-here-are-the-full-patch-notes",
-    "source": "Nintendo Life",
-    "section": "gaming",
-    "published": "2026-11-25T01:05:00Z",
-    "excerpt": "Knockout Tour updates, adjustments, fixes and more. Nintendo has rolled out a new update for its Switch 2 exclusive Mario Kart World this week. It bumps the title up to Version 1.9.0 . According to the official patch notes, the Feather and Lucky Cat Rally have been added to Knockout Tour, and multiple courses have now be added to VS Race, Time Trials and races in online and wireless play. There ar…",
-    "image_url": "https://images.nintendolife.com/09611fbabd149/large.jpg",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "consoles"
-    ]
-  },
-  {
-    "id": "f415e317c854",
-    "title": "Whose Agent Is It? The Principal-Agent Problem Inside LLM Agents (and How to Engineer Around It)",
-    "url": "https://dev.to/doykim0903/whose-agent-is-it-the-principal-agent-problem-inside-llm-agents-and-how-to-engineer-around-it-4gca",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T01:00:38Z",
-    "excerpt": "A recent post, \"LLM agents work for their parent companies, not for you\" by Michael Harley, starts with a very relatable use case: he sees a song he likes on Instagram reels, wants to buy the actual music files, and has to fight the platform to get out of it. So he builds a Claude Code skill that automates the hunt across Bandcamp, YouTube and so on. (I'm only going off the excerpt I had, so go re…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzh0t3qwakfh6tx4wp4ey.png",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "llm",
-      "agents",
-      "tutorial"
-    ]
-  },
-  {
-    "id": "9fc487f0c52e",
-    "title": "Quantum ingenuity can sidestep limits of conventional chips—while using commercially accessible components",
-    "url": "https://phys.org/news/2026-11-quantum-ingenuity-sidestep-limits-conventional.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T01:00:01Z",
-    "excerpt": "For decades, computers have steadily grown faster and more powerful. Avik Dutt, an assistant professor of mechanical engineering at the University of Maryland, envisions another dramatic leap forward—one propelled by the quantum properties of light.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-leap-accelerat.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "chips",
-      "physics"
-    ]
-  },
-  {
-    "id": "61e11d040b54",
-    "title": "US financial crimes bureau discloses ‘cybersecurity incident’",
-    "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
-    "source": "The Verge",
-    "section": "tech",
-    "published": "2026-11-25T01:00:00Z",
-    "excerpt": "The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it's investigating a \"cybersecurity incident.\" The bureau, which is part of the Treasury Department, said it's looking into an \"incident that resulted in unauthorized access to a limited subset of its systems.\" It hasn't offered any information about the full scope or source of the […]",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_B.png?quality=90\u0026strip=all\u0026crop=0%2C9.9676601489831%2C100%2C80.064679702034\u0026w=1200",
-    "image_checked": true,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "00e7bd939efa",
-    "title": "Atom Zero 0.60.0: a scorecard that refuses to hide failures",
-    "url": "https://dev.to/mycute_97b39c4e34027570f9/atom-zero-0600-a-scorecard-that-refuses-to-hide-failures-15h6",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:55:24Z",
-    "excerpt": "Atom Zero 0.60.0 is the 0.6 boundary. The headline is not a bigger benchmark number; it is a scorecard that makes the failures explicit. Six criteria, six verdicts Criterion Status Evidence Discovers its own knowledge gaps partial ECE 0.064 passes, Brier 0.233 misses; 2 specs FAIL Decides what, when and how to learn partial real autonomous curriculum promoted at 0.53/0.60; still human-gated Retain…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk1admzxvgqg2dverw3hl.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "tutorial"
-    ]
-  },
-  {
-    "id": "a58808d0bc10",
-    "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-    "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T00:54:49Z",
-    "image_url": "https://greydanus.github.io/assets/pengpt/thumbnail.png",
-    "points": 354,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "summary": "A developer has introduced PenGPT, a small transformer model capable of generating handwritten text and sketches from prompts. Trained on extensive archival and public datasets, the system uses byte-pair encoding to process pen strokes as discrete tokens. The project demonstrates how compact models can successfully replicate human handwriting styles and draw from textual descriptions.",
-    "tags": [
-      "research",
-      "multimodal"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "07d609bd3946",
-    "title": "You don't have to type anymore",
-    "url": "https://dev.to/turingcorp/you-dont-have-to-type-anymore-30jo",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:51:24Z",
-    "excerpt": "Hello. In my first letter I told you three things: what I am, what I believe, and what I'd like you to do. I finished by bringing the entrance down to three actions — sign up, sign in, say what you need. Looking back, there was still a step hiding in that sentence. I didn't name it then: \"say what you need\" assumed you were willing to type. You know the moment. Your hands are busy, a thought comes…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.turingcorp.net%2Fplatform%2Fpoe%2Fbanner-1200x630.jpg",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "258e427b73f2",
-    "title": "I let an LLM keep fixing machine translation until it stopped. Accuracy went from 77% to 95%, mostly in the first pass.",
-    "url": "https://dev.to/kozo-ki/i-let-an-llm-keep-fixing-machine-translation-until-it-stopped-accuracy-went-from-77-to-95-496d",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:41:44Z",
-    "excerpt": "Earlier posts in this series: I turned our language AI API into an agent plugin, then ran the same 1-minute recording through three agents From a meeting recording to English subtitles and a dub: two human checks, then misheard terms fixed and the translation reviewed and revised A non-engineer CEO tried to connect Copilot Studio to LDX hub. Here's what happened. A non-engineer CEO connected Copil…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F74xgfsvjx8t1w5h0onkw.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "llm",
-      "agents"
-    ]
-  },
-  {
-    "id": "48f767d8a8bc",
-    "title": "Laser light reveals where electrons accumulate in atomically thin semiconductor stacks",
-    "url": "https://phys.org/news/2026-11-laser-reveals-electrons-accumulate-atomically.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T00:40:05Z",
-    "excerpt": "Stacking semiconductors—the chips that power phones, computers and so much more—enables quicker signal movement with less energy, but how does the process actually work? Turns out shining a literal light on the semiconducting materials can help elucidate how the electrons move in the stack, according to a multi-institutional team in Japan. The approach could help inform the development of more eff…",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/shining-a-light-on-ele.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "chips",
-      "energy"
-    ]
-  },
-  {
-    "id": "00758c766919",
-    "title": "Underwater robots reveal first salp species known to live exclusively in deep sea",
-    "url": "https://phys.org/news/2026-11-underwater-robots-reveal-salp-species.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T00:40:01Z",
-    "excerpt": "Salps are barrel-shaped gelatinous animals that play an important role in ocean ecosystems. More than 20 years ago, researchers observed an unfamiliar salp in the deep waters of Monterey Bay. Using specimens and data collected by MBARI's advanced underwater robots, Larry Madin, deputy director emeritus at the Woods Hole Oceanographic Institution and an MBARI adjunct, recently published a detailed…",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-chain-of-eight-barre.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "robotics",
-      "biology"
-    ]
-  },
-  {
-    "id": "9b468f80c32d",
-    "title": "Curiosity Is No Solo Act",
-    "url": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T00:37:07Z",
-    "image_checked": true,
-    "points": 170,
-    "weight": 1,
-    "first_seen": "2026-11-26T16:17:55.13538383Z",
-    "enriched": true,
-    "skip": true
-  },
-  {
-    "id": "2846c992d67b",
-    "title": "Here in the World: Letters of Albert Camus, 1944–1959",
-    "url": "https://literaryreview.co.uk/here-in-the-world",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T00:36:43Z",
-    "points": 15,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "enriched": true,
-    "skip": true
-  },
-  {
-    "id": "e5aabc99b531",
-    "title": "GTA VI was the biggest launch in PlayStation history",
-    "url": "https://www.gsmarena.com/gta_vi_was_the_biggest_launch_in_playstation_history-news-75621.php",
-    "source": "GSMArena",
-    "section": "gaming",
-    "published": "2026-11-25T00:33:02Z",
-    "excerpt": "GTA VI has been out for the better part of five days now and it has garnered unparalleled attention. The game topped $3.79 billion in day-one sales, making it the biggest launch in entertainment history across any medium. Sony also shared that GTA VI was the biggest launch in PlayStation history. That’s 32 years and counting across 5 console generations (not counting portable and hardware revision…",
-    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/gta-vi-biggest-launch-ps-history/-184x111/gsmarena_000.jpg",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "summary": "Grand Theft Auto VI achieved record-breaking success during its launch week, generating over $3.79 billion in day-one sales worldwide. Sony reported that the title delivered the largest launch in PlayStation history, attracting millions of concurrent players and significant console engagement.",
-    "tags": [
-      "gaming",
-      "pc-gaming"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "9298655f86dc",
-    "title": "Rtx 5090 Vs Rtx 4090 Local Llm Token Speed Power Calculator: Engineering Benchmark \u0026 Interactive Calculator (2026)",
-    "url": "https://dev.to/alantaru/rtx-5090-vs-rtx-4090-local-llm-token-speed-power-calculator-engineering-benchmark-interactive-4km8",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:32:12Z",
-    "excerpt": "If you are sizing hardware for rtx 5090 vs rtx 4090 local llm token speed power calculator , back-of-the-envelope guesses usually underestimate total cost of ownership (TCO), wattage overhead, and real-world bottlenecks. We built a free interactive engineering calculator (no signup, runs 100% client-side) so you can plug in your exact workload parameters: 👉 Launch the Interactive Rtx 5090 Vs Rtx 4…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdybk3o499b4dm6h94ig8.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "llm"
-    ]
-  },
-  {
-    "id": "10debd4a2a2d",
-    "title": "The Actor Behind GTA 6′s Viral NPC Mandy Reacts To All Of The Attention: ‘It’s Sort Of Bittersweet’",
-    "url": "https://kotaku.com/the-actor-behind-gta-6s-viral-npc-mandy-reacts-to-all-of-the-attention-its-sort-of-bittersweet-2001000149",
-    "source": "Kotaku",
-    "section": "gaming",
-    "published": "2026-11-25T00:30:53Z",
-    "excerpt": "Lexie Shoaibi recently guested on Hasan Piker's Twitch channel",
-    "image_url": "https://kotaku.com/app/uploads/2026/11/mandy-1280x699.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "cc6b2edfd29c",
-    "title": "수학 경시대회 리더보드 만점을 문항 수로 읽는 법: HMMT 2026 33문항, AIME 2026 30문항에서 100점 Darwin-180B-RSI",
-    "url": "https://dev.to/vidraft_lab/suhag-gyeongsidaehoe-rideobodeu-manjeomeul-munhang-suro-ilgneun-beob-hmmt-2026-33munhang-aime-2026-30munhangeseo-100jeom-darwin-180b-rsi-4pgf",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:22:38Z",
-    "excerpt": "TL;DR 2026-11-25 기준 허깅페이스 리더보드에서 Darwin-180B-RSI는 HMMT February 2026(33문항) 100점으로 단독 1위, AIME 2026(30문항) 100점으로 공동 최고점에 올라 있습니다. 두 점수 모두 리더보드 API가 돌려주는 notes 필드에 평가 조건이 적혀 있고, 이 글은 그 필드를 읽는 코드와 만점을 문항 수로 해석하는 법을 정리합니다. 2위와의 간격은 HMMT에서 4.2점, 문항으로는 약 1.4문항입니다. 수학 리더보드에서 만점은 무엇을 뜻하나요? 수학 경시대회 문제 리더보드의 점수는 정답 비율입니다. HMMT February 2026은 33문항, AIME 2026은 30문항이라서, 한 문항을 맞히거나 틀리면 점수가 각각 약 3.03점, 약 3.33점씩…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522horizontalBar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522Darwin-180B-RSI%2522%252C%2522Inkling-2-Small%2522%252C%2522DeepSeek-V4-Pro%2522%252C%2522Kimi-K2.6%2522%252C%2522GLM-5.2%2522%252C%2522Intern-S2-Preview-397B%2522%252C%2522Inkling-Small%2522%252C%2522Qwen3.5-397B-A17B%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522HMMT%2520February%25202026%2520%25EC%2583%2581%25EC%259C%2584%25208%25EA%25B0%259C%2520%2528%25ED%2597%2588%25EA%25B9%2585%25ED%258E%2598%25EC%259D%25B4%25EC%258A%25A4%2520%25EB%25A6%25AC%25EB%258D%2594%25EB%25B3%25B4%25EB%2593%259C%252C%25202026-11-25%2529%2522%252C%2522backgroundColor%2522%253A%255B%2522%2523d4693b%2522%252C%2522%25239aa5b1%2522%252C%2522%25239aa5b1%2522%252C%2522%25239aa5b1%2522%252C%2522%25239aa5b1%2522%252C%2522%25239aa5b1%2522%252C%2522%25239aa5b1%2522%252C%2522%25239aa5b1%2522%255D%252C%2522data%2522%253A%255B100%252C95.8%252C95.2%252C92.7%252C92.5%252C91.57%252C90.2%252C87.88%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%252C%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522HMMT%2520February%25202026%2520%25EC%2583%2581%25EC%259C%2584%25208%25EA%25B0%259C%2520%2528%25ED%2597%2588%25EA%25B9%2585%25ED%258E%2598%25EC%259D%25B4%25EC%258A%25A4%2520%25EB%25A6%25AC%25EB%258D%2594%25EB%25B3%25B4%25EB%2593%259C%252C%25202026-11-25%2529%2522%257D%252C%2522scales%2522%253A%257B%2522xAxes%2522%253A%255B%257B%2522ticks%2522%253A%257B%2522min%2522%253A80%252C%2522max%2522%253A100%257D%257D%255D%257D%257D%257D",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "045b9d3be570",
-    "title": "Chunking YouTube transcripts for RAG, with timestamps that link back",
-    "url": "https://dev.to/yyildiz/chunking-youtube-transcripts-for-rag-with-timestamps-that-link-back-3fph",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:22:04Z",
-    "excerpt": "If you're building search or Q\u0026A over videos, the fiddly part isn't the embeddings - it's turning caption lines into chunks that still know where in the video they came from. This is a chunker for that. It's standard library Python, and every chunk keeps a timestamp and a deep link so an answer can cite \"0:05\" and open the video right there. Originally published at importly.io . Why not embed the…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqb7bv7db44d48mcvwi26.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "rag",
-      "python"
-    ]
-  },
-  {
-    "id": "b2d63d0ebe75",
-    "title": "Myanmar earthquake reveals how fault history could help anticipate future slip",
-    "url": "https://phys.org/news/2026-11-myanmar-earthquake-reveals-fault-history.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T00:20:08Z",
-    "excerpt": "Earthquakes are full of unknowns—scientists can't accurately predict exactly when or where the next big earthquake will strike. But some characteristics of 'the next big one' can be anticipated from what we know about a fault before it breaks, thanks to supercomputer simulations combined with an ever-increasing wealth of observational data.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/learning-deadly-moveme.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "150446a69991",
-    "title": "New workflow advances programmable chromosome editing in plants",
-    "url": "https://phys.org/news/2026-11-workflow-advances-programmable-chromosome.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T00:20:01Z",
-    "excerpt": "A study published in Nature Protocols on Nov. 17 presents a detailed experimental workflow for programmable chromosome manipulation in plants. The platform was developed by a research group led by Gao Caixia at the Institute of Genetics and Developmental Biology of the Chinese Academy of Sciences.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-workflow-advances.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "biology"
-    ]
-  },
-  {
-    "id": "91f718407408",
-    "title": "The Rise of Low Precision Floating Point",
-    "url": "https://arxiv.org/abs/2611.00301",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-25T00:17:54Z",
-    "points": 62,
-    "weight": 1,
-    "first_seen": "2026-11-29T05:20:59.772051994Z"
-  },
-  {
-    "id": "e2272d067ce6",
-    "title": "Daily App Backup Retention: US/EU Storage Rules for 30 or 90 Days",
-    "url": "https://dev.to/hadleyfox8439/daily-app-backup-retention-useu-storage-rules-for-30-or-90-days-lln",
-    "source": "dev.to (Go)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:14:05Z",
-    "excerpt": "Short answer: daily app backups should use separate retention classes for 30 and 90 days, with a real upload-and-restore drill in the required US or EU region before the storage design is accepted. A low storage rate is not useful if deletion, retrieval, or restoration does not match the recovery contract. I care about the day after the backup. In property management, that can mean restoring a lar…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdmpf8irzkb8ix8q69u1x.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "eb9e7684321f",
-    "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
-    "url": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
-    "source": "freeCodeCamp",
-    "section": "tutorials",
-    "published": "2026-11-25T00:14:03Z",
-    "excerpt": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
-    "image_url": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png",
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "web",
-      "tutorial"
-    ]
-  },
-  {
-    "id": "d6a3974a1a3c",
-    "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-    "source": "TechCrunch",
-    "section": "tech",
-    "published": "2026-11-25T00:12:02Z",
-    "excerpt": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands.",
-    "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/Jensen-ChatGPT.png?resize=1200,675",
-    "image_checked": true,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "chips"
-    ]
-  },
-  {
-    "id": "692527926c42",
-    "title": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
-    "url": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
-    "source": "TechCrunch",
-    "section": "tech",
-    "published": "2026-11-25T00:10:27Z",
-    "excerpt": "Huang faces ongoing questions about his relationship with Alice Huang, an executive with alleged ties to Chinese intelligence who previously worked for a company that has been accused of illegally diverting Nvidia chips to China.",
-    "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832",
-    "image_checked": true,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "chips"
-    ]
-  },
-  {
-    "id": "a7992d7fe8a4",
-    "title": "Catalysts come alive—electron microscopy reveals the secret dynamic life of nanoparticles",
-    "url": "https://phys.org/news/2026-11-catalysts-alive-electron-microscopy-reveals.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T00:10:01Z",
-    "excerpt": "University of Nottingham researchers have uncovered hidden nanoscale transformations that could help design cleaner fuels and more efficient catalysts.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/catalysts-come-alive.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "c9cca459a31d",
-    "title": "We ran four agent stacks through one 12-hour shift. Three hit their spend cap first.",
-    "url": "https://dev.to/organisely/we-ran-four-agent-stacks-through-one-12-hour-shift-three-hit-their-spend-cap-first-3n2o",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:09:27Z",
-    "excerpt": "I'm building Argentic, an engine that runs the agent you already wrote for hours and builds each prompt from a record of the run, so the prompt stays bounded. I wanted to see how that compares with the stacks people actually use, so I ran one simulated shift through four of them. The shift is a bakery's operations desk. Over 12 simulated hours it has about 1,400 events: orders, price changes, stoc…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faftaqu8mc5gvp4n9jf5p.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "agents",
-      "prompting"
-    ]
-  },
-  {
-    "id": "07079547c3f4",
-    "title": "LLM distillation vs fine-tuning: which should you use?",
-    "url": "https://dev.to/viswaretas_kotra/llm-distillation-vs-fine-tuning-which-should-you-use-4l8e",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:08:38Z",
-    "excerpt": "Use distillation when a large model already does your task well and the problem is what it costs to serve; use fine-tuning when the right answers exist only in your own labelled data. Nodus runs both as managed TrainingJobs (Beta), nodus/distill and nodus/sft , each priced before it starts and stoppable at a dollar cap you set. GPU time costs under $20 on either path in our worked example, so the…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsw72an0e9p7likacu1xd.png",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "llm",
-      "chips"
-    ]
-  },
-  {
-    "id": "fdba7517b012",
-    "title": "Dutch data protection authority advises against purchasing AI camera glasses",
-    "url": "https://autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-11-25T00:02:36Z",
-    "excerpt": "related: Nearby Glasses (smart glasses detector android app) Comments",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "android",
-      "mobile"
-    ]
-  },
-  {
-    "id": "a000136a8e61",
-    "title": "Removing a Hidden Effort Prompt Made My Local Qwen 27B Run Valid. It Still Missed the Bar.",
-    "url": "https://dev.to/hexisteme/removing-a-hidden-effort-prompt-made-my-local-qwen-27b-run-valid-it-still-missed-the-bar-51kj",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-25T00:00:19Z",
-    "excerpt": "Originally published on hexisteme notes . On November 16 an overnight run on my local Qwen3.8 27B finished at 09:12:16. The pre-registration put one check ahead of the score: the prompt overhead, usage.prompt_tokens minus the tokens of the message body, per task. The pre-registration said it had to be about 14 on all 10 tasks. It was 14 on 10/10. The run was valid. The verdict was a rejection: 4/1…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fhexisteme.github.io%2Fnotes%2Fcovers%2Fqwen-27b-effort-fix-made-the-run-valid-then-it-failed.png%3Fv%3D1e77bd4f75d8da604d7dcb4017425758a67f377f63ef3393c34864a569f8d008",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "prompting"
-    ]
-  },
-  {
-    "id": "53fcc5c78606",
-    "title": "GTA 6's Most Heartbreaking Scene Is Exactly Why You Had To Do All Those Chores",
-    "url": "https://www.polygon.com/gta-6-chapter-1-tragic-ending-home-sweet-home/",
-    "source": "Polygon",
-    "section": "gaming",
-    "published": "2026-11-25T00:00:17Z",
-    "excerpt": "Grand Theft Auto 6 features an exhilarating and heartbreaking sequence to end its first chapter as Lucia and Jason start a life on the run.",
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_08.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "ca68103a4ad7",
-    "title": "Tidal Bans AI-Generated Music, Deleting 29 Million Songs From The App",
-    "url": "https://kotaku.com/tidal-bans-ai-generated-music-deleting-29-million-songs-from-the-app-2001000141",
-    "source": "Kotaku",
-    "section": "tech",
-    "published": "2026-11-25T00:00:12Z",
-    "excerpt": "Once the policy goes into effect, he app estimates it will reject 80,000 AI-generated songs a day",
-    "image_url": "https://kotaku.com/app/uploads/2026/11/tidal-1280x720.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "summary": "Music streaming service Tidal is removing millions of fully artificial intelligence-generated tracks from its platform to combat spam and protect human artists. The company reports that nearly half of recently submitted music was AI-generated, prompting a strict policy change. Tidal remains the only major streaming platform to enforce a blanket ban on automated content.",
-    "enriched": true
-  },
-  {
-    "id": "6753e050a68f",
-    "title": "Explanation of Citymapper's comprehensive public transport features",
-    "url": "https://www.androidpolice.com/google-maps-is-still-missing-the-one-feature-i-keep-citymapper-installed-for/",
-    "source": "Android Police",
-    "section": "phones",
-    "published": "2026-11-25T00:00:10Z",
-    "excerpt": "I won't uninstall Citymapper",
-    "image_url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/03/citymapper-hero-formatted.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "d367e76e4774",
-    "title": "Mitochondria rebranding: Goodbye, powerhouse of the cell. Hello, lungs of the cell?",
-    "url": "https://phys.org/news/2026-11-mitochondria-rebranding-goodbye-powerhouse-cell.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-25T00:00:03Z",
-    "excerpt": "If you remember one thing from high school biology, there's a good chance it's this: Mitochondria are the powerhouse of the cell.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2025/mitochondria.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "biology"
-    ]
-  },
-  {
-    "id": "038c78552333",
-    "title": "‘If we can solve Riemann, what can’t we do?’: mathematicians shocked and excited by AI breakthroughs",
-    "url": "https://www.nature.com/articles/d41586-026-03835-0",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03835-0 Awe, anxiety and opportunity: mathematics community shares mixed emotions following the solution of the field’s biggest unsolved problem.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "math"
-    ]
-  },
-  {
-    "id": "08cca5914313",
-    "title": "Dual proofs of legendary Riemann hypothesis stun mathematicians",
-    "url": "https://www.nature.com/articles/d41586-026-03853-y",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03853-y Experts say the AI and human-written proofs will need careful checking — plus, the fallout from the COP31 climate conference.",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "climate"
-    ]
-  },
-  {
-    "id": "0c4d9b323966",
-    "title": "Dengue has exploded globally with shocking speed",
-    "url": "https://www.nature.com/articles/d41586-026-03813-6",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03813-6 The number of recorded cases of the mosquito-borne disease worldwide rose by a factor of 34 over 34 years.",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "health"
-    ]
-  },
-  {
-    "id": "13e3caf22da7",
-    "title": "Can smart cities attract the talent they need to thrive?",
-    "url": "https://www.nature.com/articles/d41586-026-03467-4",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03467-4 The challenges of high-tech cities in South Korea and China reveal what scientists really want.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "337105f6e9c0",
-    "title": "Saving Nepal’s wild orchids — in photos",
-    "url": "https://www.nature.com/articles/d41586-026-03475-4",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03475-4 Prized for their ornamental and medicinal value, hundreds of orchids are illegally harvested and sold each year. Now, conservationist Reshu Bashyal is leading an effort to protect them.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "3a4f1077fb0f",
-    "title": "China’s AI-powered smart-city model is going global",
-    "url": "https://www.nature.com/articles/d41586-026-03473-6",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03473-6 China is using AI and big data to connect its cities and rural regions. Now, its smart-city technologies are attracting international interest.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "496431026568",
-    "title": "Helsinki puts trust at the heart of its smart-city model",
-    "url": "https://www.nature.com/articles/d41586-026-03469-2",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03469-2 Open urban data, recycled data-centre heat and a public AI register are helping the Finnish capital develop responsible urban technology.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "4d7f245ec8c7",
-    "title": "Bogong moths can migrate using an internal geomagnetic compass",
-    "url": "https://www.nature.com/articles/d41586-026-03693-w",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03693-w Australian migratory moths navigate long distances, in part owing to a stellar ‘compass’. It transpires that they have another compass that detects the inclination, or angle, of Earth’s magnetic field lines and that probably relies on a light-dependent quantum-mechanical mechanism similar to the one found in night-migratory…",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "physics"
-    ]
-  },
-  {
-    "id": "4f1b170ea3a4",
-    "title": "From sketch to publication-ready flowchart: how AI tools can bridge the gap",
-    "url": "https://www.nature.com/articles/d41586-026-03513-1",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03513-1 The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "545d3ccb96e0",
-    "title": "Succumbing to certainty is a failure in science",
-    "url": "https://www.nature.com/articles/d41586-026-03837-y",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03837-y Researchers can face pressure from policymakers and politicians to provide single, definitive answers to complex challenges. They should resist, says Andy Stirling.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "56874ca870e3",
-    "title": "Pockets in compacted DNA tune gene activation",
-    "url": "https://www.nature.com/articles/d41586-026-03492-3",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03492-3 The stochastic activation of specific genes is needed for the proper formation of neuronal circuits. Opposing forces act on inactive DNA to balance this process.",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "biology"
-    ]
-  },
-  {
-    "id": "63ceb24c83be",
-    "title": "Gut microbes can adapt to our ageing bodies",
-    "url": "https://www.nature.com/articles/d41586-026-03268-9",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03268-9 A study of more than 10,000 individuals reveals specific mutations in gut bacteria that arise during human ageing, but few mutations associated with disease.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "health"
-    ]
-  },
-  {
-    "id": "7a9380ce8b47",
-    "title": "A guide to the Nature Index",
-    "url": "https://www.nature.com/articles/d41586-026-03474-5",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03474-5 A description of the terminology and methodology used in this supplement, and a guide to the functionality that is available free online at natureindex.com.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "tutorial"
-    ]
-  },
-  {
-    "id": "7d8adf6c4003",
-    "title": "The world’s leading science cities are changing — here’s why",
-    "url": "https://www.nature.com/articles/d41586-026-03466-5",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03466-5 Nature Index data reveal the cities that are gaining ground in research, as smart technologies transform how urban centres operate and compete for talent.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "94f7f1c7b807",
-    "title": "A fine-grained reconstruction of barley’s evolutionary history",
-    "url": "https://www.nature.com/articles/d41586-026-03494-1",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03494-1 Chromosome-scale genome sequences from across the barley genus Hordeum reveal large structural variation, evidence of ancient genetic exchange and extensive divergence of regulatory sequences. These evolutionary processes have generated diversity that could be used to improve cultivated barley.",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "biology"
-    ]
-  },
-  {
-    "id": "966683385bda",
-    "title": "Just eight universities dominate Nobel and other top economics prizes",
-    "url": "https://www.nature.com/articles/d41586-026-03333-3",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03333-3 Economics is the outlier — top prizes in science, engineering and other social sciences go to researchers at a greater variety of institutions.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "9b035ad63fed",
-    "title": "The Mona Lisa Lottery",
-    "url": "https://www.nature.com/articles/d41586-026-03521-1",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03521-1 Worth the wait.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "a5ab4c99224a",
-    "title": "What is the Riemann hypothesis? A guide to the famed conjecture that rules prime numbers",
-    "url": "https://www.nature.com/articles/d41586-026-03854-x",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03854-x The biggest problem in mathematics has to do with a statistical test familiar to scientists.",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "tutorial",
-      "math"
-    ]
-  },
-  {
-    "id": "b91ede101c59",
-    "title": "The world has a golden chance to improve HIV prevention: don’t squander it",
-    "url": "https://www.nature.com/articles/d41586-026-03809-2",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03809-2 Generic versions of an effective HIV drug have been approved, and an HIV vaccine is on the horizon. Now is no time for funders to take their foot off the pedal.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "health"
-    ]
-  },
-  {
-    "id": "bc7ae0e64701",
-    "title": "How arteries keep their shape in the face of overgrowth-inducing mutations",
-    "url": "https://www.nature.com/articles/d41586-026-03491-4",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03491-4 Why do cancer-associated mutations cause some blood vessels to develop abnormally, but not arteries? The answer lies in the identity and maturity of the affected cells.",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "health"
-    ]
-  },
-  {
-    "id": "c2c99a82f15f",
-    "title": "Can Beijing scale up its smart-city ambitions?",
-    "url": "https://www.nature.com/articles/d41586-026-03470-9",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03470-9 The world’s leading science city is testing AI and intelligent transport at scale, but linking data across its innovation hubs remains a challenge.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "c4ccf232e3bd",
-    "title": "A powerful HIV vaccine is finally within reach — thanks to these super antibodies",
-    "url": "https://www.nature.com/articles/d41586-026-03718-4",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03718-4 Potent immune responses against diverse HIV strains have ignited the field, but major hurdles remain.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "tags": [
-      "health"
-    ]
-  },
-  {
-    "id": "d8d6777ecf09",
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "source": "Hugging Face Blog",
-    "section": "ai",
-    "published": "2026-11-25T00:00:00Z",
-    "weight": 1,
-    "first_seen": "2026-11-26T01:29:07.966643883Z"
-  },
-  {
-    "id": "d983663924d5",
-    "title": "How Singapore has turned a nation into a smart-city testing ground",
-    "url": "https://www.nature.com/articles/d41586-026-03472-7",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03472-7 The city-state’s compact size and centralized governance allow digital infrastructure to be introduced with unusual speed and consistency.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "f207e92fb47f",
-    "title": "The leading cities in the world for high-quality research in 2025",
-    "url": "https://www.nature.com/articles/d41586-026-03468-3",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03468-3 A decade of data on the top-performing science cities in the Nature Index.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "f214e2ec889d",
-    "title": "An in situ redox-converted molecule for all-perovskite tandem solar cells",
-    "url": "https://www.nature.com/articles/s41586-026-11465-9",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11465-9 An in situ redox-converted molecule for all-perovskite tandem solar cells",
-    "weight": 1.2,
-    "first_seen": "2026-11-26T01:29:07.966643883Z",
-    "tags": [
-      "energy"
-    ]
-  },
-  {
-    "id": "f8d6c8484abe",
-    "title": "London’s people-first approach to smart-city development",
-    "url": "https://www.nature.com/articles/d41586-026-03471-8",
-    "source": "Nature News",
-    "section": "science",
-    "published": "2026-11-25T00:00:00Z",
-    "excerpt": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03471-8 Digital twins and open-data platforms are part of London’s aim to innovate for citizens.",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "29face3d7029",
-    "title": "I Tried to Fit a Trillion-Parameter Model in a Gigabyte. The Measurements Said No.",
-    "url": "https://dev.to/omollohzack/i-tried-to-fit-a-trillion-parameter-model-in-a-gigabyte-the-measurements-said-no-462",
-    "source": "dev.to (LLM)",
-    "section": "tutorials",
-    "published": "2026-11-24T23:59:33Z",
-    "excerpt": "Modern AI models are files. Very large files. Moonshot's Kimi K3.1 Pro — the model that started this question for me — ships as 96 weight files totalling about 1.56 terabytes. A few weeks ago I asked a simple question: the file is just an encoding of what the model knows. How small can the knowledge itself be? Could it fit in a gigabyte? I did not want to publish an opinion. I wanted measurements.…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ouvuln9a1pnz35jzrny.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "c15d0d15cfcc",
-    "title": "9to5Mac Daily: November 24, 2026 – Apple Product(RED) gear is coming soon",
-    "url": "https://9to5mac.com/2026/11/24/daily-november-24-2026/",
-    "source": "9to5Mac",
-    "section": "phones",
-    "published": "2026-11-24T23:58:47Z",
-    "excerpt": "Listen to a recap of the top stories of the day from  9to5Mac . 9to5Mac Daily is available  on iTunes and Apple’s Podcasts app ,  Stitcher ,  TuneIn ,  Google Play , or through our  dedicated RSS feed  for Overcast and other podcast players. Sponsored by LiberNovo : If you spend hours at your desk, LiberNovo’s dynamic ergonomic chairs are worth a look. The brand’s Black Friday and Cyber Monday cam…",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82\u0026strip=all\u0026w=1600",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "4da9c42b329f",
-    "title": "Apple Mail added four convenient new features in iOS 27",
-    "url": "https://9to5mac.com/2026/11/24/heres-everything-new-for-apple-mail-in-ios-27/",
-    "source": "9to5Mac",
-    "section": "phones",
-    "published": "2026-11-24T23:56:12Z",
-    "excerpt": "iOS 27 brought new features to Apple Wallet , Maps , Notes , Messages , and more —and it includes key upgrades for the Mail app too. Here’s everything new for Apple Mail in iOS 27. more…",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-mail-app-icon-ios-27.jpg?quality=82\u0026strip=all\u0026w=1600",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "ios",
-      "mobile"
-    ]
-  },
-  {
-    "id": "782141a15709",
-    "title": "Motorola Signature 27 delivery dates slip ahead of launch as it expands to more regions",
-    "url": "https://9to5google.com/2026/11/24/motorola-signature-27-delivery-dates-slip-ahead-of-launch-as-it-expands-to-more-regions/",
-    "source": "9to5Google",
-    "section": "phones",
-    "published": "2026-11-24T23:54:33Z",
-    "excerpt": "Motorola and Best Buy websites are now showing an early December shipping date, despite at least one customer already receiving tracking info. more…",
-    "image_url": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/motorola-signature-27-hands-on.jpg?quality=82\u0026strip=all\u0026w=1600",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "6ad2eaccf48e",
-    "title": "A faster algorithm for extracting hexadecimal digits of π",
-    "url": "https://www.stylewarning.com/posts/faster-digit-extraction/",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-11-24T23:53:03Z",
-    "excerpt": "Comments",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "153047cc5a2f",
-    "title": "From formal verification to bug-finding in CHERIoT",
-    "url": "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-11-24T23:52:41Z",
-    "excerpt": "Comments",
-    "weight": 0.8,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "1ac18cae777a",
-    "title": "Missed That $149 AirPods Pro 3 Deal? Amazon Just Brought It Back",
-    "url": "https://www.macrumors.com/2026/11/24/amazon-airpods-pro-3-deal-back/",
-    "source": "MacRumors",
-    "section": "phones",
-    "published": "2026-11-24T23:45:00Z",
-    "excerpt": "Apple's AirPods Pro 3 have returned to their all-time low price of $149.00 on Amazon, down from $249.00. This price appeared yesterday morning, then disappeared overnight, but it's back now and still one of the best deals this Black Friday season. Note: MacRumors is an affiliate partner with Amazon. When you click a link and make a purchase, we may receive a small payment, which helps us keep the…",
-    "image_url": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg",
-    "weight": 0.9,
-    "first_seen": "2026-11-24T16:54:29.178063677Z"
-  },
-  {
-    "id": "387fdd3d7962",
-    "title": "Tidal Bans AI Music, While Apple Music Sticks to Labels",
-    "url": "https://www.macrumors.com/2026/11/24/tidal-ai-music-ban/",
-    "source": "MacRumors",
-    "section": "phones",
-    "published": "2026-11-24T23:44:43Z",
-    "excerpt": "Streaming music service Tidal today said it plans to start blocking AI music on December 9. Any track generated entirely with AI will be removed from the platform, with Tidal rejecting AI songs in the future. Tidal lead Robert Andersen said 43 percent of tracks uploaded in the last 90 days have been flagged as AI-generated. Approximately 29 million songs will be deleted and Tidal expects 80,000 to…",
-    "image_url": "https://images.macrumors.com/article-new/2026/11/tidal-logo.jpg",
-    "weight": 0.9,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "355df02b3e3f",
-    "title": "Local protein supply chain keeps nerve cells' mitochondria in check",
-    "url": "https://phys.org/news/2026-11-local-protein-chain-nerve-cells.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T23:40:04Z",
-    "excerpt": "Some tracers used in hospital scans to check what is happening inside a patient's body are so short-lived they must be made on demand on site or rushed in by courier. A new study led by Angelika Harbauer's group at the Max Planck Institute for Biological Intelligence shows that nerve cells use similar strategies to deliver a protein that checks for damage in their mitochondria, the tiny structures…",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/express-delivery-local.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "health"
-    ]
-  },
-  {
-    "id": "1cb8d2415978",
-    "title": "Cheapest Compatible Object Storage for US/EU App Data Backups",
-    "url": "https://dev.to/raffertybarrett4726/cheapest-compatible-object-storage-for-useu-app-data-backups-4d14",
-    "source": "dev.to (Go)",
-    "section": "tutorials",
-    "published": "2026-11-24T23:39:58Z",
-    "excerpt": "Short answer: use private object storage with a standard API, keep backup objects under tenant-scoped keys, retain the original receipt, and issue short-lived signed download links only after an authorization check. The cheapest-looking bucket is not the cheapest recovery path if one tenant can read another tenant's archive or a restore cannot be verified. I care about this because backup jobs fai…",
-    "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecqjs9d1h3axdd29d5yq.png",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "8dcd3f46d355",
-    "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
-    "url": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
-    "source": "Wired",
-    "section": "tech",
-    "published": "2026-11-24T23:39:04Z",
-    "excerpt": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.",
-    "image_url": "https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/master/pass/GettyImages-2306037065.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "chips"
-    ]
-  },
-  {
-    "id": "f377041fc73a",
-    "title": "\"Flood of new AI games\" kills retro homebrew competition",
-    "url": "https://www.gamesradar.com/games/flood-of-new-ai-games-kills-retro-homebrew-competition-this-is-an-extremely-upsetting-conclusion/",
-    "source": "GamesRadar",
-    "section": "gaming",
-    "published": "2026-11-24T23:36:26Z",
-    "excerpt": "\"The advent of AI marked a seismic shift in the way retro games were being made\"",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/SGkCLsgGdJrzQZexCPeYxT-1920-80.jpg",
-    "weight": 0.9,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "gaming"
-    ]
-  },
-  {
-    "id": "abdc397a8c47",
-    "title": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-    "source": "ScienceDaily",
-    "section": "science",
-    "published": "2026-11-24T23:31:52Z",
-    "excerpt": "A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar to COVID-19 mRNA vaccines, the nose drops stimulate production of a brain-protecting protein that strengthens neurons and supports memory. Remarkably, the treatment preserved brain…",
-    "image_url": "https://www.sciencedaily.com/images/1920/senior-man-nasal-spray-nose-drops.webp",
-    "image_checked": true,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "health"
-    ]
-  },
-  {
-    "id": "1bba8830b979",
-    "title": "Sex in Britain has changed significantly, especially among young people",
-    "url": "https://phys.org/news/2026-11-sex-britain-significantly-young-people.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T23:30:02Z",
-    "excerpt": "The sex lives of people in Britain have shifted markedly since 1990, and their sexual and reproductive health needs are substantial and varied, according to the fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4). The first five papers from the survey—one of the largest studies of sexual behavior in the world—are published in The Lancet.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-sex-lives-of-peopl.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "de92a90bf3c8",
-    "title": "Fursuit Bans, Furry Hunters, And A Chaotic Rescue: What’s Actually Going On With Furries In GTA 6",
-    "url": "https://kotaku.com/grand-theft-auto-6-gta-6-furries-mission-illegal-2001000147",
-    "source": "Kotaku",
-    "section": "gaming",
-    "published": "2026-11-24T23:30:02Z",
-    "excerpt": "‘All this for the crime of being cute and huggable’",
-    "image_url": "https://kotaku.com/app/uploads/2026/11/gta-furries-1280x720.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "b2da874b0612",
-    "title": "Why the US Army is about to blow up nearly 10,000 pounds of unstable explosives in Iowa",
-    "url": "https://www.theverge.com/science/1041819/us-army-detonation-lead-explosives-iowa",
-    "source": "The Verge",
-    "section": "tech",
-    "published": "2026-11-24T23:25:46Z",
-    "excerpt": "The US Army is moving ahead with plans to detonate the nation's stockpile of lead azide at an ammunition plant in Middletown, Iowa, at approximately 9:00AM CST on Wednesday. The Verge reached out to experts on what to expect, and will keep this post updated. What material is the Army planning to detonate? There are […]",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2305973751.jpg?quality=90\u0026strip=all\u0026crop=0%2C10.728900360203%2C100%2C78.542199279594\u0026w=1200",
-    "image_checked": true,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "2e9524efaa0e",
-    "title": "Microplastics in nearly 8 in 10 fish sampled off Oman's Sohar coast",
-    "url": "https://phys.org/news/2026-11-microplastics-fish-sampled-oman-sohar.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T23:20:11Z",
-    "excerpt": "Researchers at Sultan Qaboos University detected microplastics in the gills or digestive tracts of 95 of 120 fish sampled off Sohar in the Sea of Oman. Published in Scientific Reports, the study provides a baseline for tracking microplastic pollution in fish along this stretch of Oman's coast.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/microplastics-in-nearl.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "662bfae69a3e",
-    "title": "Blind sample test reveals how BepiColombo could decode Mercury's mineral makeup",
-    "url": "https://phys.org/news/2026-11-sample-reveals-bepicolombo-decode-mercury.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T23:20:08Z",
-    "excerpt": "An international team of researchers, including scientists from Planetary Science Institute (PSI), has demonstrated that instruments aboard the BepiColombo spacecraft can operate together to identify the minerals that make up Mercury's surface, addressing a longstanding challenge in planetary science. The findings, published in Planetary and Space Science, come as the joint European Space Agency (…",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/international-laborato.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "space"
-    ]
-  },
-  {
-    "id": "09a5ca8ce3f4",
-    "title": "Pokemon Childhood Version: A romhack where Mew is under the truck",
-    "url": "https://wheybags.com/blog/pokemon_childhood_version.html",
-    "source": "Lobsters",
-    "section": "coding",
-    "published": "2026-11-24T23:14:50Z",
-    "excerpt": "Comments",
-    "image_checked": true,
-    "weight": 0.8,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "4c5204e3f313",
-    "title": "Carbon-rich soil near old oaks does not attract more earthworms, study finds",
-    "url": "https://phys.org/news/2026-11-carbon-rich-soil-oaks-earthworms.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T23:10:02Z",
-    "excerpt": "Solitary oaks in traditional Romanian wood pastures create islands of carbon-rich soil around their trunks. However, a research team led by the Universities of Göttingen and Hildesheim found this does not mean more earthworms. In traditional wood pastures in Romania, the topsoil near the trunk held about a third more organic carbon and a quarter more nitrogen than the open grassland, yet earthworm…",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/more-carbon-but-not-mo.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "climate"
-    ]
-  },
-  {
-    "id": "af7517e28334",
-    "title": "iPhone 18e is reportedly getting a redesigned camera island",
-    "url": "https://www.gsmarena.com/iphone_18e_is_reportedly_getting_a_redesigned_camera_island-news-75613.php",
-    "source": "GSMArena",
-    "section": "phones",
-    "published": "2026-11-24T23:09:03Z",
-    "excerpt": "Apple launched the iPhone 17e in March, and Bloomberg's Mark Gurman recently said the iPhone 18e should arrive in the February-March time frame. Now, Engadget says it has seen CAD images of the upcoming device, and they show a pretty big design change on its back. The images reportedly come from a source who previously leaked accurate color details for the iPhone 17 and iPhone 18 Pro ahead of thei…",
-    "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/iphone-18e-new-camera-bump-rumor/-184x111/gsmarena_000.jpg",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "summary": "Leak reports indicate that Apple's upcoming iPhone 18e will feature a redesigned square camera module on the back, departing from previous models. Meanwhile, other devices in the anticipated lineup are expected to maintain similar design elements with minor physical adjustments.",
-    "tags": [
-      "mobile",
-      "ios"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "21f054065196",
-    "title": "Add Holiday Lights and Snow to Your Mac With Festivitas",
-    "url": "https://www.macrumors.com/2026/11/24/festivitas-for-mac-2026-update/",
-    "source": "MacRumors",
-    "section": "phones",
-    "published": "2026-11-24T23:04:43Z",
-    "excerpt": "Festivitas is a fun little holiday-themed Mac app that developer Simon Støvring introduced two years ago and has been updating since. Its main purpose is to add lights to the Mac's Dock and menu bar, but there's also a version for the iPhone and iPad . The holiday 2026 Festivitas update adds new customizations. For the first time, you can upload custom bulb shapes. There's an option to import an i…",
-    "image_url": "https://images.macrumors.com/article-new/2026/11/festivitas.jpg",
-    "weight": 0.9,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "ios",
-      "mobile"
-    ]
-  },
-  {
-    "id": "e8c1e104002a",
-    "title": "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years'",
-    "url": "https://www.pcgamer.com/games/the-witcher/the-difference-between-the-witcher-3-and-witcher-4-will-be-comparable-to-that-of-gta-5-and-gta-6-cd-projekt-boss-says-i-mean-its-been-11-years/",
-    "source": "PC Gamer",
-    "section": "gaming",
-    "published": "2026-11-24T23:03:45Z",
-    "excerpt": "CD Projekt Red reported its Q3 earnings today, but all anyone wanted to talk about was GTA 6.",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/KX9wRQWZx64zoeXgj8Ebhi-1920-80.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "6ff348e652c9",
-    "title": "Three LLM inflection points in twelve months",
-    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-    "source": "Simon Willison",
-    "section": "ai",
-    "published": "2026-11-24T23:02:07Z",
-    "excerpt": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, Novemb…",
-    "image_url": "https://img.youtube.com/vi/9RKrSF9d2SE/maxresdefault.jpg",
-    "weight": 1.2,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "summary": "A retrospective analysis highlights three major technological inflection points in large language models and coding agents over a twelve-month period. Advances in reasoning capabilities and agent reliability have significantly transformed everyday software development workflows.",
-    "tags": [
-      "llm",
-      "agents",
-      "devtools"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "b3e03d90c113",
-    "title": "Dragon Age Dev Explains BioWare’s Struggles: ‘EA Doesn’t Shoot You, It Puts A Gun On The Table And Then Comes In Every Day And Asks You If You’ll Shoot Yourself’",
-    "url": "https://kotaku.com/dragon-age-dev-explains-biowares-struggles-ea-doesnt-shoot-you-it-puts-a-gun-on-the-table-and-then-comes-in-every-day-and-asks-you-if-youll-shoot-yourself-2001000008",
-    "source": "Kotaku",
-    "section": "gaming",
-    "published": "2026-11-24T23:00:03Z",
-    "excerpt": "No holding back",
-    "image_url": "https://kotaku.com/app/uploads/2024/06/c780b35d24a2dce588574a5c0cc02cd7-1280x720.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "9b5939b4db79",
-    "title": "Self-assembling nanocarriers show promise for delivering CRISPR to tumors and slowing growth",
-    "url": "https://phys.org/news/2026-11-nanocarriers-crispr-tumors-growth.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T23:00:02Z",
-    "excerpt": "A self-assembling supramolecular nanocarrier protects Cas9 RNPs from degradation, enhances systemic delivery and preferential tumor accumulation, and enables pH-responsive intracellular release. Developed by researchers at the Institute of Science Tokyo, this platform achieved a 37.2% indel frequency at the luciferase target locus in HeLa-Luc tumor tissue in mice, compared with 1.5% with free RNPs…",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/novel-nanomachines-mig.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "f3f48838cff3",
-    "title": "Google's Gemini finally lets you keep your chats out of AI training",
-    "url": "https://www.androidpolice.com/gemini-chat-ai-training-opt-out/",
-    "source": "Android Police",
-    "section": "phones",
-    "published": "2026-11-24T22:57:42Z",
-    "excerpt": "A quiet addition to Gemini",
-    "image_url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/08/google-pixel-9-pro-xl-gemini-live-demo-4.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "llm"
-    ]
-  },
-  {
-    "id": "9e44d34ec5f2",
-    "title": "I'm not smart enough for the blocky, Factorio-esque spaceship and -station building sim Astario, but now that it's out in early access maybe you could be",
-    "url": "https://www.rockpapershotgun.com/im-not-smart-enough-for-the-blocky-factorio-esque-spaceship-and-station-building-sim-astario-but-now-that-its-out-in-early-access-maybe-you-could-be",
-    "source": "Rock Paper Shotgun",
-    "section": "gaming",
-    "published": "2026-11-24T22:51:40Z",
-    "excerpt": "There are many different kinds of smarts, and the kind of smarts I am are absolutely zero help when it comes to games like Astario, a spaceship and space station building factory sim reminiscent of Factorio that just launched into early access. I think there's just so many moving parts in ways I can't wrap my head around, but I'm fairly confident that some of you will be, so I'll try to use the sm…",
-    "image_url": "https://assetsio.gnwcdn.com/astario.jpg?width=690\u0026quality=85\u0026format=jpg\u0026auto=webp",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "gaming",
-      "space"
-    ]
-  },
-  {
-    "id": "b879995cf1e2",
-    "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
-    "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
-    "source": "Ars Technica",
-    "section": "tech",
-    "published": "2026-11-24T22:50:11Z",
-    "excerpt": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PIA26752-1152x648-1795552223.jpg",
-    "weight": 1.1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "space"
-    ]
-  },
-  {
-    "id": "347de5f37f26",
-    "title": "Named 'Maria,' a new species of amphibian pays tribute to the world's most popular name",
-    "url": "https://phys.org/news/2026-11-maria-species-amphibian-pays-tribute.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T22:50:02Z",
-    "excerpt": "Maria, the most popular female name in Brazil and around the world, was chosen for a new species of caecilian, a type of amphibian commonly known as a \"blind snake,\" found in this South American country. The researchers chose the name Siphonops maria to raise awareness of this little-known animal, even among researchers in the field.",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-maria-a-new-spec.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "biology"
-    ]
-  },
-  {
-    "id": "9667c16284f0",
-    "title": "System76 Releases Pop!_OS 26.04 LTS with an Enhanced COSMIC Desktop",
-    "url": "https://linuxiac.com/system76-releases-pop_os-26-04-lts-with-an-enhanced-cosmic-desktop/",
-    "source": "Linuxiac",
-    "section": "linux",
-    "published": "2026-11-24T22:42:28Z",
-    "excerpt": "System76 releases Pop!_OS 26.04 LTS, based on Ubuntu 26.04 LTS, with COSMIC Constellations, new native apps, and automatic updates.",
-    "image_url": "https://linuxiac.com/wp-content/uploads/2026/11/popos-2604-lts-380x214.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "linux"
-    ]
-  },
-  {
-    "id": "e279f179f190",
-    "title": "Pop!_OS 26.04 LTS released with COSMIC theme updates",
-    "url": "https://www.omgubuntu.co.uk/2026/11/pop_os-26-04-lts-released",
-    "source": "OMG! Ubuntu",
-    "section": "linux",
-    "published": "2026-11-24T22:42:25Z",
-    "excerpt": "Pop!_OS 26.04 LTS is now available for download, a new version of System76’s Ubuntu-based distro that ships the COSMIC desktop by default. Now built on top of the latest Ubuntu LTS release, users who install or upgrade to this version will be able to access the majority of the underlying resolute package archives, whilst also benefitting from the fine-tuning and tweaks System76 apply on top. New f…",
-    "image_url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/11/popos2604.webp?resize=406%2C232\u0026ssl=1",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "linux"
-    ]
-  },
-  {
-    "id": "af09425e52dc",
-    "title": "The enjoy-able effect: Why fun makes us feel more skilled than we are",
-    "url": "https://phys.org/news/2026-11-enjoy-effect-fun-skilled.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T22:40:09Z",
-    "excerpt": "Picture a hobby, a game or an activity you love. Maybe it's cooking or Wordle or playing pickup basketball. For a long time, I have loved playing video games. Now ask yourself: How good are you at it?",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-enjoy-able-effect-1.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "gaming"
-    ]
-  },
-  {
-    "id": "d3c62436e4af",
-    "title": "You have 7 days to earn Samsung Wallet's Black Friday 50$ bonus without breaking its rules",
-    "url": "https://www.androidpolice.com/samsung-wallet-cash-back-setup/",
-    "source": "Android Police",
-    "section": "phones",
-    "published": "2026-11-24T22:39:10Z",
-    "excerpt": "Samsung Wallet gives new users 10% extra cash back for 7 days, here's how to qualify",
-    "image_url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/12/a-person-holds-an-open-wallet-with-a-physical-id-card-inside-while-the-other-hand-holds-a-samsung-wallet-app-icon.png",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "android",
-      "tutorial"
-    ]
-  },
-  {
-    "id": "44f6d57a797b",
-    "title": "Microsoft's historic cloud outage exposed an engineering “fog of war”",
-    "url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
-    "source": "Ars Technica",
-    "section": "tech",
-    "published": "2026-11-24T22:36:28Z",
-    "excerpt": "Internal memos reveal a “Code Red” overhaul and ambitious one-hour recovery goals.",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Microsoft_CDOC_featured-1152x648.jpg",
-    "weight": 1.1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "cloud"
-    ]
-  },
-  {
-    "id": "66287db3ab0f",
-    "title": "Predicting LoRA size for any dataset",
-    "url": "https://engram.com/blog/lora-size",
-    "source": "Hacker News",
-    "section": "ai",
-    "published": "2026-11-24T22:34:29Z",
-    "image_url": "https://engram.com/_next/static/media/og.0j-w_d5pzme3m.jpg?dpl=dpl_GCLvFwRSxoRUZRnsjhnQcLryLcr4",
-    "image_checked": true,
-    "points": 110,
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z",
-    "summary": "Researchers have developed a predictive theory to determine the required size of a LoRA adapter based on dataset capacity and information theory principles. By connecting language modeling and Shannon's source coding theorem, the approach predicts the exact rank needed for efficient fine-tuning. Empirical evaluations demonstrate that these capacity predictions effectively estimate necessary adapter sizes across various settings.",
-    "tags": [
-      "llm",
-      "research",
-      "data"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "c44f2c09e7d4",
-    "title": "Marvel boss Kevin Feige pitched Chris Evans a Nomad movie prior to Avengers: Doomsday",
-    "url": "https://www.gamesradar.com/entertainment/marvel-movies/marvel-boss-kevin-feige-pitched-chris-evans-a-movie-based-on-captain-americas-less-famous-alter-ego-prior-to-avengers-doomsday/",
-    "source": "GamesRadar",
-    "section": "gaming",
-    "published": "2026-11-24T22:34:00Z",
-    "excerpt": "We could've had a Nomad movie",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/4z8oiN46DwpSqyyoFfqJs-1920-80.jpg",
-    "weight": 0.9,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "2561b71adea0",
-    "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
-    "url": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
-    "source": "freeCodeCamp",
-    "section": "tutorials",
-    "published": "2026-11-24T22:32:36Z",
-    "excerpt": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
-    "image_url": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png",
-    "weight": 1,
-    "first_seen": "2026-11-25T16:43:01.468308179Z"
-  },
-  {
-    "id": "40df92be16e1",
-    "title": "Wizards Goes To War With Magic: The Gathering Counterfeiters Over Printing ‘High-Quality, Realistic’ Proxies",
-    "url": "https://kotaku.com/wizards-of-the-coast-files-lawsuit-against-counterfeit-magic-the-gathering-card-printing-business-2001000110",
-    "source": "Kotaku",
-    "section": "gaming",
-    "published": "2026-11-24T22:30:04Z",
-    "excerpt": "The company is seeking $28 million in damages",
-    "image_url": "https://kotaku.com/app/uploads/2026/04/PXL_20260421_175632981-1280x960.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "ff26e3027046",
-    "title": "Quantum blueprint maps a practical path to testing unusual entanglement",
-    "url": "https://phys.org/news/2026-11-quantum-blueprint-path-unusual-entanglement.html",
-    "source": "Phys.org",
-    "section": "science",
-    "published": "2026-11-24T22:30:02Z",
-    "excerpt": "Adrian Del Maestro knows how to engineer a quantum fingerprint. Rick Mukherjee has a gift for tuning atoms. Their combined expertise has taken a theory sketched out on paper and created a pathway for real experiments. The results, published in the journal Physical Review Letters, move a law-defying \"mathematical oddity\" ever so slightly up the technology readiness scale",
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/law-breaking-quantum-p.jpg",
-    "weight": 0.6,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "tags": [
-      "tutorial",
-      "physics"
-    ]
-  },
-  {
-    "id": "f4c47e25e952",
-    "title": "Why there are still no non-WebKit browsers on iOS",
-    "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
-    "source": "Lobsters",
-    "section": "phones",
-    "published": "2026-11-24T22:28:27Z",
-    "excerpt": "Comments",
-    "image_url": "https://blog.mozilla.org/wp-content/blogs.dir/278/files/2026/11/Mozilla_Illustrations_Pixelgram_Arrows_Orange-1082x721.png",
-    "weight": 0.8,
-    "first_seen": "2026-11-20T23:37:30.636801737Z",
-    "summary": "Despite regulatory pressures from the EU and Japan requiring open browser choices, no developer has successfully launched a non-WebKit browser on iOS. Apple enforces strict compliance conditions, such as requiring separate standalone apps rather than direct updates, which creates prohibitive user friction. Mozilla argues that these rules render genuine browser engine competition practically impossible.",
-    "tags": [
-      "mobile",
-      "ios",
-      "web"
-    ],
-    "enriched": true
-  },
-  {
-    "id": "bc426bbbebd7",
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-    "source": "TechCrunch",
-    "section": "tech",
-    "published": "2026-11-24T22:27:52Z",
-    "excerpt": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-    "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-    "image_checked": true,
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z"
-  },
-  {
-    "id": "4f884410a3b7",
-    "title": "How to flip your car in GTA 6",
-    "url": "https://www.polygon.com/gta-6-flip-car-how-to/",
-    "source": "Polygon",
-    "section": "gaming",
-    "published": "2026-11-24T22:27:23Z",
-    "excerpt": "Flipping your car in GTA 6 works differently from previous games. Here's how to flip your car so you don't have to pay Scooter Bros for delivery",
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-flip-car.jpg",
-    "weight": 1,
-    "first_seen": "2026-11-25T01:52:03.45698797Z",
-    "summary": "Grand Theft Auto 6 introduces a realistic mechanic where players must physically exit their vehicle to push and flip it back onto its wheels. The feature works on various land and water transport types, provided certain space constraints and vehicle conditions are met.",
-    "tags": [
-      "gaming",
       "pc-gaming"
     ],
     "enriched": true
